@@ -6,11 +6,13 @@
 > **AI 생성 표시**: 모든 이미지는 AI 이미지 생성(Higgsfield, GPT Image 2.6)으로 그린 뒤
 > 아래 도구로 픽셀 격자와 팔레트를 다시 맞춘 것입니다.
 
+![icons](packs/icons/_preview.png)
+
 ## 규격
 
 | 팩 | 크기 | 상태 |
 |---|---|---|
-| `packs/icons` 아이템 아이콘 | 32×32 | 준비 중 |
+| `packs/icons` 아이템 아이콘 | 32×32 | **96개** (기본·방어구·마법·음식·재료·도구) |
 | `packs/characters` 캐릭터·몬스터 | 32×32 | 예정 |
 | `packs/tiles` 타일·배경 | 16×16 | 예정 |
 | `packs/ui` UI 세트 | 다양 | 예정 |
