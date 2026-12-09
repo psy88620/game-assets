@@ -1,0 +1,29 @@
+# 캐릭터 팩 프롬프트
+
+모델 gpt_image_2_6, medium, 1k, 1:1, transparent. 후처리:
+`python tools/process.py SHEET packs/characters/DIR --grid 3x3 --size 32 --uniform --anchor bottom --method mode --names ...`
+(`--uniform` 시트 안 크기 비율 유지, `--anchor bottom` 발을 바닥에, `--method mode` 가는 선이 뭉개지지 않게)
+
+## 공통 틀 (영웅)
+```
+Pixel art character sprite sheet for a top-down fantasy RPG: 9 different characters arranged in a strict 3x3 grid,
+each character centered in its own equal square cell with generous empty space between cells. Every character is
+full body, facing the camera (front view), standing idle, cute chibi proportions with a large head, similar height,
+feet at the bottom of the cell. Characters: <목록>. 32x32 pixel art style scaled up, crisp hard pixel edges,
+no anti-aliasing, 1-pixel dark outline, limited 32-color palette, top-left light source, consistent style,
+fully transparent background, no text, no labels, no grid lines, no shadows on the ground.
+```
+몬스터 시트는 "9 different enemies ... idle pose, cute chibi game proportions, resting at the bottom of its cell".
+
+- heroes.png: armored knight with sword, archer with bow and green hood, wizard with tall hat and staff, rogue in dark hood with dagger, white-robed cleric with holy staff, muscular barbarian with axe, farmer with straw hat and pitchfork, merchant with backpack, blacksmith with leather apron and hammer
+- monsters_a.png → monsters: green slime blob, purple bat with spread wings, giant grey rat, skeleton warrior with rusty sword, green goblin with club, shambling green-skinned zombie, floating white ghost, black giant spider, grey wolf
+- monsters_b.png → monsters_2: green orc brute with axe, walking red mushroom creature, fire spirit made of flames, small walking tree creature, mossy stone golem, small red imp with tiny wings, treasure chest monster with teeth and tongue, dark knight in black armor with red eyes, baby green dragon
+
+## 걷기 애니메이션 (knight_walk.png, 2x2)
+heroes 생성 작업을 참조 이미지(image_references)로 넣고:
+```
+Pixel art walk cycle animation frames of the armored knight with sword from the top-left of the reference sheet:
+exactly the same character design, colors, proportions and pixel style. 4 frames arranged in a strict 2x2 grid ...
+Frame order: 1 left foot forward, 2 feet together passing, 3 right foot forward, 4 feet together passing.
+Same size and same vertical position in every frame, feet at the bottom of the cell.
+```

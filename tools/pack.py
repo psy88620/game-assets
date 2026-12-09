@@ -1,0 +1,83 @@
+"""배포 파일을 만든다: 팩별 ZIP + 전체 ZIP + itch.io 표지(630×500).
+
+사용: python tools/pack.py   → dist/ 에 생성 (dist는 git에 넣지 않는다)
+"""
+import sys
+import zipfile
+from pathlib import Path
+
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parent.parent
+DIST = ROOT / "dist"
+COVER = (630, 500)
+BG = (36, 30, 44, 255)
+README = """{title} — CC0 pixel art game assets
+
+License: CC0 1.0 (public domain). Use anywhere, including commercial games. No credit required.
+All images were generated with AI (Higgsfield, GPT Image 2.6), then re-gridded to true pixels
+and remapped to one shared 32-color palette (palette.hex) so every pack fits together.
+
+Sizes: icons/characters 32x32, tiles 16x16. Transparent PNG, no semi-transparent pixels.
+Source & tools: https://github.com/psy88620/game-assets
+"""
+
+
+def assets(pack_dir: Path) -> list[Path]:
+    return sorted(p for p in pack_dir.rglob("*.png") if not p.name.startswith("_"))
+
+
+def write_zip(path: Path, title: str, pack_dirs: list[Path]) -> int:
+    count = 0
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
+        for pack in pack_dirs:
+            for png in assets(pack):
+                z.write(png, png.relative_to(ROOT / "packs"))
+                count += 1
+            preview = pack / "_preview.png"
+            if preview.exists():
+                z.write(preview, f"{pack.name}/preview.png")
+        z.write(ROOT / "LICENSE", "LICENSE.txt")
+        z.write(ROOT / "palette.hex", "palette.hex")
+        z.writestr("README.txt", README.format(title=title))
+    return count
+
+
+def cover(images: list[Image.Image], path: Path) -> None:
+    """에셋을 확대해 표지 크기에 꽉 차게 격자로 늘어놓는다."""
+    side = images[0].width
+    best = None
+    for scale in range(6, 1, -1):          # 가장 크게 확대하면서 모두 들어가는 배율
+        cell = side * scale
+        cols, rows = COVER[0] // cell, COVER[1] // cell
+        if cols * rows >= len(images):
+            best = (scale, cols, rows)
+            break
+    scale, cols, rows = best or (2, COVER[0] // (side * 2), COVER[1] // (side * 2))
+    cell = side * scale
+    shown = images[: cols * rows]
+    used_rows = (len(shown) + cols - 1) // cols
+    ox, oy = (COVER[0] - cols * cell) // 2, (COVER[1] - used_rows * cell) // 2
+    img = Image.new("RGBA", COVER, BG)
+    for i, a in enumerate(shown):
+        big = a.resize((cell, cell), Image.NEAREST)
+        img.alpha_composite(big, (ox + (i % cols) * cell, oy + (i // cols) * cell))
+    img.save(path)
+
+
+def main() -> int:
+    sys.stdout.reconfigure(encoding="utf-8")
+    DIST.mkdir(exist_ok=True)
+    packs = [d for d in sorted((ROOT / "packs").iterdir()) if d.is_dir() and assets(d)]
+    for pack in packs:
+        n = write_zip(DIST / f"game-assets-{pack.name}.zip", f"Game Assets: {pack.name}", [pack])
+        stills = [p for p in assets(pack) if "_walk_" not in p.name]   # 애니메이션 프레임은 표지에서 뺀다
+        cover([Image.open(p) for p in stills], DIST / f"cover-{pack.name}.png")
+        print(f"{pack.name}: {n}개 → game-assets-{pack.name}.zip, cover-{pack.name}.png")
+    n = write_zip(DIST / "game-assets-all.zip", "Game Assets (all packs)", packs)
+    print(f"전체: {n}개 → game-assets-all.zip")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

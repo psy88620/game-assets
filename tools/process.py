@@ -9,6 +9,7 @@
 """
 import argparse
 import sys
+from collections import Counter
 from pathlib import Path
 
 from PIL import Image
@@ -57,20 +58,51 @@ def find_cells(img, cols, rows):
     return cells
 
 
-def to_pixels(img, box, size):
+def crop_content(img, box):
+    """칸을 잘라 내용이 있는 부분만 남긴다. 빈 칸이면 None."""
     cell = img.crop(box)
     bbox = cell.getchannel("A").point(lambda a: 255 if a >= ALPHA_CUT else 0).getbbox()
-    if bbox is None:
-        return None
-    cell = cell.crop(bbox)
-    side = max(cell.size)
-    square = Image.new("RGBA", (side, side), (0, 0, 0, 0))
-    square.paste(cell, ((side - cell.width) // 2, (side - cell.height) // 2))
+    return cell.crop(bbox) if bbox else None
+
+
+def to_pixels(crop, side, size, anchor, method, palette):
+    """원본 크기 side×side 캔버스에 놓은 뒤 size×size로 줄인다.
+    side가 같으면 배율도 같다. anchor=bottom이면 발이 바닥에 닿게.
+    method=average: 칸의 색을 평균(부드러움, 아이콘용)
+    method=mode: 원본에서 먼저 팔레트 색으로 바꾸고 칸마다 가장 많은 색(또렷함, 가는 선이 많은 캐릭터용)"""
+    canvas = Image.new("RGBA", (side, side), (0, 0, 0, 0))
+    y = side - crop.height if anchor == "bottom" else (side - crop.height) // 2
+    canvas.paste(crop, ((side - crop.width) // 2, y))
     inner = size - 2 * MARGIN
-    # 투명 가장자리의 검은색이 번지지 않도록 미리곱한 알파로 줄인다
-    small = square.convert("RGBa").resize((inner, inner), Image.BOX).convert("RGBA")
+    if method == "mode":
+        small = mode_downscale(apply_palette(canvas, palette), inner)
+    else:
+        # 투명 가장자리의 검은색이 번지지 않도록 미리곱한 알파로 줄인다
+        small = canvas.convert("RGBa").resize((inner, inner), Image.BOX).convert("RGBA")
     out = Image.new("RGBA", (size, size), (0, 0, 0, 0))
     out.paste(small, (MARGIN, MARGIN))
+    return out
+
+
+def mode_downscale(img, target):
+    """img(색이 이미 팔레트로 정리됨)를 target×target으로. 각 칸에서 가장 많은 불투명 색,
+    칸의 절반 이상이 투명이면 투명."""
+    side = img.width
+    px = img.load()
+    edges = [i * side // target for i in range(target + 1)]
+    out = Image.new("RGBA", (target, target), (0, 0, 0, 0))
+    for ty in range(target):
+        for tx in range(target):
+            counts = Counter()
+            area = 0
+            for y in range(edges[ty], edges[ty + 1]):
+                for x in range(edges[tx], edges[tx + 1]):
+                    area += 1
+                    p = px[x, y]
+                    if p[3]:
+                        counts[p] += 1
+            if counts and sum(counts.values()) * 2 >= area:
+                out.putpixel((tx, ty), counts.most_common(1)[0][0])
     return out
 
 
@@ -80,19 +112,38 @@ def read_hex(path):
     return [tuple(int(h[i:i + 2], 16) for i in (0, 2, 4)) for h in lines]
 
 
+def to_lab(rgb):
+    """sRGB(0-255) → CIELAB. 사람 눈에 가까운 색 거리를 재기 위해 쓴다."""
+    def lin(c):
+        c /= 255
+        return c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
+    r, g, b = (lin(c) for c in rgb)
+    x = (0.4124 * r + 0.3576 * g + 0.1805 * b) / 0.95047
+    y = 0.2126 * r + 0.7152 * g + 0.0722 * b
+    z = (0.0193 * r + 0.1192 * g + 0.9505 * b) / 1.08883
+    f = [t ** (1 / 3) if t > 0.008856 else 7.787 * t + 16 / 116 for t in (x, y, z)]
+    return (116 * f[1] - 16, 500 * (f[0] - f[1]), 200 * (f[1] - f[2]))
+
+
 def load_palette(path):
-    colors = read_hex(path)
-    flat = [c for rgb in colors for c in rgb]
-    holder = Image.new("P", (1, 1))
-    holder.putpalette(flat + flat[:3] * (256 - len(colors)))
-    return holder
+    """[(rgb, lab), ...] — 색마다 Lab 값을 미리 계산해 둔다."""
+    return [(rgb, to_lab(rgb)) for rgb in read_hex(path)]
 
 
-def apply_palette(icon, holder):
-    mask = icon.getchannel("A").point(lambda a: 255 if a >= ALPHA_CUT else 0)
-    rgb = icon.convert("RGB").quantize(palette=holder, dither=Image.Dither.NONE).convert("RGB")
+def nearest(rgb, palette):
+    lab = to_lab(rgb)
+    return min(palette, key=lambda p: sum((a - b) ** 2 for a, b in zip(lab, p[1])))[0]
+
+
+def apply_palette(icon, palette):
+    """불투명 픽셀은 Lab 거리로 가장 가까운 팔레트 색, 나머지는 완전 투명."""
+    cache = {}
     out = Image.new("RGBA", icon.size, (0, 0, 0, 0))
-    out.paste(rgb, (0, 0), mask)
+    pixels = [
+        (*cache.setdefault(p[:3], nearest(p[:3], palette)), 255) if p[3] >= ALPHA_CUT else (0, 0, 0, 0)
+        for p in icon.get_flattened_data()
+    ]
+    out.putdata(pixels)
     return out
 
 
@@ -119,6 +170,12 @@ def main():
     ap.add_argument("--grid", default="4x4", help="열x행")
     ap.add_argument("--size", type=int, default=32)
     ap.add_argument("--names", default="", help="쉼표로 구분한 파일 이름(칸 순서)")
+    ap.add_argument("--uniform", action="store_true",
+                    help="시트 전체에 같은 배율(캐릭터끼리 크기 비율 유지). 기본은 칸마다 꽉 채움")
+    ap.add_argument("--anchor", choices=["center", "bottom"], default="center",
+                    help="bottom: 발이 바닥에 닿도록 아래 정렬(캐릭터용)")
+    ap.add_argument("--method", choices=["average", "mode"], default="average",
+                    help="mode: 색을 섞지 않고 칸마다 가장 많은 색(캐릭터용)")
     ap.add_argument("--palette", default=str(Path(__file__).resolve().parent.parent / "palette.hex"))
     args = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
@@ -128,14 +185,19 @@ def main():
     if img.getchannel("A").getextrema()[0] == 255:
         sys.exit("배경이 투명하지 않은 시트입니다. 투명 배경으로 다시 생성하세요.")
 
-    cells = find_cells(img, cols, rows)
-    icons = [to_pixels(img, box, args.size) for box in cells]
+    palette = load_palette(args.palette)
+    crops = [crop_content(img, box) for box in find_cells(img, cols, rows)]
+    biggest = max(max(c.size) for c in crops if c)
+    icons = [
+        to_pixels(c, biggest if args.uniform else max(c.size), args.size, args.anchor,
+                  args.method, palette)
+        if c else None
+        for c in crops
+    ]
     empty = [i for i, icon in enumerate(icons) if icon is None]
     if empty:
         print(f"경고: 빈 칸 {empty}는 건너뜁니다.")
     names = [n.strip() for n in args.names.split(",") if n.strip()]
-
-    holder = load_palette(args.palette)
 
     out = Path(args.out_dir)
     out.mkdir(parents=True, exist_ok=True)
@@ -144,7 +206,7 @@ def main():
         if icon is None:
             continue
         name = names[i] if i < len(names) else f"{Path(args.sheet).stem}_{i:02d}"
-        final = apply_palette(icon, holder)
+        final = apply_palette(icon, palette)
         final.save(out / f"{name}.png")
         done.append(final)
     preview(done, out / "_preview.png", cols=cols)

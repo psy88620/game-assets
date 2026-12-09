@@ -8,12 +8,14 @@
 
 ![icons](packs/icons/_preview.png)
 
+![characters](packs/characters/_preview.png) ![walk](packs/characters/knight_walk/_walk.gif)
+
 ## 규격
 
 | 팩 | 크기 | 상태 |
 |---|---|---|
 | `packs/icons` 아이템 아이콘 | 32×32 | **96개** (기본·방어구·마법·음식·재료·도구) |
-| `packs/characters` 캐릭터·몬스터 | 32×32 | 예정 |
+| `packs/characters` 캐릭터·몬스터 | 32×32 | **27종** (영웅·주민 9, 몬스터 18) + 기사 걷기 4프레임 |
 | `packs/tiles` 타일·배경 | 16×16 | 예정 |
 | `packs/ui` UI 세트 | 다양 | 예정 |
 
@@ -34,6 +36,11 @@ python tools/check.py
 
 각 팩 폴더의 `prompts.md`에 생성에 쓴 프롬프트가 있어 같은 그림체로 더 만들 수 있습니다.
 원본 시트는 `sources/`에 있습니다.
+캐릭터는 `--uniform --anchor bottom --method mode` 옵션으로 처리합니다(`sources/characters/prompts.md`).
+
+## 내려받기
+
+[Releases](https://github.com/psy88620/game-assets/releases)에서 팩별 ZIP을 받을 수 있습니다. 배포 파일은 `python tools/pack.py`로 만듭니다.
 
 ## 라이선스
 
