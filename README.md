@@ -1,0 +1,38 @@
+# Game Assets — 무료 도트 게임 에셋
+
+누구나 자유롭게 쓸 수 있는 **CC0(퍼블릭 도메인)** 도트 에셋 모음입니다.
+상업용 게임을 포함해 어디에 써도 되고, 출처 표기도 필요 없습니다.
+
+> **AI 생성 표시**: 모든 이미지는 AI 이미지 생성(Higgsfield, GPT Image 2.6)으로 그린 뒤
+> 아래 도구로 픽셀 격자와 팔레트를 다시 맞춘 것입니다.
+
+## 규격
+
+| 팩 | 크기 | 상태 |
+|---|---|---|
+| `packs/icons` 아이템 아이콘 | 32×32 | 준비 중 |
+| `packs/characters` 캐릭터·몬스터 | 32×32 | 예정 |
+| `packs/tiles` 타일·배경 | 16×16 | 예정 |
+| `packs/ui` UI 세트 | 다양 | 예정 |
+
+- 모든 PNG는 완전 투명 배경(반투명 픽셀 없음)입니다.
+- 모든 색은 공통 32색 팔레트 [`palette.hex`](palette.hex)에서만 씁니다. 팩을 섞어 써도 어울립니다.
+
+![palette](palette.png)
+
+## 직접 만들기
+
+```bash
+pip install pillow
+# 격자 시트(투명 배경) → 32px 에셋 + _preview.png
+python tools/process.py SHEET.png packs/icons/weapons --grid 4x4 --size 32 --names sword,shield,...
+# 규칙 검사(크기·투명도·팔레트)
+python tools/check.py
+```
+
+각 팩 폴더의 `prompts.md`에 생성에 쓴 프롬프트가 있어 같은 그림체로 더 만들 수 있습니다.
+원본 시트는 `sources/`에 있습니다.
+
+## 라이선스
+
+[CC0 1.0](LICENSE) — 에셋과 도구 코드 모두.
