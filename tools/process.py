@@ -58,6 +58,18 @@ def find_cells(img, cols, rows):
     return cells
 
 
+def key_out(img, key, tol):
+    """배경색(key)과 RGB 거리 tol 안의 픽셀을 완전 투명으로. 가장자리의 섞인 색은
+    나중에 mode 축소에서 소수라 대부분 사라진다."""
+    tol2 = tol * tol
+    out = Image.new("RGBA", img.size)
+    out.putdata([
+        (0, 0, 0, 0) if sum((a - b) ** 2 for a, b in zip(p[:3], key)) <= tol2 else p
+        for p in img.get_flattened_data()
+    ])
+    return out
+
+
 def crop_content(img, box):
     """칸을 잘라 내용이 있는 부분만 남긴다. 빈 칸이면 None."""
     cell = img.crop(box)
@@ -65,7 +77,7 @@ def crop_content(img, box):
     return cell.crop(bbox) if bbox else None
 
 
-def to_pixels(crop, side, size, anchor, method, palette):
+def to_pixels(crop, side, size, anchor, method, palette, margin=MARGIN):
     """원본 크기 side×side 캔버스에 놓은 뒤 size×size로 줄인다.
     side가 같으면 배율도 같다. anchor=bottom이면 발이 바닥에 닿게.
     method=average: 칸의 색을 평균(부드러움, 아이콘용)
@@ -73,14 +85,14 @@ def to_pixels(crop, side, size, anchor, method, palette):
     canvas = Image.new("RGBA", (side, side), (0, 0, 0, 0))
     y = side - crop.height if anchor == "bottom" else (side - crop.height) // 2
     canvas.paste(crop, ((side - crop.width) // 2, y))
-    inner = size - 2 * MARGIN
+    inner = size - 2 * margin
     if method == "mode":
         small = mode_downscale(apply_palette(canvas, palette), inner)
     else:
         # 투명 가장자리의 검은색이 번지지 않도록 미리곱한 알파로 줄인다
         small = canvas.convert("RGBa").resize((inner, inner), Image.BOX).convert("RGBA")
     out = Image.new("RGBA", (size, size), (0, 0, 0, 0))
-    out.paste(small, (MARGIN, MARGIN))
+    out.paste(small, (margin, margin))
     return out
 
 
@@ -176,21 +188,27 @@ def main():
                     help="bottom: 발이 바닥에 닿도록 아래 정렬(캐릭터용)")
     ap.add_argument("--method", choices=["average", "mode"], default="average",
                     help="mode: 색을 섞지 않고 칸마다 가장 많은 색(캐릭터용)")
+    ap.add_argument("--margin", type=int, default=MARGIN, help="가장자리 여백(타일은 0)")
+    ap.add_argument("--key", metavar="RRGGBB",
+                    help="투명 배경을 못 만드는 모델용: 이 단색 배경을 지운다(예: ff00ff)")
+    ap.add_argument("--key-tol", type=int, default=110, help="--key 색과 이 거리 안이면 지운다")
     ap.add_argument("--palette", default=str(Path(__file__).resolve().parent.parent / "palette.hex"))
     args = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
 
     cols, rows = (int(n) for n in args.grid.lower().split("x"))
     img = Image.open(args.sheet).convert("RGBA")
+    if args.key:
+        img = key_out(img, tuple(int(args.key[i:i + 2], 16) for i in (0, 2, 4)), args.key_tol)
     if img.getchannel("A").getextrema()[0] == 255:
-        sys.exit("배경이 투명하지 않은 시트입니다. 투명 배경으로 다시 생성하세요.")
+        sys.exit("배경이 투명하지 않은 시트입니다. 투명 배경으로 생성하거나 --key로 배경색을 지정하세요.")
 
     palette = load_palette(args.palette)
     crops = [crop_content(img, box) for box in find_cells(img, cols, rows)]
     biggest = max(max(c.size) for c in crops if c)
     icons = [
         to_pixels(c, biggest if args.uniform else max(c.size), args.size, args.anchor,
-                  args.method, palette)
+                  args.method, palette, args.margin)
         if c else None
         for c in crops
     ]
