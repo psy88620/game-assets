@@ -1,0 +1,237 @@
+{
+ "palette": [
+  "1a1420",
+  "3b2d3f",
+  "5a5866",
+  "8a8a96",
+  "c2c3cc",
+  "f4f1e8",
+  "4a2c22",
+  "7a4a2e",
+  "a8703f",
+  "d4a066",
+  "6e1a25",
+  "b52a32",
+  "e8524a",
+  "e8863a",
+  "f2c14e",
+  "fff0a0",
+  "1f4d2c",
+  "2f8a3a",
+  "6cc04a",
+  "b8e070",
+  "1e5a55",
+  "3aa59a",
+  "1d2b6e",
+  "2f5fd0",
+  "5fb0f0",
+  "a8e4f8",
+  "3e2266",
+  "7a3ec0",
+  "c890f0",
+  "f0b8a0",
+  "c26a5a",
+  "e07a9a"
+ ],
+ "packs": [
+  {
+   "name": "characters",
+   "size": 32,
+   "groups": [
+    {
+     "name": "heroes",
+     "animation": false,
+     "files": [
+      "packs/characters/heroes/archer.png",
+      "packs/characters/heroes/barbarian.png",
+      "packs/characters/heroes/blacksmith.png",
+      "packs/characters/heroes/cleric.png",
+      "packs/characters/heroes/farmer.png",
+      "packs/characters/heroes/knight.png",
+      "packs/characters/heroes/merchant.png",
+      "packs/characters/heroes/rogue.png",
+      "packs/characters/heroes/wizard.png"
+     ]
+    },
+    {
+     "name": "knight_walk",
+     "animation": true,
+     "files": [
+      "packs/characters/knight_walk/knight_walk_1.png",
+      "packs/characters/knight_walk/knight_walk_2.png",
+      "packs/characters/knight_walk/knight_walk_3.png",
+      "packs/characters/knight_walk/knight_walk_4.png"
+     ]
+    },
+    {
+     "name": "monsters",
+     "animation": false,
+     "files": [
+      "packs/characters/monsters/bat.png",
+      "packs/characters/monsters/ghost.png",
+      "packs/characters/monsters/goblin.png",
+      "packs/characters/monsters/rat.png",
+      "packs/characters/monsters/skeleton.png",
+      "packs/characters/monsters/slime.png",
+      "packs/characters/monsters/spider.png",
+      "packs/characters/monsters/wolf.png",
+      "packs/characters/monsters/zombie.png"
+     ]
+    },
+    {
+     "name": "monsters_2",
+     "animation": false,
+     "files": [
+      "packs/characters/monsters_2/baby_dragon.png",
+      "packs/characters/monsters_2/dark_knight.png",
+      "packs/characters/monsters_2/fire_spirit.png",
+      "packs/characters/monsters_2/golem.png",
+      "packs/characters/monsters_2/imp.png",
+      "packs/characters/monsters_2/mimic.png",
+      "packs/characters/monsters_2/mushroom_monster.png",
+      "packs/characters/monsters_2/orc.png",
+      "packs/characters/monsters_2/treant.png"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "icons",
+   "size": 32,
+   "groups": [
+    {
+     "name": "armor",
+     "animation": false,
+     "files": [
+      "packs/icons/armor/chainmail.png",
+      "packs/icons/armor/gold_crown.png",
+      "packs/icons/armor/iron_gauntlets.png",
+      "packs/icons/armor/leather_belt.png",
+      "packs/icons/armor/leather_cap.png",
+      "packs/icons/armor/leather_gloves.png",
+      "packs/icons/armor/leather_vest.png",
+      "packs/icons/armor/red_cloak.png",
+      "packs/icons/armor/ruby_ring.png",
+      "packs/icons/armor/sapphire_amulet.png",
+      "packs/icons/armor/silver_ring.png",
+      "packs/icons/armor/steel_boots.png",
+      "packs/icons/armor/steel_chestplate.png",
+      "packs/icons/armor/tooth_necklace.png",
+      "packs/icons/armor/tower_shield.png",
+      "packs/icons/armor/wizard_hat.png"
+     ]
+    },
+    {
+     "name": "basics",
+     "animation": false,
+     "files": [
+      "packs/icons/basics/apple.png",
+      "packs/icons/basics/arrows.png",
+      "packs/icons/basics/bow.png",
+      "packs/icons/basics/brass_key.png",
+      "packs/icons/basics/bread.png",
+      "packs/icons/basics/emerald.png",
+      "packs/icons/basics/gold_coins.png",
+      "packs/icons/basics/health_potion.png",
+      "packs/icons/basics/iron_helmet.png",
+      "packs/icons/basics/iron_sword.png",
+      "packs/icons/basics/leather_boots.png",
+      "packs/icons/basics/magic_staff.png",
+      "packs/icons/basics/mana_potion.png",
+      "packs/icons/basics/scroll.png",
+      "packs/icons/basics/treasure_chest.png",
+      "packs/icons/basics/wooden_shield.png"
+     ]
+    },
+    {
+     "name": "food",
+     "animation": false,
+     "files": [
+      "packs/icons/food/cake.png",
+      "packs/icons/food/carrot.png",
+      "packs/icons/food/cheese.png",
+      "packs/icons/food/cherries.png",
+      "packs/icons/food/corn.png",
+      "packs/icons/food/drumstick.png",
+      "packs/icons/food/egg.png",
+      "packs/icons/food/fish.png",
+      "packs/icons/food/grapes.png",
+      "packs/icons/food/honey.png",
+      "packs/icons/food/milk.png",
+      "packs/icons/food/mushroom.png",
+      "packs/icons/food/pear.png",
+      "packs/icons/food/pie.png",
+      "packs/icons/food/soup.png",
+      "packs/icons/food/steak.png"
+     ]
+    },
+    {
+     "name": "magic",
+     "animation": false,
+     "files": [
+      "packs/icons/magic/blue_spellbook.png",
+      "packs/icons/magic/candle.png",
+      "packs/icons/magic/crystal_ball.png",
+      "packs/icons/magic/empty_bottle.png",
+      "packs/icons/magic/green_potion.png",
+      "packs/icons/magic/ink_bottle.png",
+      "packs/icons/magic/magic_dust.png",
+      "packs/icons/magic/mana_crystal.png",
+      "packs/icons/magic/orange_elixir.png",
+      "packs/icons/magic/purple_potion.png",
+      "packs/icons/magic/quill.png",
+      "packs/icons/magic/red_spellbook.png",
+      "packs/icons/magic/rune_stone.png",
+      "packs/icons/magic/skull.png",
+      "packs/icons/magic/star_fragment.png",
+      "packs/icons/magic/yellow_potion.png"
+     ]
+    },
+    {
+     "name": "materials",
+     "animation": false,
+     "files": [
+      "packs/icons/materials/amethyst.png",
+      "packs/icons/materials/bone.png",
+      "packs/icons/materials/cloth.png",
+      "packs/icons/materials/coal.png",
+      "packs/icons/materials/copper_ore.png",
+      "packs/icons/materials/diamond.png",
+      "packs/icons/materials/gold_ingot.png",
+      "packs/icons/materials/gold_ore.png",
+      "packs/icons/materials/iron_ingot.png",
+      "packs/icons/materials/iron_ore.png",
+      "packs/icons/materials/leather_hide.png",
+      "packs/icons/materials/log.png",
+      "packs/icons/materials/plank.png",
+      "packs/icons/materials/ruby.png",
+      "packs/icons/materials/sapphire.png",
+      "packs/icons/materials/stone.png"
+     ]
+    },
+    {
+     "name": "tools",
+     "animation": false,
+     "files": [
+      "packs/icons/tools/axe.png",
+      "packs/icons/tools/backpack.png",
+      "packs/icons/tools/bucket.png",
+      "packs/icons/tools/coin_pouch.png",
+      "packs/icons/tools/compass.png",
+      "packs/icons/tools/fishing_rod.png",
+      "packs/icons/tools/hammer.png",
+      "packs/icons/tools/hourglass.png",
+      "packs/icons/tools/lantern.png",
+      "packs/icons/tools/letter.png",
+      "packs/icons/tools/map.png",
+      "packs/icons/tools/padlock.png",
+      "packs/icons/tools/pickaxe.png",
+      "packs/icons/tools/rope.png",
+      "packs/icons/tools/shovel.png",
+      "packs/icons/tools/torch.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

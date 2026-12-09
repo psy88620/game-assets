@@ -1,7 +1,8 @@
-"""배포 파일을 만든다: 팩별 ZIP + 전체 ZIP + itch.io 표지(630×500).
+"""배포 파일을 만든다: 팩별 ZIP + 전체 ZIP + itch.io 표지(630×500) + 갤러리용 assets.json.
 
 사용: python tools/pack.py   → dist/ 에 생성 (dist는 git에 넣지 않는다)
 """
+import json
 import sys
 import zipfile
 from pathlib import Path
@@ -65,10 +66,34 @@ def cover(images: list[Image.Image], path: Path) -> None:
     img.save(path)
 
 
+def write_manifest(packs: list[Path]) -> None:
+    """갤러리 페이지(index.html)가 읽는 assets.json. 저장소 루트 기준 상대 경로."""
+    data = {
+        "palette": (ROOT / "palette.hex").read_text().split(),
+        "packs": [
+            {
+                "name": pack.name,
+                "size": Image.open(assets(pack)[0]).width,
+                "groups": [
+                    {
+                        "name": group.name,
+                        "animation": group.name.endswith("_walk"),
+                        "files": [p.relative_to(ROOT).as_posix() for p in assets(group)],
+                    }
+                    for group in sorted(d for d in pack.iterdir() if d.is_dir())
+                ],
+            }
+            for pack in packs
+        ],
+    }
+    (ROOT / "assets.json").write_text(json.dumps(data, indent=1), encoding="utf-8")
+
+
 def main() -> int:
     sys.stdout.reconfigure(encoding="utf-8")
     DIST.mkdir(exist_ok=True)
     packs = [d for d in sorted((ROOT / "packs").iterdir()) if d.is_dir() and assets(d)]
+    write_manifest(packs)
     for pack in packs:
         n = write_zip(DIST / f"game-assets-{pack.name}.zip", f"Game Assets: {pack.name}", [pack])
         stills = [p for p in assets(pack) if "_walk_" not in p.name]   # 애니메이션 프레임은 표지에서 뺀다
