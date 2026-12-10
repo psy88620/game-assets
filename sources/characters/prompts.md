@@ -28,9 +28,9 @@ Frame order: 1 left foot forward, 2 feet together passing, 3 right foot forward,
 Same size and same vertical position in every frame, feet at the bottom of the cell.
 ```
 
-## 공격 애니메이션 (knight_attack.png, 2x2) — 아직 생성 전
+## 공격 애니메이션 (knight_attack.png, 2x2)
 
-작업대 훈련장(옆에서 보는 장면)용. heroes 시트(또는 knight_walk 시트)를 참조 이미지로 넣고:
+작업대 훈련장(옆에서 보는 장면)용. 2026-12-10 생성: knight_walk.png를 참조로 올려(image_references), medium·1:1·transparent, count 2 중 배경이 깨끗한 쪽(job a8ec28a7-a4d6-4b12-8e96-4bbb364adf48). 프롬프트(실제로는 머리색·갑옷색과 '무릎 굽힘' 등을 조금 더 적음):
 ```
 Pixel art sword attack animation frames of the armored knight with sword from the reference sheet:
 exactly the same character design, colors, armor, hair and pixel style, but seen from the SIDE, facing RIGHT.

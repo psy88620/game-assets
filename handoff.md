@@ -26,9 +26,9 @@
 - `check.py`: `backgrounds` 팩(크기 자유) 추가, Pillow 버전에 따라 `get_flattened_data`/`getdata` 둘 다 됨.
 - `pack.py`: 64px보다 큰 팩(배경)은 격자 표지를 만들지 않음. README.txt에 코드로 찍은 그림 표시.
 - 갤러리: Tiles·Backgrounds 탭, 정사각형이 아닌 그림은 비율 유지·실제 크기 표시.
-- **남은 것: 기사 공격 4자세(옆모습)**. 프롬프트는 `sources/characters/prompts.md` 맨 아래. 크레딧 0.73이라 못 만듦
-  (gpt_image_2_6 시트 1장 0.75). 충전하거나 Seedream 무제한으로 만들면 → process.py → `packs/characters/knight_attack/`
-  → 작업대 `px.js`의 `PX_SRC`에 kn0~kn3, `PX_SCENES`에 'arena' 추가.
+- 기사 공격 4자세(옆모습) `characters/knight_attack/` 완료(gpt_image_2_6, 프롬프트는 `sources/characters/prompts.md` 맨 아래).
+  `pack.py`가 `_attack` 묶음도 애니메이션으로 표시. 크레딧 약 199 남음(2026-12-10).
+- `process.py`도 Pillow 버전 호환으로 고침.
 - 릴리스 v1.0 ZIP에는 새 그림이 없음. 새 릴리스(v1.1)에 `dist/*.zip`(tiles·backgrounds 포함)을 올려야 함.
 
 ## 작업 순서 (에셋 추가할 때)

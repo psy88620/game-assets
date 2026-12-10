@@ -67,6 +67,16 @@
      ]
     },
     {
+     "name": "knight_attack",
+     "animation": true,
+     "files": [
+      "packs/characters/knight_attack/knight_attack_1.png",
+      "packs/characters/knight_attack/knight_attack_2.png",
+      "packs/characters/knight_attack/knight_attack_3.png",
+      "packs/characters/knight_attack/knight_attack_4.png"
+     ]
+    },
+    {
      "name": "knight_walk",
      "animation": true,
      "files": [

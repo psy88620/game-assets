@@ -65,7 +65,7 @@ def key_out(img, key, tol):
     out = Image.new("RGBA", img.size)
     out.putdata([
         (0, 0, 0, 0) if sum((a - b) ** 2 for a, b in zip(p[:3], key)) <= tol2 else p
-        for p in img.get_flattened_data()
+        for p in getattr(img, "get_flattened_data", img.getdata)()
     ])
     return out
 
@@ -153,7 +153,7 @@ def apply_palette(icon, palette):
     out = Image.new("RGBA", icon.size, (0, 0, 0, 0))
     pixels = [
         (*cache.setdefault(p[:3], nearest(p[:3], palette)), 255) if p[3] >= ALPHA_CUT else (0, 0, 0, 0)
-        for p in icon.get_flattened_data()
+        for p in getattr(icon, "get_flattened_data", icon.getdata)()
     ]
     out.putdata(pixels)
     return out
