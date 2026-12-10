@@ -102,6 +102,13 @@
   갤러리 위쪽 걷는 기사와 README 움짤은 `knight_walk4/knight_right_*`, `knight_walk4/_walk.gif`.
 - `pack.py` HERO_ORDER: 영웅 기사·궁수·마법사·도적·사제·야만전사 → 주민 대장장이·농부·상인 순으로 매니페스트에 적음.
 
+## 2026-12-10 (5): 화려한 이펙트 24종 (에셋 1267장)
+
+- 시트 6장 `sources/effects/fx_{elements,arcane,strikes,status,rewards,projectiles2}.png`, 참조는 `fx_magic.png`(style), 약 4.5크레딧(남은 약 133).
+  프롬프트: "… same pixel art style … but much more flashy and spectacular: bright saturated colors, glowing cores, sparkles … Row N: <이름>, <4프레임 설명>".
+- 처리 `--anchor center --uniform`. 뒤처리: 테두리 투명과 이어진 무채색 어두운 칸(배경 찌꺼기)을 지움(마법진 3프레임의 사각 배경 등). 운석 4프레임의 연기는 지우면 안 돼서 다시 뽑음.
+- 작업대 `LOOP_FX`(제자리 반복 포함)·`PROJ_FX`(투사체), 이펙트 카드는 3번째 프레임으로 보여 줌.
+
 ## 다음에 할 일
 
 1. 타일 프롬프트 보강: "each tile fills its square edge to edge, no frame or outline",
