@@ -14,7 +14,7 @@
 
 - 저장소: https://github.com/psy88620/game-assets
 - 갤러리: https://psy88620.github.io/game-assets/ (`index.html`이 `assets.json`을 읽음)
-- 릴리스: v1.1 (전체 + 팩별 ZIP 7개), v1.0
+- 릴리스: v1.2 (최신, 1171장), v1.1, v1.0
 - itch.io: 소개 문구는 준비됨(`dist/itch-page.md`, git 제외). 업로드는 직접 해야 함.
 
 ## 2026-12-10: gamefx-workbench 연동
@@ -98,7 +98,7 @@
 
 ## 2026-12-10 (4): 기사 옆모습 정리 (에셋 1171장)
 
-- 기사 옆 걷기(`knight_walk/`)·옆 공격(`knight_attack/`) 삭제: 4방향 걷기·전투 자세로 대신함. v1.1 ZIP에는 아직 들어 있음.
+- 기사 옆 걷기(`knight_walk/`)·옆 공격(`knight_attack/`) 삭제: 4방향 걷기·전투 자세로 대신함. v1.2 릴리스부터 빠짐(v1.1 ZIP에는 남아 있음).
   갤러리 위쪽 걷는 기사와 README 움짤은 `knight_walk4/knight_right_*`, `knight_walk4/_walk.gif`.
 - `pack.py` HERO_ORDER: 영웅 기사·궁수·마법사·도적·사제·야만전사 → 주민 대장장이·농부·상인 순으로 매니페스트에 적음.
 
