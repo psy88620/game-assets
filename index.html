@@ -153,6 +153,8 @@
     .detail .big { height: 192px; }
     .detail .big img { width: 192px; height: 192px; }
   }
+.lead.small { font-size: 14px; opacity: .8; margin-top: 16px; }
+.lead.small a { color: inherit; }
 </style>
 </head>
 <body>
@@ -160,12 +162,14 @@
 <header>
   <div class="wrap">
     <h1>Pixel Fantasy RPG Pack</h1>
-    <p class="lead">97 item icons, 27 heroes and monsters, training props, 16×16 dungeon tiles and a castle background, all drawn from one 32‑color palette so they sit together in the same game. Free for any project, commercial too. No credit needed.</p>
+    <p class="lead">27 heroes and monsters that walk in four directions, 12 animated effects, 97 item icons, HUD icons, decor, 16×16 dungeon tiles and a castle background, all drawn from one 32‑color palette so they sit together in the same game. Free for any project, commercial too. No credit needed.</p>
     <div class="downloads">
       <a class="btn" href="https://github.com/psy88620/game-assets/releases/latest/download/game-assets-all.zip">Download everything (ZIP)</a>
       <a class="btn quiet" href="https://github.com/psy88620/game-assets/releases/latest/download/game-assets-icons.zip">Icons only</a>
       <a class="btn quiet" href="https://github.com/psy88620/game-assets/releases/latest/download/game-assets-characters.zip">Characters only</a>
+      <a class="btn quiet" href="https://github.com/psy88620/game-assets/releases/latest/download/game-assets-effects.zip">Effects only</a>
     </div>
+    <p class="lead small">Want a bigger preview, direction-by-direction playback, sprite sheets at 2× or 4×, or engine import settings? Open the same assets in the <a href="https://psy88620.github.io/gamefx-workbench/#assets">Game FX Workbench</a>, where they also drive the game-feel demo stages.</p>
   </div>
   <div class="field" aria-hidden="true">
     <img class="walker" id="walker" src="packs/characters/knight_walk/knight_walk_1.png" alt="">
@@ -219,8 +223,11 @@ const GROUP_LABELS = {
   materials: "Materials", tools: "Tools", heroes: "Heroes & villagers",
   monsters: "Monsters I", monsters_2: "Monsters II", knight_walk: "Knight walk cycle", knight_attack: "Knight sword attack",
   props: "Training props", extras: "Extras", dungeon: "Dungeon", castle: "Castle",
+  decor: "Decor & terrain", hud: "HUD & cursors",
+  slash: "Slash", hit_spark: "Hit spark", explosion: "Explosion", smoke: "Smoke", fireball: "Fireball", ice_shard: "Ice shard",
+  lightning_ball: "Lightning ball", magic_orb: "Magic orb", heal: "Heal", level_up: "Level up", shockwave: "Shockwave", lightning_strike: "Lightning strike",
 };
-const PACK_LABELS = { icons: "Icons", characters: "Characters", tiles: "Tiles", backgrounds: "Backgrounds" };
+const PACK_LABELS = { characters: "Characters", effects: "Effects", icons: "Icons", objects: "Objects", ui: "UI", tiles: "Tiles", backgrounds: "Backgrounds" };
 const FRAME_MS = 160;
 
 const state = { pack: null, group: "all", query: "", selected: null };
@@ -233,7 +240,7 @@ const pretty = (path) => {
   const n = fileName(path).replace(/_/g, " ");
   return n.charAt(0).toUpperCase() + n.slice(1);
 };
-const groupLabel = (name) => GROUP_LABELS[name] || name;
+const groupLabel = (name) => GROUP_LABELS[name] || (name.endsWith("_walk4") ? `${name.slice(0, -6).replace(/_/g, " ").replace(/^./, (c) => c.toUpperCase())}, 4-direction walk` : name);
 const el = (tag, props = {}, children = []) => {
   const node = Object.assign(document.createElement(tag), props);
   children.forEach((c) => node.append(c));
@@ -318,7 +325,9 @@ function renderDetail() {
   ];
   if (it.group.animation) {
     // 고른 프레임부터 차례로 재생하고, 프레임 전체를 아래에 늘어놓는다
-    const frames = it.group.files;
+    // 4방향 걷기는 고른 프레임과 같은 방향 줄만 재생
+    const dir = (it.path.match(/_(down|left|right|up)_\d+\.png$/) || [])[1];
+    const frames = dir ? it.group.files.filter((f) => f.includes(`_${dir}_`)) : it.group.files;
     let i = frames.indexOf(it.path);
     if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
       animTimer = setInterval(() => { i = (i + 1) % frames.length; big.src = frames[i]; }, FRAME_MS);

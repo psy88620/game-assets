@@ -79,7 +79,7 @@ def write_manifest(packs: list[Path]) -> None:
                 "groups": [
                     {
                         "name": group.name,
-                        "animation": group.name.endswith(("_walk", "_attack")),
+                        "animation": group.name.endswith(("_walk", "_attack", "_walk4")) or pack.name == "effects",
                         "files": [p.relative_to(ROOT).as_posix() for p in assets(group)],
                     }
                     for group in sorted(d for d in pack.iterdir() if d.is_dir())
@@ -98,7 +98,7 @@ def main() -> int:
     write_manifest(packs)
     for pack in packs:
         n = write_zip(DIST / f"game-assets-{pack.name}.zip", f"Game Assets: {pack.name}", [pack])
-        stills = [p for p in assets(pack) if "_walk_" not in p.name and "_attack_" not in p.name]   # 애니메이션 프레임은 표지에서 뺀다
+        stills = [p for p in assets(pack) if not p.parent.name.endswith(("_walk", "_attack", "_walk4")) and not (pack.name == "effects" and not p.stem.endswith("_2"))]   # 애니메이션 프레임은 표지에서 뺀다
         if Image.open(stills[0]).width <= 64:   # 배경처럼 큰 그림은 격자 표지를 만들지 않음
             cover([Image.open(p) for p in stills], DIST / f"cover-{pack.name}.png")
         print(f"{pack.name}: {n}개 → game-assets-{pack.name}.zip, cover-{pack.name}.png")

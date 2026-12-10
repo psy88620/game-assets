@@ -43,3 +43,11 @@ limited 32-color palette, fully transparent background, no text, no labels, no g
 ```
 후처리: `python tools/process.py sources/characters/knight_attack.png packs/characters/knight_attack --grid 2x2 --size 32 --uniform --anchor bottom --method mode --names knight_attack_1,knight_attack_2,knight_attack_3,knight_attack_4`
 (Seedream이면 배경 키 `--key b23c70 --key-tol 60` 추가)
+
+## 4방향 걷기 (2026-12-10, gpt_image_2_6 medium 1:1 transparent, 참조 = refs/<이름>.png)
+
+```
+Pixel art 4-direction walk cycle sprite sheet of the character in the reference image (<짧은 묘사>): exactly the same character design, colors, proportions and pixel style. Strict 4x4 grid of 16 equal square cells with generous empty space between cells. Row 1: walking DOWN toward the camera (front view). Row 2: walking LEFT (side view facing left). Row 3: walking RIGHT (side view facing right). Row 4: walking UP away from the camera (back view, <뒤에서 보이는 것>). Each row has 4 frames in order: left foot forward, passing, right foot forward, passing. Same body size and same vertical position in every cell, feet at the bottom of the cell, character centered in its cell. Cute chibi proportions with a large head like the reference. 32x32 pixel art style scaled up, crisp hard pixel edges, no anti-aliasing, 1-pixel dark outline, limited 32-color palette, top-left light source, fully transparent background, no text, no labels, no arrows, no grid lines, no shadows on the ground.
+```
+
+네 발 짐승·날짐승·슬라임·미믹은 동작만 바꿈(scurry/trot/wing-flap/squash-and-stretch hop/floating). 이펙트·장식·HUD 시트는 `sources/icons/magic.png`를 화풍 참조로 씀.

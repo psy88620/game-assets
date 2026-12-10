@@ -69,6 +69,21 @@
   → 이 처리를 `process.py`에 타일 모드로 넣을 것 (아직 안 함, 시험은 임시 스크립트)
 - `packs/tiles/`에는 아직 아무것도 넣지 않음
 
+## 2026-12-10 (2): 4방향 걷기·이펙트·사물·UI (에셋 655장)
+
+- gpt_image_2_6로 시트 31장(약 23크레딧, 남은 크레딧 약 175): 캐릭터 27종 4방향 걷기, 이펙트 시트 3장, 장식 1장, HUD 1장.
+  원본 시트는 `sources/characters/walk4/`, `sources/effects/`, `sources/objects/`, `sources/ui/`.
+- 걷기 프롬프트 요령: `sources/characters/refs/<이름>.png`(32px 결과에 맞춘 원본 크롭)를 raw.githubusercontent 주소로
+  `media_import_url` → `image_references`. "Strict 4x4 grid … Row 1 DOWN, Row 2 LEFT, Row 3 RIGHT, Row 4 UP (back view)" (전문은 prompts.md).
+  처리: `process.py <시트> packs/characters/<이름>_walk4 --grid 4x4 --size 32 --uniform --anchor bottom --method mode --names <이름>_<방향>_<n>…`
+- barbarian 참조 그림은 Higgsfield 검열에 걸림 → 기사 참조 + 글 설명으로 새로 그림(원래 32px 야만전사와 조금 다름).
+- blacksmith는 오른쪽 줄도 왼쪽을 봐서 `right_n` = `left_n` 좌우 반전으로 바꿈. 좌우 점검 스크립트는 왼쪽 프레임을 뒤집어 오른쪽과 비교.
+- 이펙트: `packs/effects/<효과>/<효과>_1..4`(묶음마다 애니메이션), 처리는 `--anchor center --uniform`. 충격파 4프레임은 거의 비어 있음.
+- `check.py` SIZES에 effects·objects·ui(32px). `pack.py`: `_walk4` 묶음과 effects 팩을 애니메이션으로, 표지에서 애니메이션 프레임 제외.
+- 갤러리: Effects·Objects·UI 탭, 4방향 걷기는 고른 방향만 재생, 작업대 에셋 화면으로 가는 링크, Effects ZIP 버튼.
+- **릴리스 v1.1 아직 못 함**: `gh`가 로그인 안 돼 있음. `gh auth login` 뒤
+  `gh release create v1.1 dist/*.zip -R psy88620/game-assets` (Effects only 버튼은 그때부터 동작).
+
 ## 다음에 할 일
 
 1. 타일 프롬프트 보강: "each tile fills its square edge to edge, no frame or outline",
@@ -76,7 +91,9 @@
 2. 생성 → 타일 모드 처리 → 3×3 반복 확인 → 실패한 타일만 다시 생성
 3. 깊은 물 색: 팔레트에 맞게 남색(1d2b6e/2f5fd0 쪽)으로 나오도록 프롬프트나 매핑 조정
 4. `packs/tiles/`(16px) 추가 → check → pack → 갤러리 탭에 Tiles 이름 추가(`index.html`의 PACK_LABELS)
-5. 4단계 UI 팩
+5. UI 팩 나머지: 9분할 창·버튼·체력바 막대·숫자 글꼴
+5-1. 전투 자세: 영웅 공격·피격·쓰러짐, 몬스터 피격·쓰러짐 (4방향 걷기와 같은 참조 방식)
+5-2. 지형 오토타일(풀·흙·물 경계), 움직이는 횃불·동전 회전
 6. 새 릴리스(v1.1) 배포, itch.io 갱신
 
 ## 알려진 작은 문제

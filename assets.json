@@ -52,6 +52,270 @@
    "size": 32,
    "groups": [
     {
+     "name": "archer_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/archer_walk4/archer_down_1.png",
+      "packs/characters/archer_walk4/archer_down_2.png",
+      "packs/characters/archer_walk4/archer_down_3.png",
+      "packs/characters/archer_walk4/archer_down_4.png",
+      "packs/characters/archer_walk4/archer_left_1.png",
+      "packs/characters/archer_walk4/archer_left_2.png",
+      "packs/characters/archer_walk4/archer_left_3.png",
+      "packs/characters/archer_walk4/archer_left_4.png",
+      "packs/characters/archer_walk4/archer_right_1.png",
+      "packs/characters/archer_walk4/archer_right_2.png",
+      "packs/characters/archer_walk4/archer_right_3.png",
+      "packs/characters/archer_walk4/archer_right_4.png",
+      "packs/characters/archer_walk4/archer_up_1.png",
+      "packs/characters/archer_walk4/archer_up_2.png",
+      "packs/characters/archer_walk4/archer_up_3.png",
+      "packs/characters/archer_walk4/archer_up_4.png"
+     ]
+    },
+    {
+     "name": "baby_dragon_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/baby_dragon_walk4/baby_dragon_down_1.png",
+      "packs/characters/baby_dragon_walk4/baby_dragon_down_2.png",
+      "packs/characters/baby_dragon_walk4/baby_dragon_down_3.png",
+      "packs/characters/baby_dragon_walk4/baby_dragon_down_4.png",
+      "packs/characters/baby_dragon_walk4/baby_dragon_left_1.png",
+      "packs/characters/baby_dragon_walk4/baby_dragon_left_2.png",
+      "packs/characters/baby_dragon_walk4/baby_dragon_left_3.png",
+      "packs/characters/baby_dragon_walk4/baby_dragon_left_4.png",
+      "packs/characters/baby_dragon_walk4/baby_dragon_right_1.png",
+      "packs/characters/baby_dragon_walk4/baby_dragon_right_2.png",
+      "packs/characters/baby_dragon_walk4/baby_dragon_right_3.png",
+      "packs/characters/baby_dragon_walk4/baby_dragon_right_4.png",
+      "packs/characters/baby_dragon_walk4/baby_dragon_up_1.png",
+      "packs/characters/baby_dragon_walk4/baby_dragon_up_2.png",
+      "packs/characters/baby_dragon_walk4/baby_dragon_up_3.png",
+      "packs/characters/baby_dragon_walk4/baby_dragon_up_4.png"
+     ]
+    },
+    {
+     "name": "barbarian_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/barbarian_walk4/barbarian_down_1.png",
+      "packs/characters/barbarian_walk4/barbarian_down_2.png",
+      "packs/characters/barbarian_walk4/barbarian_down_3.png",
+      "packs/characters/barbarian_walk4/barbarian_down_4.png",
+      "packs/characters/barbarian_walk4/barbarian_left_1.png",
+      "packs/characters/barbarian_walk4/barbarian_left_2.png",
+      "packs/characters/barbarian_walk4/barbarian_left_3.png",
+      "packs/characters/barbarian_walk4/barbarian_left_4.png",
+      "packs/characters/barbarian_walk4/barbarian_right_1.png",
+      "packs/characters/barbarian_walk4/barbarian_right_2.png",
+      "packs/characters/barbarian_walk4/barbarian_right_3.png",
+      "packs/characters/barbarian_walk4/barbarian_right_4.png",
+      "packs/characters/barbarian_walk4/barbarian_up_1.png",
+      "packs/characters/barbarian_walk4/barbarian_up_2.png",
+      "packs/characters/barbarian_walk4/barbarian_up_3.png",
+      "packs/characters/barbarian_walk4/barbarian_up_4.png"
+     ]
+    },
+    {
+     "name": "bat_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/bat_walk4/bat_down_1.png",
+      "packs/characters/bat_walk4/bat_down_2.png",
+      "packs/characters/bat_walk4/bat_down_3.png",
+      "packs/characters/bat_walk4/bat_down_4.png",
+      "packs/characters/bat_walk4/bat_left_1.png",
+      "packs/characters/bat_walk4/bat_left_2.png",
+      "packs/characters/bat_walk4/bat_left_3.png",
+      "packs/characters/bat_walk4/bat_left_4.png",
+      "packs/characters/bat_walk4/bat_right_1.png",
+      "packs/characters/bat_walk4/bat_right_2.png",
+      "packs/characters/bat_walk4/bat_right_3.png",
+      "packs/characters/bat_walk4/bat_right_4.png",
+      "packs/characters/bat_walk4/bat_up_1.png",
+      "packs/characters/bat_walk4/bat_up_2.png",
+      "packs/characters/bat_walk4/bat_up_3.png",
+      "packs/characters/bat_walk4/bat_up_4.png"
+     ]
+    },
+    {
+     "name": "blacksmith_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/blacksmith_walk4/blacksmith_down_1.png",
+      "packs/characters/blacksmith_walk4/blacksmith_down_2.png",
+      "packs/characters/blacksmith_walk4/blacksmith_down_3.png",
+      "packs/characters/blacksmith_walk4/blacksmith_down_4.png",
+      "packs/characters/blacksmith_walk4/blacksmith_left_1.png",
+      "packs/characters/blacksmith_walk4/blacksmith_left_2.png",
+      "packs/characters/blacksmith_walk4/blacksmith_left_3.png",
+      "packs/characters/blacksmith_walk4/blacksmith_left_4.png",
+      "packs/characters/blacksmith_walk4/blacksmith_right_1.png",
+      "packs/characters/blacksmith_walk4/blacksmith_right_2.png",
+      "packs/characters/blacksmith_walk4/blacksmith_right_3.png",
+      "packs/characters/blacksmith_walk4/blacksmith_right_4.png",
+      "packs/characters/blacksmith_walk4/blacksmith_up_1.png",
+      "packs/characters/blacksmith_walk4/blacksmith_up_2.png",
+      "packs/characters/blacksmith_walk4/blacksmith_up_3.png",
+      "packs/characters/blacksmith_walk4/blacksmith_up_4.png"
+     ]
+    },
+    {
+     "name": "cleric_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/cleric_walk4/cleric_down_1.png",
+      "packs/characters/cleric_walk4/cleric_down_2.png",
+      "packs/characters/cleric_walk4/cleric_down_3.png",
+      "packs/characters/cleric_walk4/cleric_down_4.png",
+      "packs/characters/cleric_walk4/cleric_left_1.png",
+      "packs/characters/cleric_walk4/cleric_left_2.png",
+      "packs/characters/cleric_walk4/cleric_left_3.png",
+      "packs/characters/cleric_walk4/cleric_left_4.png",
+      "packs/characters/cleric_walk4/cleric_right_1.png",
+      "packs/characters/cleric_walk4/cleric_right_2.png",
+      "packs/characters/cleric_walk4/cleric_right_3.png",
+      "packs/characters/cleric_walk4/cleric_right_4.png",
+      "packs/characters/cleric_walk4/cleric_up_1.png",
+      "packs/characters/cleric_walk4/cleric_up_2.png",
+      "packs/characters/cleric_walk4/cleric_up_3.png",
+      "packs/characters/cleric_walk4/cleric_up_4.png"
+     ]
+    },
+    {
+     "name": "dark_knight_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/dark_knight_walk4/dark_knight_down_1.png",
+      "packs/characters/dark_knight_walk4/dark_knight_down_2.png",
+      "packs/characters/dark_knight_walk4/dark_knight_down_3.png",
+      "packs/characters/dark_knight_walk4/dark_knight_down_4.png",
+      "packs/characters/dark_knight_walk4/dark_knight_left_1.png",
+      "packs/characters/dark_knight_walk4/dark_knight_left_2.png",
+      "packs/characters/dark_knight_walk4/dark_knight_left_3.png",
+      "packs/characters/dark_knight_walk4/dark_knight_left_4.png",
+      "packs/characters/dark_knight_walk4/dark_knight_right_1.png",
+      "packs/characters/dark_knight_walk4/dark_knight_right_2.png",
+      "packs/characters/dark_knight_walk4/dark_knight_right_3.png",
+      "packs/characters/dark_knight_walk4/dark_knight_right_4.png",
+      "packs/characters/dark_knight_walk4/dark_knight_up_1.png",
+      "packs/characters/dark_knight_walk4/dark_knight_up_2.png",
+      "packs/characters/dark_knight_walk4/dark_knight_up_3.png",
+      "packs/characters/dark_knight_walk4/dark_knight_up_4.png"
+     ]
+    },
+    {
+     "name": "farmer_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/farmer_walk4/farmer_down_1.png",
+      "packs/characters/farmer_walk4/farmer_down_2.png",
+      "packs/characters/farmer_walk4/farmer_down_3.png",
+      "packs/characters/farmer_walk4/farmer_down_4.png",
+      "packs/characters/farmer_walk4/farmer_left_1.png",
+      "packs/characters/farmer_walk4/farmer_left_2.png",
+      "packs/characters/farmer_walk4/farmer_left_3.png",
+      "packs/characters/farmer_walk4/farmer_left_4.png",
+      "packs/characters/farmer_walk4/farmer_right_1.png",
+      "packs/characters/farmer_walk4/farmer_right_2.png",
+      "packs/characters/farmer_walk4/farmer_right_3.png",
+      "packs/characters/farmer_walk4/farmer_right_4.png",
+      "packs/characters/farmer_walk4/farmer_up_1.png",
+      "packs/characters/farmer_walk4/farmer_up_2.png",
+      "packs/characters/farmer_walk4/farmer_up_3.png",
+      "packs/characters/farmer_walk4/farmer_up_4.png"
+     ]
+    },
+    {
+     "name": "fire_spirit_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/fire_spirit_walk4/fire_spirit_down_1.png",
+      "packs/characters/fire_spirit_walk4/fire_spirit_down_2.png",
+      "packs/characters/fire_spirit_walk4/fire_spirit_down_3.png",
+      "packs/characters/fire_spirit_walk4/fire_spirit_down_4.png",
+      "packs/characters/fire_spirit_walk4/fire_spirit_left_1.png",
+      "packs/characters/fire_spirit_walk4/fire_spirit_left_2.png",
+      "packs/characters/fire_spirit_walk4/fire_spirit_left_3.png",
+      "packs/characters/fire_spirit_walk4/fire_spirit_left_4.png",
+      "packs/characters/fire_spirit_walk4/fire_spirit_right_1.png",
+      "packs/characters/fire_spirit_walk4/fire_spirit_right_2.png",
+      "packs/characters/fire_spirit_walk4/fire_spirit_right_3.png",
+      "packs/characters/fire_spirit_walk4/fire_spirit_right_4.png",
+      "packs/characters/fire_spirit_walk4/fire_spirit_up_1.png",
+      "packs/characters/fire_spirit_walk4/fire_spirit_up_2.png",
+      "packs/characters/fire_spirit_walk4/fire_spirit_up_3.png",
+      "packs/characters/fire_spirit_walk4/fire_spirit_up_4.png"
+     ]
+    },
+    {
+     "name": "ghost_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/ghost_walk4/ghost_down_1.png",
+      "packs/characters/ghost_walk4/ghost_down_2.png",
+      "packs/characters/ghost_walk4/ghost_down_3.png",
+      "packs/characters/ghost_walk4/ghost_down_4.png",
+      "packs/characters/ghost_walk4/ghost_left_1.png",
+      "packs/characters/ghost_walk4/ghost_left_2.png",
+      "packs/characters/ghost_walk4/ghost_left_3.png",
+      "packs/characters/ghost_walk4/ghost_left_4.png",
+      "packs/characters/ghost_walk4/ghost_right_1.png",
+      "packs/characters/ghost_walk4/ghost_right_2.png",
+      "packs/characters/ghost_walk4/ghost_right_3.png",
+      "packs/characters/ghost_walk4/ghost_right_4.png",
+      "packs/characters/ghost_walk4/ghost_up_1.png",
+      "packs/characters/ghost_walk4/ghost_up_2.png",
+      "packs/characters/ghost_walk4/ghost_up_3.png",
+      "packs/characters/ghost_walk4/ghost_up_4.png"
+     ]
+    },
+    {
+     "name": "goblin_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/goblin_walk4/goblin_down_1.png",
+      "packs/characters/goblin_walk4/goblin_down_2.png",
+      "packs/characters/goblin_walk4/goblin_down_3.png",
+      "packs/characters/goblin_walk4/goblin_down_4.png",
+      "packs/characters/goblin_walk4/goblin_left_1.png",
+      "packs/characters/goblin_walk4/goblin_left_2.png",
+      "packs/characters/goblin_walk4/goblin_left_3.png",
+      "packs/characters/goblin_walk4/goblin_left_4.png",
+      "packs/characters/goblin_walk4/goblin_right_1.png",
+      "packs/characters/goblin_walk4/goblin_right_2.png",
+      "packs/characters/goblin_walk4/goblin_right_3.png",
+      "packs/characters/goblin_walk4/goblin_right_4.png",
+      "packs/characters/goblin_walk4/goblin_up_1.png",
+      "packs/characters/goblin_walk4/goblin_up_2.png",
+      "packs/characters/goblin_walk4/goblin_up_3.png",
+      "packs/characters/goblin_walk4/goblin_up_4.png"
+     ]
+    },
+    {
+     "name": "golem_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/golem_walk4/golem_down_1.png",
+      "packs/characters/golem_walk4/golem_down_2.png",
+      "packs/characters/golem_walk4/golem_down_3.png",
+      "packs/characters/golem_walk4/golem_down_4.png",
+      "packs/characters/golem_walk4/golem_left_1.png",
+      "packs/characters/golem_walk4/golem_left_2.png",
+      "packs/characters/golem_walk4/golem_left_3.png",
+      "packs/characters/golem_walk4/golem_left_4.png",
+      "packs/characters/golem_walk4/golem_right_1.png",
+      "packs/characters/golem_walk4/golem_right_2.png",
+      "packs/characters/golem_walk4/golem_right_3.png",
+      "packs/characters/golem_walk4/golem_right_4.png",
+      "packs/characters/golem_walk4/golem_up_1.png",
+      "packs/characters/golem_walk4/golem_up_2.png",
+      "packs/characters/golem_walk4/golem_up_3.png",
+      "packs/characters/golem_walk4/golem_up_4.png"
+     ]
+    },
+    {
      "name": "heroes",
      "animation": false,
      "files": [
@@ -64,6 +328,28 @@
       "packs/characters/heroes/merchant.png",
       "packs/characters/heroes/rogue.png",
       "packs/characters/heroes/wizard.png"
+     ]
+    },
+    {
+     "name": "imp_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/imp_walk4/imp_down_1.png",
+      "packs/characters/imp_walk4/imp_down_2.png",
+      "packs/characters/imp_walk4/imp_down_3.png",
+      "packs/characters/imp_walk4/imp_down_4.png",
+      "packs/characters/imp_walk4/imp_left_1.png",
+      "packs/characters/imp_walk4/imp_left_2.png",
+      "packs/characters/imp_walk4/imp_left_3.png",
+      "packs/characters/imp_walk4/imp_left_4.png",
+      "packs/characters/imp_walk4/imp_right_1.png",
+      "packs/characters/imp_walk4/imp_right_2.png",
+      "packs/characters/imp_walk4/imp_right_3.png",
+      "packs/characters/imp_walk4/imp_right_4.png",
+      "packs/characters/imp_walk4/imp_up_1.png",
+      "packs/characters/imp_walk4/imp_up_2.png",
+      "packs/characters/imp_walk4/imp_up_3.png",
+      "packs/characters/imp_walk4/imp_up_4.png"
      ]
     },
     {
@@ -84,6 +370,72 @@
       "packs/characters/knight_walk/knight_walk_2.png",
       "packs/characters/knight_walk/knight_walk_3.png",
       "packs/characters/knight_walk/knight_walk_4.png"
+     ]
+    },
+    {
+     "name": "knight_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/knight_walk4/knight_down_1.png",
+      "packs/characters/knight_walk4/knight_down_2.png",
+      "packs/characters/knight_walk4/knight_down_3.png",
+      "packs/characters/knight_walk4/knight_down_4.png",
+      "packs/characters/knight_walk4/knight_left_1.png",
+      "packs/characters/knight_walk4/knight_left_2.png",
+      "packs/characters/knight_walk4/knight_left_3.png",
+      "packs/characters/knight_walk4/knight_left_4.png",
+      "packs/characters/knight_walk4/knight_right_1.png",
+      "packs/characters/knight_walk4/knight_right_2.png",
+      "packs/characters/knight_walk4/knight_right_3.png",
+      "packs/characters/knight_walk4/knight_right_4.png",
+      "packs/characters/knight_walk4/knight_up_1.png",
+      "packs/characters/knight_walk4/knight_up_2.png",
+      "packs/characters/knight_walk4/knight_up_3.png",
+      "packs/characters/knight_walk4/knight_up_4.png"
+     ]
+    },
+    {
+     "name": "merchant_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/merchant_walk4/merchant_down_1.png",
+      "packs/characters/merchant_walk4/merchant_down_2.png",
+      "packs/characters/merchant_walk4/merchant_down_3.png",
+      "packs/characters/merchant_walk4/merchant_down_4.png",
+      "packs/characters/merchant_walk4/merchant_left_1.png",
+      "packs/characters/merchant_walk4/merchant_left_2.png",
+      "packs/characters/merchant_walk4/merchant_left_3.png",
+      "packs/characters/merchant_walk4/merchant_left_4.png",
+      "packs/characters/merchant_walk4/merchant_right_1.png",
+      "packs/characters/merchant_walk4/merchant_right_2.png",
+      "packs/characters/merchant_walk4/merchant_right_3.png",
+      "packs/characters/merchant_walk4/merchant_right_4.png",
+      "packs/characters/merchant_walk4/merchant_up_1.png",
+      "packs/characters/merchant_walk4/merchant_up_2.png",
+      "packs/characters/merchant_walk4/merchant_up_3.png",
+      "packs/characters/merchant_walk4/merchant_up_4.png"
+     ]
+    },
+    {
+     "name": "mimic_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/mimic_walk4/mimic_down_1.png",
+      "packs/characters/mimic_walk4/mimic_down_2.png",
+      "packs/characters/mimic_walk4/mimic_down_3.png",
+      "packs/characters/mimic_walk4/mimic_down_4.png",
+      "packs/characters/mimic_walk4/mimic_left_1.png",
+      "packs/characters/mimic_walk4/mimic_left_2.png",
+      "packs/characters/mimic_walk4/mimic_left_3.png",
+      "packs/characters/mimic_walk4/mimic_left_4.png",
+      "packs/characters/mimic_walk4/mimic_right_1.png",
+      "packs/characters/mimic_walk4/mimic_right_2.png",
+      "packs/characters/mimic_walk4/mimic_right_3.png",
+      "packs/characters/mimic_walk4/mimic_right_4.png",
+      "packs/characters/mimic_walk4/mimic_up_1.png",
+      "packs/characters/mimic_walk4/mimic_up_2.png",
+      "packs/characters/mimic_walk4/mimic_up_3.png",
+      "packs/characters/mimic_walk4/mimic_up_4.png"
      ]
     },
     {
@@ -117,6 +469,50 @@
      ]
     },
     {
+     "name": "mushroom_monster_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/mushroom_monster_walk4/mushroom_monster_down_1.png",
+      "packs/characters/mushroom_monster_walk4/mushroom_monster_down_2.png",
+      "packs/characters/mushroom_monster_walk4/mushroom_monster_down_3.png",
+      "packs/characters/mushroom_monster_walk4/mushroom_monster_down_4.png",
+      "packs/characters/mushroom_monster_walk4/mushroom_monster_left_1.png",
+      "packs/characters/mushroom_monster_walk4/mushroom_monster_left_2.png",
+      "packs/characters/mushroom_monster_walk4/mushroom_monster_left_3.png",
+      "packs/characters/mushroom_monster_walk4/mushroom_monster_left_4.png",
+      "packs/characters/mushroom_monster_walk4/mushroom_monster_right_1.png",
+      "packs/characters/mushroom_monster_walk4/mushroom_monster_right_2.png",
+      "packs/characters/mushroom_monster_walk4/mushroom_monster_right_3.png",
+      "packs/characters/mushroom_monster_walk4/mushroom_monster_right_4.png",
+      "packs/characters/mushroom_monster_walk4/mushroom_monster_up_1.png",
+      "packs/characters/mushroom_monster_walk4/mushroom_monster_up_2.png",
+      "packs/characters/mushroom_monster_walk4/mushroom_monster_up_3.png",
+      "packs/characters/mushroom_monster_walk4/mushroom_monster_up_4.png"
+     ]
+    },
+    {
+     "name": "orc_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/orc_walk4/orc_down_1.png",
+      "packs/characters/orc_walk4/orc_down_2.png",
+      "packs/characters/orc_walk4/orc_down_3.png",
+      "packs/characters/orc_walk4/orc_down_4.png",
+      "packs/characters/orc_walk4/orc_left_1.png",
+      "packs/characters/orc_walk4/orc_left_2.png",
+      "packs/characters/orc_walk4/orc_left_3.png",
+      "packs/characters/orc_walk4/orc_left_4.png",
+      "packs/characters/orc_walk4/orc_right_1.png",
+      "packs/characters/orc_walk4/orc_right_2.png",
+      "packs/characters/orc_walk4/orc_right_3.png",
+      "packs/characters/orc_walk4/orc_right_4.png",
+      "packs/characters/orc_walk4/orc_up_1.png",
+      "packs/characters/orc_walk4/orc_up_2.png",
+      "packs/characters/orc_walk4/orc_up_3.png",
+      "packs/characters/orc_walk4/orc_up_4.png"
+     ]
+    },
+    {
      "name": "props",
      "animation": false,
      "files": [
@@ -124,6 +520,330 @@
       "packs/characters/props/training_dummy_down.png",
       "packs/characters/props/training_dummy_hit.png",
       "packs/characters/props/training_dummy_hit2.png"
+     ]
+    },
+    {
+     "name": "rat_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/rat_walk4/rat_down_1.png",
+      "packs/characters/rat_walk4/rat_down_2.png",
+      "packs/characters/rat_walk4/rat_down_3.png",
+      "packs/characters/rat_walk4/rat_down_4.png",
+      "packs/characters/rat_walk4/rat_left_1.png",
+      "packs/characters/rat_walk4/rat_left_2.png",
+      "packs/characters/rat_walk4/rat_left_3.png",
+      "packs/characters/rat_walk4/rat_left_4.png",
+      "packs/characters/rat_walk4/rat_right_1.png",
+      "packs/characters/rat_walk4/rat_right_2.png",
+      "packs/characters/rat_walk4/rat_right_3.png",
+      "packs/characters/rat_walk4/rat_right_4.png",
+      "packs/characters/rat_walk4/rat_up_1.png",
+      "packs/characters/rat_walk4/rat_up_2.png",
+      "packs/characters/rat_walk4/rat_up_3.png",
+      "packs/characters/rat_walk4/rat_up_4.png"
+     ]
+    },
+    {
+     "name": "rogue_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/rogue_walk4/rogue_down_1.png",
+      "packs/characters/rogue_walk4/rogue_down_2.png",
+      "packs/characters/rogue_walk4/rogue_down_3.png",
+      "packs/characters/rogue_walk4/rogue_down_4.png",
+      "packs/characters/rogue_walk4/rogue_left_1.png",
+      "packs/characters/rogue_walk4/rogue_left_2.png",
+      "packs/characters/rogue_walk4/rogue_left_3.png",
+      "packs/characters/rogue_walk4/rogue_left_4.png",
+      "packs/characters/rogue_walk4/rogue_right_1.png",
+      "packs/characters/rogue_walk4/rogue_right_2.png",
+      "packs/characters/rogue_walk4/rogue_right_3.png",
+      "packs/characters/rogue_walk4/rogue_right_4.png",
+      "packs/characters/rogue_walk4/rogue_up_1.png",
+      "packs/characters/rogue_walk4/rogue_up_2.png",
+      "packs/characters/rogue_walk4/rogue_up_3.png",
+      "packs/characters/rogue_walk4/rogue_up_4.png"
+     ]
+    },
+    {
+     "name": "skeleton_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/skeleton_walk4/skeleton_down_1.png",
+      "packs/characters/skeleton_walk4/skeleton_down_2.png",
+      "packs/characters/skeleton_walk4/skeleton_down_3.png",
+      "packs/characters/skeleton_walk4/skeleton_down_4.png",
+      "packs/characters/skeleton_walk4/skeleton_left_1.png",
+      "packs/characters/skeleton_walk4/skeleton_left_2.png",
+      "packs/characters/skeleton_walk4/skeleton_left_3.png",
+      "packs/characters/skeleton_walk4/skeleton_left_4.png",
+      "packs/characters/skeleton_walk4/skeleton_right_1.png",
+      "packs/characters/skeleton_walk4/skeleton_right_2.png",
+      "packs/characters/skeleton_walk4/skeleton_right_3.png",
+      "packs/characters/skeleton_walk4/skeleton_right_4.png",
+      "packs/characters/skeleton_walk4/skeleton_up_1.png",
+      "packs/characters/skeleton_walk4/skeleton_up_2.png",
+      "packs/characters/skeleton_walk4/skeleton_up_3.png",
+      "packs/characters/skeleton_walk4/skeleton_up_4.png"
+     ]
+    },
+    {
+     "name": "slime_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/slime_walk4/slime_down_1.png",
+      "packs/characters/slime_walk4/slime_down_2.png",
+      "packs/characters/slime_walk4/slime_down_3.png",
+      "packs/characters/slime_walk4/slime_down_4.png",
+      "packs/characters/slime_walk4/slime_left_1.png",
+      "packs/characters/slime_walk4/slime_left_2.png",
+      "packs/characters/slime_walk4/slime_left_3.png",
+      "packs/characters/slime_walk4/slime_left_4.png",
+      "packs/characters/slime_walk4/slime_right_1.png",
+      "packs/characters/slime_walk4/slime_right_2.png",
+      "packs/characters/slime_walk4/slime_right_3.png",
+      "packs/characters/slime_walk4/slime_right_4.png",
+      "packs/characters/slime_walk4/slime_up_1.png",
+      "packs/characters/slime_walk4/slime_up_2.png",
+      "packs/characters/slime_walk4/slime_up_3.png",
+      "packs/characters/slime_walk4/slime_up_4.png"
+     ]
+    },
+    {
+     "name": "spider_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/spider_walk4/spider_down_1.png",
+      "packs/characters/spider_walk4/spider_down_2.png",
+      "packs/characters/spider_walk4/spider_down_3.png",
+      "packs/characters/spider_walk4/spider_down_4.png",
+      "packs/characters/spider_walk4/spider_left_1.png",
+      "packs/characters/spider_walk4/spider_left_2.png",
+      "packs/characters/spider_walk4/spider_left_3.png",
+      "packs/characters/spider_walk4/spider_left_4.png",
+      "packs/characters/spider_walk4/spider_right_1.png",
+      "packs/characters/spider_walk4/spider_right_2.png",
+      "packs/characters/spider_walk4/spider_right_3.png",
+      "packs/characters/spider_walk4/spider_right_4.png",
+      "packs/characters/spider_walk4/spider_up_1.png",
+      "packs/characters/spider_walk4/spider_up_2.png",
+      "packs/characters/spider_walk4/spider_up_3.png",
+      "packs/characters/spider_walk4/spider_up_4.png"
+     ]
+    },
+    {
+     "name": "treant_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/treant_walk4/treant_down_1.png",
+      "packs/characters/treant_walk4/treant_down_2.png",
+      "packs/characters/treant_walk4/treant_down_3.png",
+      "packs/characters/treant_walk4/treant_down_4.png",
+      "packs/characters/treant_walk4/treant_left_1.png",
+      "packs/characters/treant_walk4/treant_left_2.png",
+      "packs/characters/treant_walk4/treant_left_3.png",
+      "packs/characters/treant_walk4/treant_left_4.png",
+      "packs/characters/treant_walk4/treant_right_1.png",
+      "packs/characters/treant_walk4/treant_right_2.png",
+      "packs/characters/treant_walk4/treant_right_3.png",
+      "packs/characters/treant_walk4/treant_right_4.png",
+      "packs/characters/treant_walk4/treant_up_1.png",
+      "packs/characters/treant_walk4/treant_up_2.png",
+      "packs/characters/treant_walk4/treant_up_3.png",
+      "packs/characters/treant_walk4/treant_up_4.png"
+     ]
+    },
+    {
+     "name": "wizard_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/wizard_walk4/wizard_down_1.png",
+      "packs/characters/wizard_walk4/wizard_down_2.png",
+      "packs/characters/wizard_walk4/wizard_down_3.png",
+      "packs/characters/wizard_walk4/wizard_down_4.png",
+      "packs/characters/wizard_walk4/wizard_left_1.png",
+      "packs/characters/wizard_walk4/wizard_left_2.png",
+      "packs/characters/wizard_walk4/wizard_left_3.png",
+      "packs/characters/wizard_walk4/wizard_left_4.png",
+      "packs/characters/wizard_walk4/wizard_right_1.png",
+      "packs/characters/wizard_walk4/wizard_right_2.png",
+      "packs/characters/wizard_walk4/wizard_right_3.png",
+      "packs/characters/wizard_walk4/wizard_right_4.png",
+      "packs/characters/wizard_walk4/wizard_up_1.png",
+      "packs/characters/wizard_walk4/wizard_up_2.png",
+      "packs/characters/wizard_walk4/wizard_up_3.png",
+      "packs/characters/wizard_walk4/wizard_up_4.png"
+     ]
+    },
+    {
+     "name": "wolf_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/wolf_walk4/wolf_down_1.png",
+      "packs/characters/wolf_walk4/wolf_down_2.png",
+      "packs/characters/wolf_walk4/wolf_down_3.png",
+      "packs/characters/wolf_walk4/wolf_down_4.png",
+      "packs/characters/wolf_walk4/wolf_left_1.png",
+      "packs/characters/wolf_walk4/wolf_left_2.png",
+      "packs/characters/wolf_walk4/wolf_left_3.png",
+      "packs/characters/wolf_walk4/wolf_left_4.png",
+      "packs/characters/wolf_walk4/wolf_right_1.png",
+      "packs/characters/wolf_walk4/wolf_right_2.png",
+      "packs/characters/wolf_walk4/wolf_right_3.png",
+      "packs/characters/wolf_walk4/wolf_right_4.png",
+      "packs/characters/wolf_walk4/wolf_up_1.png",
+      "packs/characters/wolf_walk4/wolf_up_2.png",
+      "packs/characters/wolf_walk4/wolf_up_3.png",
+      "packs/characters/wolf_walk4/wolf_up_4.png"
+     ]
+    },
+    {
+     "name": "zombie_walk4",
+     "animation": true,
+     "files": [
+      "packs/characters/zombie_walk4/zombie_down_1.png",
+      "packs/characters/zombie_walk4/zombie_down_2.png",
+      "packs/characters/zombie_walk4/zombie_down_3.png",
+      "packs/characters/zombie_walk4/zombie_down_4.png",
+      "packs/characters/zombie_walk4/zombie_left_1.png",
+      "packs/characters/zombie_walk4/zombie_left_2.png",
+      "packs/characters/zombie_walk4/zombie_left_3.png",
+      "packs/characters/zombie_walk4/zombie_left_4.png",
+      "packs/characters/zombie_walk4/zombie_right_1.png",
+      "packs/characters/zombie_walk4/zombie_right_2.png",
+      "packs/characters/zombie_walk4/zombie_right_3.png",
+      "packs/characters/zombie_walk4/zombie_right_4.png",
+      "packs/characters/zombie_walk4/zombie_up_1.png",
+      "packs/characters/zombie_walk4/zombie_up_2.png",
+      "packs/characters/zombie_walk4/zombie_up_3.png",
+      "packs/characters/zombie_walk4/zombie_up_4.png"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "effects",
+   "size": 32,
+   "groups": [
+    {
+     "name": "explosion",
+     "animation": true,
+     "files": [
+      "packs/effects/explosion/explosion_1.png",
+      "packs/effects/explosion/explosion_2.png",
+      "packs/effects/explosion/explosion_3.png",
+      "packs/effects/explosion/explosion_4.png"
+     ]
+    },
+    {
+     "name": "fireball",
+     "animation": true,
+     "files": [
+      "packs/effects/fireball/fireball_1.png",
+      "packs/effects/fireball/fireball_2.png",
+      "packs/effects/fireball/fireball_3.png",
+      "packs/effects/fireball/fireball_4.png"
+     ]
+    },
+    {
+     "name": "heal",
+     "animation": true,
+     "files": [
+      "packs/effects/heal/heal_1.png",
+      "packs/effects/heal/heal_2.png",
+      "packs/effects/heal/heal_3.png",
+      "packs/effects/heal/heal_4.png"
+     ]
+    },
+    {
+     "name": "hit_spark",
+     "animation": true,
+     "files": [
+      "packs/effects/hit_spark/hit_spark_1.png",
+      "packs/effects/hit_spark/hit_spark_2.png",
+      "packs/effects/hit_spark/hit_spark_3.png",
+      "packs/effects/hit_spark/hit_spark_4.png"
+     ]
+    },
+    {
+     "name": "ice_shard",
+     "animation": true,
+     "files": [
+      "packs/effects/ice_shard/ice_shard_1.png",
+      "packs/effects/ice_shard/ice_shard_2.png",
+      "packs/effects/ice_shard/ice_shard_3.png",
+      "packs/effects/ice_shard/ice_shard_4.png"
+     ]
+    },
+    {
+     "name": "level_up",
+     "animation": true,
+     "files": [
+      "packs/effects/level_up/level_up_1.png",
+      "packs/effects/level_up/level_up_2.png",
+      "packs/effects/level_up/level_up_3.png",
+      "packs/effects/level_up/level_up_4.png"
+     ]
+    },
+    {
+     "name": "lightning_ball",
+     "animation": true,
+     "files": [
+      "packs/effects/lightning_ball/lightning_ball_1.png",
+      "packs/effects/lightning_ball/lightning_ball_2.png",
+      "packs/effects/lightning_ball/lightning_ball_3.png",
+      "packs/effects/lightning_ball/lightning_ball_4.png"
+     ]
+    },
+    {
+     "name": "lightning_strike",
+     "animation": true,
+     "files": [
+      "packs/effects/lightning_strike/lightning_strike_1.png",
+      "packs/effects/lightning_strike/lightning_strike_2.png",
+      "packs/effects/lightning_strike/lightning_strike_3.png",
+      "packs/effects/lightning_strike/lightning_strike_4.png"
+     ]
+    },
+    {
+     "name": "magic_orb",
+     "animation": true,
+     "files": [
+      "packs/effects/magic_orb/magic_orb_1.png",
+      "packs/effects/magic_orb/magic_orb_2.png",
+      "packs/effects/magic_orb/magic_orb_3.png",
+      "packs/effects/magic_orb/magic_orb_4.png"
+     ]
+    },
+    {
+     "name": "shockwave",
+     "animation": true,
+     "files": [
+      "packs/effects/shockwave/shockwave_1.png",
+      "packs/effects/shockwave/shockwave_2.png",
+      "packs/effects/shockwave/shockwave_3.png",
+      "packs/effects/shockwave/shockwave_4.png"
+     ]
+    },
+    {
+     "name": "slash",
+     "animation": true,
+     "files": [
+      "packs/effects/slash/slash_1.png",
+      "packs/effects/slash/slash_2.png",
+      "packs/effects/slash/slash_3.png",
+      "packs/effects/slash/slash_4.png"
+     ]
+    },
+    {
+     "name": "smoke",
+     "animation": true,
+     "files": [
+      "packs/effects/smoke/smoke_1.png",
+      "packs/effects/smoke/smoke_2.png",
+      "packs/effects/smoke/smoke_3.png",
+      "packs/effects/smoke/smoke_4.png"
      ]
     }
    ]
@@ -274,6 +994,34 @@
    ]
   },
   {
+   "name": "objects",
+   "size": 32,
+   "groups": [
+    {
+     "name": "decor",
+     "animation": false,
+     "files": [
+      "packs/objects/decor/barrel.png",
+      "packs/objects/decor/board_sign.png",
+      "packs/objects/decor/boulder.png",
+      "packs/objects/decor/bush.png",
+      "packs/objects/decor/crate.png",
+      "packs/objects/decor/door.png",
+      "packs/objects/decor/fence.png",
+      "packs/objects/decor/flower_bush.png",
+      "packs/objects/decor/oak_tree.png",
+      "packs/objects/decor/pine_tree.png",
+      "packs/objects/decor/pot.png",
+      "packs/objects/decor/rocks.png",
+      "packs/objects/decor/signpost.png",
+      "packs/objects/decor/stump.png",
+      "packs/objects/decor/torch.png",
+      "packs/objects/decor/well.png"
+     ]
+    }
+   ]
+  },
+  {
    "name": "tiles",
    "size": 16,
    "groups": [
@@ -287,6 +1035,34 @@
       "packs/tiles/dungeon/spikes.png",
       "packs/tiles/dungeon/wall.png",
       "packs/tiles/dungeon/water.png"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ui",
+   "size": 32,
+   "groups": [
+    {
+     "name": "hud",
+     "animation": false,
+     "files": [
+      "packs/ui/hud/alert_bubble.png",
+      "packs/ui/hud/armor_point.png",
+      "packs/ui/hud/check.png",
+      "packs/ui/hud/cross.png",
+      "packs/ui/hud/crown.png",
+      "packs/ui/hud/cursor_arrow.png",
+      "packs/ui/hud/cursor_hand.png",
+      "packs/ui/hud/heart_empty.png",
+      "packs/ui/hud/heart_full.png",
+      "packs/ui/hud/heart_half.png",
+      "packs/ui/hud/hourglass.png",
+      "packs/ui/hud/mana_empty.png",
+      "packs/ui/hud/mana_full.png",
+      "packs/ui/hud/question_bubble.png",
+      "packs/ui/hud/stat_attack.png",
+      "packs/ui/hud/stat_speed.png"
      ]
     }
    ]
