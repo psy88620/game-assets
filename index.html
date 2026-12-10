@@ -172,7 +172,7 @@
     <p class="lead small">Want a bigger preview, direction-by-direction playback, sprite sheets at 2× or 4×, or engine import settings? Open the same assets in the <a href="https://psy88620.github.io/gamefx-workbench/#assets">Game FX Workbench</a>, where they also drive the game-feel demo stages.</p>
   </div>
   <div class="field" aria-hidden="true">
-    <img class="walker" id="walker" src="packs/characters/knight_walk/knight_walk_1.png" alt="">
+    <img class="walker" id="walker" src="packs/characters/knight_walk4/knight_right_1.png" alt="">
     <div class="ground"></div>
   </div>
 </header>
@@ -357,7 +357,7 @@ function renderPalette() {
 
 function startWalker() {
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const frames = [1, 2, 3, 4].map((n) => `packs/characters/knight_walk/knight_walk_${n}.png`);
+  const frames = [1, 2, 3, 4].map((n) => `packs/characters/knight_walk4/knight_right_${n}.png`);
   let i = 0;
   setInterval(() => { i = (i + 1) % frames.length; $("walker").src = frames[i]; }, FRAME_MS);
 }

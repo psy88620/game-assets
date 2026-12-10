@@ -583,15 +583,15 @@
      "name": "heroes",
      "animation": false,
      "files": [
+      "packs/characters/heroes/knight.png",
       "packs/characters/heroes/archer.png",
+      "packs/characters/heroes/wizard.png",
+      "packs/characters/heroes/rogue.png",
+      "packs/characters/heroes/cleric.png",
       "packs/characters/heroes/barbarian.png",
       "packs/characters/heroes/blacksmith.png",
-      "packs/characters/heroes/cleric.png",
       "packs/characters/heroes/farmer.png",
-      "packs/characters/heroes/knight.png",
-      "packs/characters/heroes/merchant.png",
-      "packs/characters/heroes/rogue.png",
-      "packs/characters/heroes/wizard.png"
+      "packs/characters/heroes/merchant.png"
      ]
     },
     {
@@ -639,16 +639,6 @@
      ]
     },
     {
-     "name": "knight_attack",
-     "animation": true,
-     "files": [
-      "packs/characters/knight_attack/knight_attack_1.png",
-      "packs/characters/knight_attack/knight_attack_2.png",
-      "packs/characters/knight_attack/knight_attack_3.png",
-      "packs/characters/knight_attack/knight_attack_4.png"
-     ]
-    },
-    {
      "name": "knight_combat",
      "animation": true,
      "files": [
@@ -668,16 +658,6 @@
       "packs/characters/knight_combat/knight_death_2.png",
       "packs/characters/knight_combat/knight_death_3.png",
       "packs/characters/knight_combat/knight_death_4.png"
-     ]
-    },
-    {
-     "name": "knight_walk",
-     "animation": true,
-     "files": [
-      "packs/characters/knight_walk/knight_walk_1.png",
-      "packs/characters/knight_walk/knight_walk_2.png",
-      "packs/characters/knight_walk/knight_walk_3.png",
-      "packs/characters/knight_walk/knight_walk_4.png"
      ]
     },
     {

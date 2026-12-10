@@ -96,6 +96,12 @@
 - `pack.py`: `is_anim()`(접미사 _walk·_attack·_walk4·_combat + ANIM_GROUPS 이름 + effects 팩), `_combat`은 대기·공격·피격·쓰러짐 순으로 매니페스트에 적음.
 - 갤러리: 전투·움직이는 묶음 이름, 고른 프레임과 같은 동작 줄만 재생.
 
+## 2026-12-10 (4): 기사 옆모습 정리 (에셋 1171장)
+
+- 기사 옆 걷기(`knight_walk/`)·옆 공격(`knight_attack/`) 삭제: 4방향 걷기·전투 자세로 대신함. v1.1 ZIP에는 아직 들어 있음.
+  갤러리 위쪽 걷는 기사와 README 움짤은 `knight_walk4/knight_right_*`, `knight_walk4/_walk.gif`.
+- `pack.py` HERO_ORDER: 영웅 기사·궁수·마법사·도적·사제·야만전사 → 주민 대장장이·농부·상인 순으로 매니페스트에 적음.
+
 ## 다음에 할 일
 
 1. 타일 프롬프트 보강: "each tile fills its square edge to edge, no frame or outline",

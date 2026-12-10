@@ -71,6 +71,8 @@ def cover(images: list[Image.Image], path: Path) -> None:
 ANIM_SUFFIX = ("_walk", "_attack", "_walk4", "_combat")
 ANIM_GROUPS = {"coin_spin", "gem_sparkle", "chest_opening", "potion_bubble", "torch_flame", "campfire", "door_opening", "banner", "water_anim"}
 COMBAT_ORDER = ["idle", "attack", "hurt", "death"]
+# 영웅(기사 먼저) → 주민 순서. 갤러리·작업대가 이 순서로 보여 줌
+HERO_ORDER = ["knight", "archer", "wizard", "rogue", "cleric", "barbarian", "blacksmith", "farmer", "merchant"]
 
 
 def is_anim(pack: Path, group: Path) -> bool:
@@ -82,6 +84,8 @@ def frames(group: Path) -> list[Path]:
     fs = assets(group)
     if group.name.endswith("_combat"):
         fs.sort(key=lambda p: (COMBAT_ORDER.index(p.stem.split("_")[-2]), p.stem))
+    if group.name == "heroes":
+        fs.sort(key=lambda p: HERO_ORDER.index(p.stem) if p.stem in HERO_ORDER else 99)
     return fs
 
 
