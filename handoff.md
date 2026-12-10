@@ -10,7 +10,7 @@
 | 1 | 아이콘 32px 96개 (`packs/icons/` 6분류 × 16) | 완료, v1.0 배포 |
 | 2 | 캐릭터 32px 27종 + 기사 걷기 4프레임 (`packs/characters/`) | 완료, v1.0 배포 |
 | 3 | 타일 16px | 던전 6종 완료(코드로 찍음, `tools/draw.py`). AI 지형 타일은 시험 1장만 함 (아래) |
-| 4 | UI(버튼·창·체력바 등) | 시작 전 |
+| 4 | UI(버튼·창·체력바 등) | HUD 16 + 창·버튼·막대·숫자 글꼴 완료 (`tools/draw_ui.py`) |
 
 - 저장소: https://github.com/psy88620/game-assets
 - 갤러리: https://psy88620.github.io/game-assets/ (`index.html`이 `assets.json`을 읽음)
@@ -84,6 +84,18 @@
 - **릴리스 v1.1 아직 못 함**: `gh`가 로그인 안 돼 있음. `gh auth login` 뒤
   `gh release create v1.1 dist/*.zip -R psy88620/game-assets` (Effects only 버튼은 그때부터 동작).
 
+## 2026-12-10 (3): 전투 자세·움직이는 사물·UI·오토타일 (에셋 1179장)
+
+- gpt_image_2_6 시트 29장(약 22크레딧, 남은 크레딧 약 145): 27종 전투 자세 `sources/characters/combat/<이름>.png`,
+  움직이는 아이템 `sources/objects/items_anim.png`, 움직이는 사물 `sources/objects/props_anim.png`.
+  참조는 4방향 걷기 원본 시트(`sources/characters/walk4/<이름>.png`) 또는 기존 refs. 프롬프트는 prompts.md.
+  처리: `process.py <시트> packs/characters/<이름>_combat --grid 4x4 --size 32 --uniform --anchor bottom --method mode --names <이름>_<idle|attack|hurt|death>_<n>…`
+  27종 모두 오른쪽을 보는지 눈으로 확인함(미믹은 정면에 가까움).
+- 움직이는 아이템·사물은 묶음 하나가 애니메이션 하나: `icons/coin_spin` `gem_sparkle` `chest_opening` `potion_bubble`, `objects/torch_flame` `campfire` `door_opening` `banner`.
+- `tools/draw_ui.py`(새로): `ui/windows` `ui/buttons` `ui/bars` `ui/font`, `tiles/grass` `tiles/shore` `tiles/water_anim`.
+- `pack.py`: `is_anim()`(접미사 _walk·_attack·_walk4·_combat + ANIM_GROUPS 이름 + effects 팩), `_combat`은 대기·공격·피격·쓰러짐 순으로 매니페스트에 적음.
+- 갤러리: 전투·움직이는 묶음 이름, 고른 프레임과 같은 동작 줄만 재생.
+
 ## 다음에 할 일
 
 1. 타일 프롬프트 보강: "each tile fills its square edge to edge, no frame or outline",
@@ -91,9 +103,7 @@
 2. 생성 → 타일 모드 처리 → 3×3 반복 확인 → 실패한 타일만 다시 생성
 3. 깊은 물 색: 팔레트에 맞게 남색(1d2b6e/2f5fd0 쪽)으로 나오도록 프롬프트나 매핑 조정
 4. `packs/tiles/`(16px) 추가 → check → pack → 갤러리 탭에 Tiles 이름 추가(`index.html`의 PACK_LABELS)
-5. UI 팩 나머지: 9분할 창·버튼·체력바 막대·숫자 글꼴
-5-1. 전투 자세: 영웅 공격·피격·쓰러짐, 몬스터 피격·쓰러짐 (4방향 걷기와 같은 참조 방식)
-5-2. 지형 오토타일(풀·흙·물 경계), 움직이는 횃불·동전 회전
+5. 대화창용 64px 초상화(표정 2~3개), 투사체(화살·마법탄) 따로
 6. 새 릴리스(v1.1) 배포, itch.io 갱신
 
 ## 알려진 작은 문제

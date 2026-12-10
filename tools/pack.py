@@ -68,6 +68,23 @@ def cover(images: list[Image.Image], path: Path) -> None:
     img.save(path)
 
 
+ANIM_SUFFIX = ("_walk", "_attack", "_walk4", "_combat")
+ANIM_GROUPS = {"coin_spin", "gem_sparkle", "chest_opening", "potion_bubble", "torch_flame", "campfire", "door_opening", "banner", "water_anim"}
+COMBAT_ORDER = ["idle", "attack", "hurt", "death"]
+
+
+def is_anim(pack: Path, group: Path) -> bool:
+    return group.name.endswith(ANIM_SUFFIX) or group.name in ANIM_GROUPS or pack.name == "effects"
+
+
+def frames(group: Path) -> list[Path]:
+    """전투 묶음은 대기·공격·피격·쓰러짐 순(시트 줄 순서)으로."""
+    fs = assets(group)
+    if group.name.endswith("_combat"):
+        fs.sort(key=lambda p: (COMBAT_ORDER.index(p.stem.split("_")[-2]), p.stem))
+    return fs
+
+
 def write_manifest(packs: list[Path]) -> None:
     """갤러리 페이지(index.html)가 읽는 assets.json. 저장소 루트 기준 상대 경로."""
     data = {
@@ -79,8 +96,8 @@ def write_manifest(packs: list[Path]) -> None:
                 "groups": [
                     {
                         "name": group.name,
-                        "animation": group.name.endswith(("_walk", "_attack", "_walk4")) or pack.name == "effects",
-                        "files": [p.relative_to(ROOT).as_posix() for p in assets(group)],
+                        "animation": is_anim(pack, group),
+                        "files": [p.relative_to(ROOT).as_posix() for p in frames(group)],
                     }
                     for group in sorted(d for d in pack.iterdir() if d.is_dir())
                 ],
@@ -98,7 +115,7 @@ def main() -> int:
     write_manifest(packs)
     for pack in packs:
         n = write_zip(DIST / f"game-assets-{pack.name}.zip", f"Game Assets: {pack.name}", [pack])
-        stills = [p for p in assets(pack) if not p.parent.name.endswith(("_walk", "_attack", "_walk4")) and not (pack.name == "effects" and not p.stem.endswith("_2"))]   # 애니메이션 프레임은 표지에서 뺀다
+        stills = [p for p in assets(pack) if not is_anim(pack, p.parent) or (pack.name == "effects" and p.stem.endswith("_2"))]   # 애니메이션 프레임은 표지에서 뺀다
         if Image.open(stills[0]).width <= 64:   # 배경처럼 큰 그림은 격자 표지를 만들지 않음
             cover([Image.open(p) for p in stills], DIST / f"cover-{pack.name}.png")
         print(f"{pack.name}: {n}개 → game-assets-{pack.name}.zip, cover-{pack.name}.png")

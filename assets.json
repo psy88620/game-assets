@@ -52,6 +52,28 @@
    "size": 32,
    "groups": [
     {
+     "name": "archer_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/archer_combat/archer_idle_1.png",
+      "packs/characters/archer_combat/archer_idle_2.png",
+      "packs/characters/archer_combat/archer_idle_3.png",
+      "packs/characters/archer_combat/archer_idle_4.png",
+      "packs/characters/archer_combat/archer_attack_1.png",
+      "packs/characters/archer_combat/archer_attack_2.png",
+      "packs/characters/archer_combat/archer_attack_3.png",
+      "packs/characters/archer_combat/archer_attack_4.png",
+      "packs/characters/archer_combat/archer_hurt_1.png",
+      "packs/characters/archer_combat/archer_hurt_2.png",
+      "packs/characters/archer_combat/archer_hurt_3.png",
+      "packs/characters/archer_combat/archer_hurt_4.png",
+      "packs/characters/archer_combat/archer_death_1.png",
+      "packs/characters/archer_combat/archer_death_2.png",
+      "packs/characters/archer_combat/archer_death_3.png",
+      "packs/characters/archer_combat/archer_death_4.png"
+     ]
+    },
+    {
      "name": "archer_walk4",
      "animation": true,
      "files": [
@@ -71,6 +93,28 @@
       "packs/characters/archer_walk4/archer_up_2.png",
       "packs/characters/archer_walk4/archer_up_3.png",
       "packs/characters/archer_walk4/archer_up_4.png"
+     ]
+    },
+    {
+     "name": "baby_dragon_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/baby_dragon_combat/baby_dragon_idle_1.png",
+      "packs/characters/baby_dragon_combat/baby_dragon_idle_2.png",
+      "packs/characters/baby_dragon_combat/baby_dragon_idle_3.png",
+      "packs/characters/baby_dragon_combat/baby_dragon_idle_4.png",
+      "packs/characters/baby_dragon_combat/baby_dragon_attack_1.png",
+      "packs/characters/baby_dragon_combat/baby_dragon_attack_2.png",
+      "packs/characters/baby_dragon_combat/baby_dragon_attack_3.png",
+      "packs/characters/baby_dragon_combat/baby_dragon_attack_4.png",
+      "packs/characters/baby_dragon_combat/baby_dragon_hurt_1.png",
+      "packs/characters/baby_dragon_combat/baby_dragon_hurt_2.png",
+      "packs/characters/baby_dragon_combat/baby_dragon_hurt_3.png",
+      "packs/characters/baby_dragon_combat/baby_dragon_hurt_4.png",
+      "packs/characters/baby_dragon_combat/baby_dragon_death_1.png",
+      "packs/characters/baby_dragon_combat/baby_dragon_death_2.png",
+      "packs/characters/baby_dragon_combat/baby_dragon_death_3.png",
+      "packs/characters/baby_dragon_combat/baby_dragon_death_4.png"
      ]
     },
     {
@@ -96,6 +140,28 @@
      ]
     },
     {
+     "name": "barbarian_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/barbarian_combat/barbarian_idle_1.png",
+      "packs/characters/barbarian_combat/barbarian_idle_2.png",
+      "packs/characters/barbarian_combat/barbarian_idle_3.png",
+      "packs/characters/barbarian_combat/barbarian_idle_4.png",
+      "packs/characters/barbarian_combat/barbarian_attack_1.png",
+      "packs/characters/barbarian_combat/barbarian_attack_2.png",
+      "packs/characters/barbarian_combat/barbarian_attack_3.png",
+      "packs/characters/barbarian_combat/barbarian_attack_4.png",
+      "packs/characters/barbarian_combat/barbarian_hurt_1.png",
+      "packs/characters/barbarian_combat/barbarian_hurt_2.png",
+      "packs/characters/barbarian_combat/barbarian_hurt_3.png",
+      "packs/characters/barbarian_combat/barbarian_hurt_4.png",
+      "packs/characters/barbarian_combat/barbarian_death_1.png",
+      "packs/characters/barbarian_combat/barbarian_death_2.png",
+      "packs/characters/barbarian_combat/barbarian_death_3.png",
+      "packs/characters/barbarian_combat/barbarian_death_4.png"
+     ]
+    },
+    {
      "name": "barbarian_walk4",
      "animation": true,
      "files": [
@@ -115,6 +181,28 @@
       "packs/characters/barbarian_walk4/barbarian_up_2.png",
       "packs/characters/barbarian_walk4/barbarian_up_3.png",
       "packs/characters/barbarian_walk4/barbarian_up_4.png"
+     ]
+    },
+    {
+     "name": "bat_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/bat_combat/bat_idle_1.png",
+      "packs/characters/bat_combat/bat_idle_2.png",
+      "packs/characters/bat_combat/bat_idle_3.png",
+      "packs/characters/bat_combat/bat_idle_4.png",
+      "packs/characters/bat_combat/bat_attack_1.png",
+      "packs/characters/bat_combat/bat_attack_2.png",
+      "packs/characters/bat_combat/bat_attack_3.png",
+      "packs/characters/bat_combat/bat_attack_4.png",
+      "packs/characters/bat_combat/bat_hurt_1.png",
+      "packs/characters/bat_combat/bat_hurt_2.png",
+      "packs/characters/bat_combat/bat_hurt_3.png",
+      "packs/characters/bat_combat/bat_hurt_4.png",
+      "packs/characters/bat_combat/bat_death_1.png",
+      "packs/characters/bat_combat/bat_death_2.png",
+      "packs/characters/bat_combat/bat_death_3.png",
+      "packs/characters/bat_combat/bat_death_4.png"
      ]
     },
     {
@@ -140,6 +228,28 @@
      ]
     },
     {
+     "name": "blacksmith_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/blacksmith_combat/blacksmith_idle_1.png",
+      "packs/characters/blacksmith_combat/blacksmith_idle_2.png",
+      "packs/characters/blacksmith_combat/blacksmith_idle_3.png",
+      "packs/characters/blacksmith_combat/blacksmith_idle_4.png",
+      "packs/characters/blacksmith_combat/blacksmith_attack_1.png",
+      "packs/characters/blacksmith_combat/blacksmith_attack_2.png",
+      "packs/characters/blacksmith_combat/blacksmith_attack_3.png",
+      "packs/characters/blacksmith_combat/blacksmith_attack_4.png",
+      "packs/characters/blacksmith_combat/blacksmith_hurt_1.png",
+      "packs/characters/blacksmith_combat/blacksmith_hurt_2.png",
+      "packs/characters/blacksmith_combat/blacksmith_hurt_3.png",
+      "packs/characters/blacksmith_combat/blacksmith_hurt_4.png",
+      "packs/characters/blacksmith_combat/blacksmith_death_1.png",
+      "packs/characters/blacksmith_combat/blacksmith_death_2.png",
+      "packs/characters/blacksmith_combat/blacksmith_death_3.png",
+      "packs/characters/blacksmith_combat/blacksmith_death_4.png"
+     ]
+    },
+    {
      "name": "blacksmith_walk4",
      "animation": true,
      "files": [
@@ -159,6 +269,28 @@
       "packs/characters/blacksmith_walk4/blacksmith_up_2.png",
       "packs/characters/blacksmith_walk4/blacksmith_up_3.png",
       "packs/characters/blacksmith_walk4/blacksmith_up_4.png"
+     ]
+    },
+    {
+     "name": "cleric_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/cleric_combat/cleric_idle_1.png",
+      "packs/characters/cleric_combat/cleric_idle_2.png",
+      "packs/characters/cleric_combat/cleric_idle_3.png",
+      "packs/characters/cleric_combat/cleric_idle_4.png",
+      "packs/characters/cleric_combat/cleric_attack_1.png",
+      "packs/characters/cleric_combat/cleric_attack_2.png",
+      "packs/characters/cleric_combat/cleric_attack_3.png",
+      "packs/characters/cleric_combat/cleric_attack_4.png",
+      "packs/characters/cleric_combat/cleric_hurt_1.png",
+      "packs/characters/cleric_combat/cleric_hurt_2.png",
+      "packs/characters/cleric_combat/cleric_hurt_3.png",
+      "packs/characters/cleric_combat/cleric_hurt_4.png",
+      "packs/characters/cleric_combat/cleric_death_1.png",
+      "packs/characters/cleric_combat/cleric_death_2.png",
+      "packs/characters/cleric_combat/cleric_death_3.png",
+      "packs/characters/cleric_combat/cleric_death_4.png"
      ]
     },
     {
@@ -184,6 +316,28 @@
      ]
     },
     {
+     "name": "dark_knight_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/dark_knight_combat/dark_knight_idle_1.png",
+      "packs/characters/dark_knight_combat/dark_knight_idle_2.png",
+      "packs/characters/dark_knight_combat/dark_knight_idle_3.png",
+      "packs/characters/dark_knight_combat/dark_knight_idle_4.png",
+      "packs/characters/dark_knight_combat/dark_knight_attack_1.png",
+      "packs/characters/dark_knight_combat/dark_knight_attack_2.png",
+      "packs/characters/dark_knight_combat/dark_knight_attack_3.png",
+      "packs/characters/dark_knight_combat/dark_knight_attack_4.png",
+      "packs/characters/dark_knight_combat/dark_knight_hurt_1.png",
+      "packs/characters/dark_knight_combat/dark_knight_hurt_2.png",
+      "packs/characters/dark_knight_combat/dark_knight_hurt_3.png",
+      "packs/characters/dark_knight_combat/dark_knight_hurt_4.png",
+      "packs/characters/dark_knight_combat/dark_knight_death_1.png",
+      "packs/characters/dark_knight_combat/dark_knight_death_2.png",
+      "packs/characters/dark_knight_combat/dark_knight_death_3.png",
+      "packs/characters/dark_knight_combat/dark_knight_death_4.png"
+     ]
+    },
+    {
      "name": "dark_knight_walk4",
      "animation": true,
      "files": [
@@ -203,6 +357,28 @@
       "packs/characters/dark_knight_walk4/dark_knight_up_2.png",
       "packs/characters/dark_knight_walk4/dark_knight_up_3.png",
       "packs/characters/dark_knight_walk4/dark_knight_up_4.png"
+     ]
+    },
+    {
+     "name": "farmer_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/farmer_combat/farmer_idle_1.png",
+      "packs/characters/farmer_combat/farmer_idle_2.png",
+      "packs/characters/farmer_combat/farmer_idle_3.png",
+      "packs/characters/farmer_combat/farmer_idle_4.png",
+      "packs/characters/farmer_combat/farmer_attack_1.png",
+      "packs/characters/farmer_combat/farmer_attack_2.png",
+      "packs/characters/farmer_combat/farmer_attack_3.png",
+      "packs/characters/farmer_combat/farmer_attack_4.png",
+      "packs/characters/farmer_combat/farmer_hurt_1.png",
+      "packs/characters/farmer_combat/farmer_hurt_2.png",
+      "packs/characters/farmer_combat/farmer_hurt_3.png",
+      "packs/characters/farmer_combat/farmer_hurt_4.png",
+      "packs/characters/farmer_combat/farmer_death_1.png",
+      "packs/characters/farmer_combat/farmer_death_2.png",
+      "packs/characters/farmer_combat/farmer_death_3.png",
+      "packs/characters/farmer_combat/farmer_death_4.png"
      ]
     },
     {
@@ -228,6 +404,28 @@
      ]
     },
     {
+     "name": "fire_spirit_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/fire_spirit_combat/fire_spirit_idle_1.png",
+      "packs/characters/fire_spirit_combat/fire_spirit_idle_2.png",
+      "packs/characters/fire_spirit_combat/fire_spirit_idle_3.png",
+      "packs/characters/fire_spirit_combat/fire_spirit_idle_4.png",
+      "packs/characters/fire_spirit_combat/fire_spirit_attack_1.png",
+      "packs/characters/fire_spirit_combat/fire_spirit_attack_2.png",
+      "packs/characters/fire_spirit_combat/fire_spirit_attack_3.png",
+      "packs/characters/fire_spirit_combat/fire_spirit_attack_4.png",
+      "packs/characters/fire_spirit_combat/fire_spirit_hurt_1.png",
+      "packs/characters/fire_spirit_combat/fire_spirit_hurt_2.png",
+      "packs/characters/fire_spirit_combat/fire_spirit_hurt_3.png",
+      "packs/characters/fire_spirit_combat/fire_spirit_hurt_4.png",
+      "packs/characters/fire_spirit_combat/fire_spirit_death_1.png",
+      "packs/characters/fire_spirit_combat/fire_spirit_death_2.png",
+      "packs/characters/fire_spirit_combat/fire_spirit_death_3.png",
+      "packs/characters/fire_spirit_combat/fire_spirit_death_4.png"
+     ]
+    },
+    {
      "name": "fire_spirit_walk4",
      "animation": true,
      "files": [
@@ -247,6 +445,28 @@
       "packs/characters/fire_spirit_walk4/fire_spirit_up_2.png",
       "packs/characters/fire_spirit_walk4/fire_spirit_up_3.png",
       "packs/characters/fire_spirit_walk4/fire_spirit_up_4.png"
+     ]
+    },
+    {
+     "name": "ghost_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/ghost_combat/ghost_idle_1.png",
+      "packs/characters/ghost_combat/ghost_idle_2.png",
+      "packs/characters/ghost_combat/ghost_idle_3.png",
+      "packs/characters/ghost_combat/ghost_idle_4.png",
+      "packs/characters/ghost_combat/ghost_attack_1.png",
+      "packs/characters/ghost_combat/ghost_attack_2.png",
+      "packs/characters/ghost_combat/ghost_attack_3.png",
+      "packs/characters/ghost_combat/ghost_attack_4.png",
+      "packs/characters/ghost_combat/ghost_hurt_1.png",
+      "packs/characters/ghost_combat/ghost_hurt_2.png",
+      "packs/characters/ghost_combat/ghost_hurt_3.png",
+      "packs/characters/ghost_combat/ghost_hurt_4.png",
+      "packs/characters/ghost_combat/ghost_death_1.png",
+      "packs/characters/ghost_combat/ghost_death_2.png",
+      "packs/characters/ghost_combat/ghost_death_3.png",
+      "packs/characters/ghost_combat/ghost_death_4.png"
      ]
     },
     {
@@ -272,6 +492,28 @@
      ]
     },
     {
+     "name": "goblin_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/goblin_combat/goblin_idle_1.png",
+      "packs/characters/goblin_combat/goblin_idle_2.png",
+      "packs/characters/goblin_combat/goblin_idle_3.png",
+      "packs/characters/goblin_combat/goblin_idle_4.png",
+      "packs/characters/goblin_combat/goblin_attack_1.png",
+      "packs/characters/goblin_combat/goblin_attack_2.png",
+      "packs/characters/goblin_combat/goblin_attack_3.png",
+      "packs/characters/goblin_combat/goblin_attack_4.png",
+      "packs/characters/goblin_combat/goblin_hurt_1.png",
+      "packs/characters/goblin_combat/goblin_hurt_2.png",
+      "packs/characters/goblin_combat/goblin_hurt_3.png",
+      "packs/characters/goblin_combat/goblin_hurt_4.png",
+      "packs/characters/goblin_combat/goblin_death_1.png",
+      "packs/characters/goblin_combat/goblin_death_2.png",
+      "packs/characters/goblin_combat/goblin_death_3.png",
+      "packs/characters/goblin_combat/goblin_death_4.png"
+     ]
+    },
+    {
      "name": "goblin_walk4",
      "animation": true,
      "files": [
@@ -291,6 +533,28 @@
       "packs/characters/goblin_walk4/goblin_up_2.png",
       "packs/characters/goblin_walk4/goblin_up_3.png",
       "packs/characters/goblin_walk4/goblin_up_4.png"
+     ]
+    },
+    {
+     "name": "golem_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/golem_combat/golem_idle_1.png",
+      "packs/characters/golem_combat/golem_idle_2.png",
+      "packs/characters/golem_combat/golem_idle_3.png",
+      "packs/characters/golem_combat/golem_idle_4.png",
+      "packs/characters/golem_combat/golem_attack_1.png",
+      "packs/characters/golem_combat/golem_attack_2.png",
+      "packs/characters/golem_combat/golem_attack_3.png",
+      "packs/characters/golem_combat/golem_attack_4.png",
+      "packs/characters/golem_combat/golem_hurt_1.png",
+      "packs/characters/golem_combat/golem_hurt_2.png",
+      "packs/characters/golem_combat/golem_hurt_3.png",
+      "packs/characters/golem_combat/golem_hurt_4.png",
+      "packs/characters/golem_combat/golem_death_1.png",
+      "packs/characters/golem_combat/golem_death_2.png",
+      "packs/characters/golem_combat/golem_death_3.png",
+      "packs/characters/golem_combat/golem_death_4.png"
      ]
     },
     {
@@ -331,6 +595,28 @@
      ]
     },
     {
+     "name": "imp_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/imp_combat/imp_idle_1.png",
+      "packs/characters/imp_combat/imp_idle_2.png",
+      "packs/characters/imp_combat/imp_idle_3.png",
+      "packs/characters/imp_combat/imp_idle_4.png",
+      "packs/characters/imp_combat/imp_attack_1.png",
+      "packs/characters/imp_combat/imp_attack_2.png",
+      "packs/characters/imp_combat/imp_attack_3.png",
+      "packs/characters/imp_combat/imp_attack_4.png",
+      "packs/characters/imp_combat/imp_hurt_1.png",
+      "packs/characters/imp_combat/imp_hurt_2.png",
+      "packs/characters/imp_combat/imp_hurt_3.png",
+      "packs/characters/imp_combat/imp_hurt_4.png",
+      "packs/characters/imp_combat/imp_death_1.png",
+      "packs/characters/imp_combat/imp_death_2.png",
+      "packs/characters/imp_combat/imp_death_3.png",
+      "packs/characters/imp_combat/imp_death_4.png"
+     ]
+    },
+    {
      "name": "imp_walk4",
      "animation": true,
      "files": [
@@ -360,6 +646,28 @@
       "packs/characters/knight_attack/knight_attack_2.png",
       "packs/characters/knight_attack/knight_attack_3.png",
       "packs/characters/knight_attack/knight_attack_4.png"
+     ]
+    },
+    {
+     "name": "knight_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/knight_combat/knight_idle_1.png",
+      "packs/characters/knight_combat/knight_idle_2.png",
+      "packs/characters/knight_combat/knight_idle_3.png",
+      "packs/characters/knight_combat/knight_idle_4.png",
+      "packs/characters/knight_combat/knight_attack_1.png",
+      "packs/characters/knight_combat/knight_attack_2.png",
+      "packs/characters/knight_combat/knight_attack_3.png",
+      "packs/characters/knight_combat/knight_attack_4.png",
+      "packs/characters/knight_combat/knight_hurt_1.png",
+      "packs/characters/knight_combat/knight_hurt_2.png",
+      "packs/characters/knight_combat/knight_hurt_3.png",
+      "packs/characters/knight_combat/knight_hurt_4.png",
+      "packs/characters/knight_combat/knight_death_1.png",
+      "packs/characters/knight_combat/knight_death_2.png",
+      "packs/characters/knight_combat/knight_death_3.png",
+      "packs/characters/knight_combat/knight_death_4.png"
      ]
     },
     {
@@ -395,6 +703,28 @@
      ]
     },
     {
+     "name": "merchant_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/merchant_combat/merchant_idle_1.png",
+      "packs/characters/merchant_combat/merchant_idle_2.png",
+      "packs/characters/merchant_combat/merchant_idle_3.png",
+      "packs/characters/merchant_combat/merchant_idle_4.png",
+      "packs/characters/merchant_combat/merchant_attack_1.png",
+      "packs/characters/merchant_combat/merchant_attack_2.png",
+      "packs/characters/merchant_combat/merchant_attack_3.png",
+      "packs/characters/merchant_combat/merchant_attack_4.png",
+      "packs/characters/merchant_combat/merchant_hurt_1.png",
+      "packs/characters/merchant_combat/merchant_hurt_2.png",
+      "packs/characters/merchant_combat/merchant_hurt_3.png",
+      "packs/characters/merchant_combat/merchant_hurt_4.png",
+      "packs/characters/merchant_combat/merchant_death_1.png",
+      "packs/characters/merchant_combat/merchant_death_2.png",
+      "packs/characters/merchant_combat/merchant_death_3.png",
+      "packs/characters/merchant_combat/merchant_death_4.png"
+     ]
+    },
+    {
      "name": "merchant_walk4",
      "animation": true,
      "files": [
@@ -414,6 +744,28 @@
       "packs/characters/merchant_walk4/merchant_up_2.png",
       "packs/characters/merchant_walk4/merchant_up_3.png",
       "packs/characters/merchant_walk4/merchant_up_4.png"
+     ]
+    },
+    {
+     "name": "mimic_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/mimic_combat/mimic_idle_1.png",
+      "packs/characters/mimic_combat/mimic_idle_2.png",
+      "packs/characters/mimic_combat/mimic_idle_3.png",
+      "packs/characters/mimic_combat/mimic_idle_4.png",
+      "packs/characters/mimic_combat/mimic_attack_1.png",
+      "packs/characters/mimic_combat/mimic_attack_2.png",
+      "packs/characters/mimic_combat/mimic_attack_3.png",
+      "packs/characters/mimic_combat/mimic_attack_4.png",
+      "packs/characters/mimic_combat/mimic_hurt_1.png",
+      "packs/characters/mimic_combat/mimic_hurt_2.png",
+      "packs/characters/mimic_combat/mimic_hurt_3.png",
+      "packs/characters/mimic_combat/mimic_hurt_4.png",
+      "packs/characters/mimic_combat/mimic_death_1.png",
+      "packs/characters/mimic_combat/mimic_death_2.png",
+      "packs/characters/mimic_combat/mimic_death_3.png",
+      "packs/characters/mimic_combat/mimic_death_4.png"
      ]
     },
     {
@@ -469,6 +821,28 @@
      ]
     },
     {
+     "name": "mushroom_monster_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/mushroom_monster_combat/mushroom_monster_idle_1.png",
+      "packs/characters/mushroom_monster_combat/mushroom_monster_idle_2.png",
+      "packs/characters/mushroom_monster_combat/mushroom_monster_idle_3.png",
+      "packs/characters/mushroom_monster_combat/mushroom_monster_idle_4.png",
+      "packs/characters/mushroom_monster_combat/mushroom_monster_attack_1.png",
+      "packs/characters/mushroom_monster_combat/mushroom_monster_attack_2.png",
+      "packs/characters/mushroom_monster_combat/mushroom_monster_attack_3.png",
+      "packs/characters/mushroom_monster_combat/mushroom_monster_attack_4.png",
+      "packs/characters/mushroom_monster_combat/mushroom_monster_hurt_1.png",
+      "packs/characters/mushroom_monster_combat/mushroom_monster_hurt_2.png",
+      "packs/characters/mushroom_monster_combat/mushroom_monster_hurt_3.png",
+      "packs/characters/mushroom_monster_combat/mushroom_monster_hurt_4.png",
+      "packs/characters/mushroom_monster_combat/mushroom_monster_death_1.png",
+      "packs/characters/mushroom_monster_combat/mushroom_monster_death_2.png",
+      "packs/characters/mushroom_monster_combat/mushroom_monster_death_3.png",
+      "packs/characters/mushroom_monster_combat/mushroom_monster_death_4.png"
+     ]
+    },
+    {
      "name": "mushroom_monster_walk4",
      "animation": true,
      "files": [
@@ -488,6 +862,28 @@
       "packs/characters/mushroom_monster_walk4/mushroom_monster_up_2.png",
       "packs/characters/mushroom_monster_walk4/mushroom_monster_up_3.png",
       "packs/characters/mushroom_monster_walk4/mushroom_monster_up_4.png"
+     ]
+    },
+    {
+     "name": "orc_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/orc_combat/orc_idle_1.png",
+      "packs/characters/orc_combat/orc_idle_2.png",
+      "packs/characters/orc_combat/orc_idle_3.png",
+      "packs/characters/orc_combat/orc_idle_4.png",
+      "packs/characters/orc_combat/orc_attack_1.png",
+      "packs/characters/orc_combat/orc_attack_2.png",
+      "packs/characters/orc_combat/orc_attack_3.png",
+      "packs/characters/orc_combat/orc_attack_4.png",
+      "packs/characters/orc_combat/orc_hurt_1.png",
+      "packs/characters/orc_combat/orc_hurt_2.png",
+      "packs/characters/orc_combat/orc_hurt_3.png",
+      "packs/characters/orc_combat/orc_hurt_4.png",
+      "packs/characters/orc_combat/orc_death_1.png",
+      "packs/characters/orc_combat/orc_death_2.png",
+      "packs/characters/orc_combat/orc_death_3.png",
+      "packs/characters/orc_combat/orc_death_4.png"
      ]
     },
     {
@@ -523,6 +919,28 @@
      ]
     },
     {
+     "name": "rat_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/rat_combat/rat_idle_1.png",
+      "packs/characters/rat_combat/rat_idle_2.png",
+      "packs/characters/rat_combat/rat_idle_3.png",
+      "packs/characters/rat_combat/rat_idle_4.png",
+      "packs/characters/rat_combat/rat_attack_1.png",
+      "packs/characters/rat_combat/rat_attack_2.png",
+      "packs/characters/rat_combat/rat_attack_3.png",
+      "packs/characters/rat_combat/rat_attack_4.png",
+      "packs/characters/rat_combat/rat_hurt_1.png",
+      "packs/characters/rat_combat/rat_hurt_2.png",
+      "packs/characters/rat_combat/rat_hurt_3.png",
+      "packs/characters/rat_combat/rat_hurt_4.png",
+      "packs/characters/rat_combat/rat_death_1.png",
+      "packs/characters/rat_combat/rat_death_2.png",
+      "packs/characters/rat_combat/rat_death_3.png",
+      "packs/characters/rat_combat/rat_death_4.png"
+     ]
+    },
+    {
      "name": "rat_walk4",
      "animation": true,
      "files": [
@@ -542,6 +960,28 @@
       "packs/characters/rat_walk4/rat_up_2.png",
       "packs/characters/rat_walk4/rat_up_3.png",
       "packs/characters/rat_walk4/rat_up_4.png"
+     ]
+    },
+    {
+     "name": "rogue_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/rogue_combat/rogue_idle_1.png",
+      "packs/characters/rogue_combat/rogue_idle_2.png",
+      "packs/characters/rogue_combat/rogue_idle_3.png",
+      "packs/characters/rogue_combat/rogue_idle_4.png",
+      "packs/characters/rogue_combat/rogue_attack_1.png",
+      "packs/characters/rogue_combat/rogue_attack_2.png",
+      "packs/characters/rogue_combat/rogue_attack_3.png",
+      "packs/characters/rogue_combat/rogue_attack_4.png",
+      "packs/characters/rogue_combat/rogue_hurt_1.png",
+      "packs/characters/rogue_combat/rogue_hurt_2.png",
+      "packs/characters/rogue_combat/rogue_hurt_3.png",
+      "packs/characters/rogue_combat/rogue_hurt_4.png",
+      "packs/characters/rogue_combat/rogue_death_1.png",
+      "packs/characters/rogue_combat/rogue_death_2.png",
+      "packs/characters/rogue_combat/rogue_death_3.png",
+      "packs/characters/rogue_combat/rogue_death_4.png"
      ]
     },
     {
@@ -567,6 +1007,28 @@
      ]
     },
     {
+     "name": "skeleton_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/skeleton_combat/skeleton_idle_1.png",
+      "packs/characters/skeleton_combat/skeleton_idle_2.png",
+      "packs/characters/skeleton_combat/skeleton_idle_3.png",
+      "packs/characters/skeleton_combat/skeleton_idle_4.png",
+      "packs/characters/skeleton_combat/skeleton_attack_1.png",
+      "packs/characters/skeleton_combat/skeleton_attack_2.png",
+      "packs/characters/skeleton_combat/skeleton_attack_3.png",
+      "packs/characters/skeleton_combat/skeleton_attack_4.png",
+      "packs/characters/skeleton_combat/skeleton_hurt_1.png",
+      "packs/characters/skeleton_combat/skeleton_hurt_2.png",
+      "packs/characters/skeleton_combat/skeleton_hurt_3.png",
+      "packs/characters/skeleton_combat/skeleton_hurt_4.png",
+      "packs/characters/skeleton_combat/skeleton_death_1.png",
+      "packs/characters/skeleton_combat/skeleton_death_2.png",
+      "packs/characters/skeleton_combat/skeleton_death_3.png",
+      "packs/characters/skeleton_combat/skeleton_death_4.png"
+     ]
+    },
+    {
      "name": "skeleton_walk4",
      "animation": true,
      "files": [
@@ -586,6 +1048,28 @@
       "packs/characters/skeleton_walk4/skeleton_up_2.png",
       "packs/characters/skeleton_walk4/skeleton_up_3.png",
       "packs/characters/skeleton_walk4/skeleton_up_4.png"
+     ]
+    },
+    {
+     "name": "slime_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/slime_combat/slime_idle_1.png",
+      "packs/characters/slime_combat/slime_idle_2.png",
+      "packs/characters/slime_combat/slime_idle_3.png",
+      "packs/characters/slime_combat/slime_idle_4.png",
+      "packs/characters/slime_combat/slime_attack_1.png",
+      "packs/characters/slime_combat/slime_attack_2.png",
+      "packs/characters/slime_combat/slime_attack_3.png",
+      "packs/characters/slime_combat/slime_attack_4.png",
+      "packs/characters/slime_combat/slime_hurt_1.png",
+      "packs/characters/slime_combat/slime_hurt_2.png",
+      "packs/characters/slime_combat/slime_hurt_3.png",
+      "packs/characters/slime_combat/slime_hurt_4.png",
+      "packs/characters/slime_combat/slime_death_1.png",
+      "packs/characters/slime_combat/slime_death_2.png",
+      "packs/characters/slime_combat/slime_death_3.png",
+      "packs/characters/slime_combat/slime_death_4.png"
      ]
     },
     {
@@ -611,6 +1095,28 @@
      ]
     },
     {
+     "name": "spider_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/spider_combat/spider_idle_1.png",
+      "packs/characters/spider_combat/spider_idle_2.png",
+      "packs/characters/spider_combat/spider_idle_3.png",
+      "packs/characters/spider_combat/spider_idle_4.png",
+      "packs/characters/spider_combat/spider_attack_1.png",
+      "packs/characters/spider_combat/spider_attack_2.png",
+      "packs/characters/spider_combat/spider_attack_3.png",
+      "packs/characters/spider_combat/spider_attack_4.png",
+      "packs/characters/spider_combat/spider_hurt_1.png",
+      "packs/characters/spider_combat/spider_hurt_2.png",
+      "packs/characters/spider_combat/spider_hurt_3.png",
+      "packs/characters/spider_combat/spider_hurt_4.png",
+      "packs/characters/spider_combat/spider_death_1.png",
+      "packs/characters/spider_combat/spider_death_2.png",
+      "packs/characters/spider_combat/spider_death_3.png",
+      "packs/characters/spider_combat/spider_death_4.png"
+     ]
+    },
+    {
      "name": "spider_walk4",
      "animation": true,
      "files": [
@@ -630,6 +1136,28 @@
       "packs/characters/spider_walk4/spider_up_2.png",
       "packs/characters/spider_walk4/spider_up_3.png",
       "packs/characters/spider_walk4/spider_up_4.png"
+     ]
+    },
+    {
+     "name": "treant_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/treant_combat/treant_idle_1.png",
+      "packs/characters/treant_combat/treant_idle_2.png",
+      "packs/characters/treant_combat/treant_idle_3.png",
+      "packs/characters/treant_combat/treant_idle_4.png",
+      "packs/characters/treant_combat/treant_attack_1.png",
+      "packs/characters/treant_combat/treant_attack_2.png",
+      "packs/characters/treant_combat/treant_attack_3.png",
+      "packs/characters/treant_combat/treant_attack_4.png",
+      "packs/characters/treant_combat/treant_hurt_1.png",
+      "packs/characters/treant_combat/treant_hurt_2.png",
+      "packs/characters/treant_combat/treant_hurt_3.png",
+      "packs/characters/treant_combat/treant_hurt_4.png",
+      "packs/characters/treant_combat/treant_death_1.png",
+      "packs/characters/treant_combat/treant_death_2.png",
+      "packs/characters/treant_combat/treant_death_3.png",
+      "packs/characters/treant_combat/treant_death_4.png"
      ]
     },
     {
@@ -655,6 +1183,28 @@
      ]
     },
     {
+     "name": "wizard_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/wizard_combat/wizard_idle_1.png",
+      "packs/characters/wizard_combat/wizard_idle_2.png",
+      "packs/characters/wizard_combat/wizard_idle_3.png",
+      "packs/characters/wizard_combat/wizard_idle_4.png",
+      "packs/characters/wizard_combat/wizard_attack_1.png",
+      "packs/characters/wizard_combat/wizard_attack_2.png",
+      "packs/characters/wizard_combat/wizard_attack_3.png",
+      "packs/characters/wizard_combat/wizard_attack_4.png",
+      "packs/characters/wizard_combat/wizard_hurt_1.png",
+      "packs/characters/wizard_combat/wizard_hurt_2.png",
+      "packs/characters/wizard_combat/wizard_hurt_3.png",
+      "packs/characters/wizard_combat/wizard_hurt_4.png",
+      "packs/characters/wizard_combat/wizard_death_1.png",
+      "packs/characters/wizard_combat/wizard_death_2.png",
+      "packs/characters/wizard_combat/wizard_death_3.png",
+      "packs/characters/wizard_combat/wizard_death_4.png"
+     ]
+    },
+    {
      "name": "wizard_walk4",
      "animation": true,
      "files": [
@@ -677,6 +1227,28 @@
      ]
     },
     {
+     "name": "wolf_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/wolf_combat/wolf_idle_1.png",
+      "packs/characters/wolf_combat/wolf_idle_2.png",
+      "packs/characters/wolf_combat/wolf_idle_3.png",
+      "packs/characters/wolf_combat/wolf_idle_4.png",
+      "packs/characters/wolf_combat/wolf_attack_1.png",
+      "packs/characters/wolf_combat/wolf_attack_2.png",
+      "packs/characters/wolf_combat/wolf_attack_3.png",
+      "packs/characters/wolf_combat/wolf_attack_4.png",
+      "packs/characters/wolf_combat/wolf_hurt_1.png",
+      "packs/characters/wolf_combat/wolf_hurt_2.png",
+      "packs/characters/wolf_combat/wolf_hurt_3.png",
+      "packs/characters/wolf_combat/wolf_hurt_4.png",
+      "packs/characters/wolf_combat/wolf_death_1.png",
+      "packs/characters/wolf_combat/wolf_death_2.png",
+      "packs/characters/wolf_combat/wolf_death_3.png",
+      "packs/characters/wolf_combat/wolf_death_4.png"
+     ]
+    },
+    {
      "name": "wolf_walk4",
      "animation": true,
      "files": [
@@ -696,6 +1268,28 @@
       "packs/characters/wolf_walk4/wolf_up_2.png",
       "packs/characters/wolf_walk4/wolf_up_3.png",
       "packs/characters/wolf_walk4/wolf_up_4.png"
+     ]
+    },
+    {
+     "name": "zombie_combat",
+     "animation": true,
+     "files": [
+      "packs/characters/zombie_combat/zombie_idle_1.png",
+      "packs/characters/zombie_combat/zombie_idle_2.png",
+      "packs/characters/zombie_combat/zombie_idle_3.png",
+      "packs/characters/zombie_combat/zombie_idle_4.png",
+      "packs/characters/zombie_combat/zombie_attack_1.png",
+      "packs/characters/zombie_combat/zombie_attack_2.png",
+      "packs/characters/zombie_combat/zombie_attack_3.png",
+      "packs/characters/zombie_combat/zombie_attack_4.png",
+      "packs/characters/zombie_combat/zombie_hurt_1.png",
+      "packs/characters/zombie_combat/zombie_hurt_2.png",
+      "packs/characters/zombie_combat/zombie_hurt_3.png",
+      "packs/characters/zombie_combat/zombie_hurt_4.png",
+      "packs/characters/zombie_combat/zombie_death_1.png",
+      "packs/characters/zombie_combat/zombie_death_2.png",
+      "packs/characters/zombie_combat/zombie_death_3.png",
+      "packs/characters/zombie_combat/zombie_death_4.png"
      ]
     },
     {
@@ -897,6 +1491,26 @@
      ]
     },
     {
+     "name": "chest_opening",
+     "animation": true,
+     "files": [
+      "packs/icons/chest_opening/chest_opening_1.png",
+      "packs/icons/chest_opening/chest_opening_2.png",
+      "packs/icons/chest_opening/chest_opening_3.png",
+      "packs/icons/chest_opening/chest_opening_4.png"
+     ]
+    },
+    {
+     "name": "coin_spin",
+     "animation": true,
+     "files": [
+      "packs/icons/coin_spin/coin_spin_1.png",
+      "packs/icons/coin_spin/coin_spin_2.png",
+      "packs/icons/coin_spin/coin_spin_3.png",
+      "packs/icons/coin_spin/coin_spin_4.png"
+     ]
+    },
+    {
      "name": "extras",
      "animation": false,
      "files": [
@@ -923,6 +1537,16 @@
       "packs/icons/food/pie.png",
       "packs/icons/food/soup.png",
       "packs/icons/food/steak.png"
+     ]
+    },
+    {
+     "name": "gem_sparkle",
+     "animation": true,
+     "files": [
+      "packs/icons/gem_sparkle/gem_sparkle_1.png",
+      "packs/icons/gem_sparkle/gem_sparkle_2.png",
+      "packs/icons/gem_sparkle/gem_sparkle_3.png",
+      "packs/icons/gem_sparkle/gem_sparkle_4.png"
      ]
     },
     {
@@ -970,6 +1594,16 @@
      ]
     },
     {
+     "name": "potion_bubble",
+     "animation": true,
+     "files": [
+      "packs/icons/potion_bubble/potion_bubble_1.png",
+      "packs/icons/potion_bubble/potion_bubble_2.png",
+      "packs/icons/potion_bubble/potion_bubble_3.png",
+      "packs/icons/potion_bubble/potion_bubble_4.png"
+     ]
+    },
+    {
      "name": "tools",
      "animation": false,
      "files": [
@@ -998,6 +1632,26 @@
    "size": 32,
    "groups": [
     {
+     "name": "banner",
+     "animation": true,
+     "files": [
+      "packs/objects/banner/banner_1.png",
+      "packs/objects/banner/banner_2.png",
+      "packs/objects/banner/banner_3.png",
+      "packs/objects/banner/banner_4.png"
+     ]
+    },
+    {
+     "name": "campfire",
+     "animation": true,
+     "files": [
+      "packs/objects/campfire/campfire_1.png",
+      "packs/objects/campfire/campfire_2.png",
+      "packs/objects/campfire/campfire_3.png",
+      "packs/objects/campfire/campfire_4.png"
+     ]
+    },
+    {
      "name": "decor",
      "animation": false,
      "files": [
@@ -1018,6 +1672,26 @@
       "packs/objects/decor/torch.png",
       "packs/objects/decor/well.png"
      ]
+    },
+    {
+     "name": "door_opening",
+     "animation": true,
+     "files": [
+      "packs/objects/door_opening/door_opening_1.png",
+      "packs/objects/door_opening/door_opening_2.png",
+      "packs/objects/door_opening/door_opening_3.png",
+      "packs/objects/door_opening/door_opening_4.png"
+     ]
+    },
+    {
+     "name": "torch_flame",
+     "animation": true,
+     "files": [
+      "packs/objects/torch_flame/torch_flame_1.png",
+      "packs/objects/torch_flame/torch_flame_2.png",
+      "packs/objects/torch_flame/torch_flame_3.png",
+      "packs/objects/torch_flame/torch_flame_4.png"
+     ]
     }
    ]
   },
@@ -1036,6 +1710,55 @@
       "packs/tiles/dungeon/wall.png",
       "packs/tiles/dungeon/water.png"
      ]
+    },
+    {
+     "name": "grass",
+     "animation": false,
+     "files": [
+      "packs/tiles/grass/dirt.png",
+      "packs/tiles/grass/grass_c.png",
+      "packs/tiles/grass/grass_e.png",
+      "packs/tiles/grass/grass_in_ne.png",
+      "packs/tiles/grass/grass_in_nw.png",
+      "packs/tiles/grass/grass_in_se.png",
+      "packs/tiles/grass/grass_in_sw.png",
+      "packs/tiles/grass/grass_n.png",
+      "packs/tiles/grass/grass_ne.png",
+      "packs/tiles/grass/grass_nw.png",
+      "packs/tiles/grass/grass_s.png",
+      "packs/tiles/grass/grass_se.png",
+      "packs/tiles/grass/grass_sw.png",
+      "packs/tiles/grass/grass_w.png"
+     ]
+    },
+    {
+     "name": "shore",
+     "animation": false,
+     "files": [
+      "packs/tiles/shore/shore_c.png",
+      "packs/tiles/shore/shore_e.png",
+      "packs/tiles/shore/shore_in_ne.png",
+      "packs/tiles/shore/shore_in_nw.png",
+      "packs/tiles/shore/shore_in_se.png",
+      "packs/tiles/shore/shore_in_sw.png",
+      "packs/tiles/shore/shore_n.png",
+      "packs/tiles/shore/shore_ne.png",
+      "packs/tiles/shore/shore_nw.png",
+      "packs/tiles/shore/shore_s.png",
+      "packs/tiles/shore/shore_se.png",
+      "packs/tiles/shore/shore_sw.png",
+      "packs/tiles/shore/shore_w.png"
+     ]
+    },
+    {
+     "name": "water_anim",
+     "animation": true,
+     "files": [
+      "packs/tiles/water_anim/water_anim_1.png",
+      "packs/tiles/water_anim/water_anim_2.png",
+      "packs/tiles/water_anim/water_anim_3.png",
+      "packs/tiles/water_anim/water_anim_4.png"
+     ]
     }
    ]
   },
@@ -1043,6 +1766,50 @@
    "name": "ui",
    "size": 32,
    "groups": [
+    {
+     "name": "bars",
+     "animation": false,
+     "files": [
+      "packs/ui/bars/bar_blue.png",
+      "packs/ui/bars/bar_empty.png",
+      "packs/ui/bars/bar_frame.png",
+      "packs/ui/bars/bar_gold.png",
+      "packs/ui/bars/bar_green.png",
+      "packs/ui/bars/bar_red.png"
+     ]
+    },
+    {
+     "name": "buttons",
+     "animation": false,
+     "files": [
+      "packs/ui/buttons/button_disabled.png",
+      "packs/ui/buttons/button_hover.png",
+      "packs/ui/buttons/button_normal.png",
+      "packs/ui/buttons/button_pressed.png"
+     ]
+    },
+    {
+     "name": "font",
+     "animation": false,
+     "files": [
+      "packs/ui/font/digit_0.png",
+      "packs/ui/font/digit_1.png",
+      "packs/ui/font/digit_2.png",
+      "packs/ui/font/digit_3.png",
+      "packs/ui/font/digit_4.png",
+      "packs/ui/font/digit_5.png",
+      "packs/ui/font/digit_6.png",
+      "packs/ui/font/digit_7.png",
+      "packs/ui/font/digit_8.png",
+      "packs/ui/font/digit_9.png",
+      "packs/ui/font/digit_colon.png",
+      "packs/ui/font/digit_minus.png",
+      "packs/ui/font/digit_percent.png",
+      "packs/ui/font/digit_plus.png",
+      "packs/ui/font/digit_slash.png",
+      "packs/ui/font/digit_x.png"
+     ]
+    },
     {
      "name": "hud",
      "animation": false,
@@ -1063,6 +1830,15 @@
       "packs/ui/hud/question_bubble.png",
       "packs/ui/hud/stat_attack.png",
       "packs/ui/hud/stat_speed.png"
+     ]
+    },
+    {
+     "name": "windows",
+     "animation": false,
+     "files": [
+      "packs/ui/windows/panel_parchment.png",
+      "packs/ui/windows/panel_stone.png",
+      "packs/ui/windows/panel_wood.png"
      ]
     }
    ]

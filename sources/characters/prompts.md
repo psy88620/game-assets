@@ -51,3 +51,12 @@ Pixel art 4-direction walk cycle sprite sheet of the character in the reference 
 ```
 
 네 발 짐승·날짐승·슬라임·미믹은 동작만 바꿈(scurry/trot/wing-flap/squash-and-stretch hop/floating). 이펙트·장식·HUD 시트는 `sources/icons/magic.png`를 화풍 참조로 씀.
+
+
+## 전투 자세 (대기·공격·피격·쓰러짐, 4×4)
+
+참조: 4방향 걷기 원본 시트 또는 refs. 줄마다 동작만 바꿈(캐릭터마다 공격 내용은 무기에 맞춤).
+
+```
+Pixel art combat animation sprite sheet of the character in the reference image (<묘사>): exactly the same character design, colors, proportions and pixel style. Strict 4x4 grid of 16 equal square cells with generous empty space between cells. Every cell shows the character in side view facing RIGHT. Row 1: idle breathing loop, 4 frames (neutral, body rises slightly, neutral, body lowers slightly). Row 2: attack, 4 frames (<공격 4단계>). Row 3: hurt, 4 frames (recoil backward with a pained expression, flinch, start recovering, back to fighting stance). Row 4: death, 4 frames (staggering, falling backward, lying on the ground, lying flat and still). Same body size in every cell, feet on the bottom of the cell, character centered in its cell. Cute chibi proportions with a large head like the reference. 32x32 pixel art style scaled up, crisp hard pixel edges, no anti-aliasing, 1-pixel dark outline, limited 32-color palette, top-left light source, fully transparent background, no text, no labels, no grid lines, no shadows on the ground, no blood.
+```

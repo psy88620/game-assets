@@ -224,6 +224,8 @@ const GROUP_LABELS = {
   monsters: "Monsters I", monsters_2: "Monsters II", knight_walk: "Knight walk cycle", knight_attack: "Knight sword attack",
   props: "Training props", extras: "Extras", dungeon: "Dungeon", castle: "Castle",
   decor: "Decor & terrain", hud: "HUD & cursors",
+  coin_spin: "Coin spin", gem_sparkle: "Gem sparkle", chest_opening: "Chest opening", potion_bubble: "Potion bubble",
+  torch_flame: "Torch flame", campfire: "Campfire", door_opening: "Door opening", banner: "Banner",
   slash: "Slash", hit_spark: "Hit spark", explosion: "Explosion", smoke: "Smoke", fireball: "Fireball", ice_shard: "Ice shard",
   lightning_ball: "Lightning ball", magic_orb: "Magic orb", heal: "Heal", level_up: "Level up", shockwave: "Shockwave", lightning_strike: "Lightning strike",
 };
@@ -240,7 +242,7 @@ const pretty = (path) => {
   const n = fileName(path).replace(/_/g, " ");
   return n.charAt(0).toUpperCase() + n.slice(1);
 };
-const groupLabel = (name) => GROUP_LABELS[name] || (name.endsWith("_walk4") ? `${name.slice(0, -6).replace(/_/g, " ").replace(/^./, (c) => c.toUpperCase())}, 4-direction walk` : name);
+const groupLabel = (name) => GROUP_LABELS[name] || (/_(walk4|combat)$/.test(name) ? `${name.replace(/_(walk4|combat)$/, "").replace(/_/g, " ").replace(/^./, (c) => c.toUpperCase())}, ${name.endsWith("_walk4") ? "4-direction walk" : "combat (idle, attack, hurt, death)"}` : name);
 const el = (tag, props = {}, children = []) => {
   const node = Object.assign(document.createElement(tag), props);
   children.forEach((c) => node.append(c));
@@ -325,8 +327,8 @@ function renderDetail() {
   ];
   if (it.group.animation) {
     // 고른 프레임부터 차례로 재생하고, 프레임 전체를 아래에 늘어놓는다
-    // 4방향 걷기는 고른 프레임과 같은 방향 줄만 재생
-    const dir = (it.path.match(/_(down|left|right|up)_\d+\.png$/) || [])[1];
+    // 4방향 걷기·전투는 고른 프레임과 같은 줄(방향·동작)만 재생
+    const dir = (it.path.match(/_(down|left|right|up|idle|attack|hurt|death)_\d+\.png$/) || [])[1];
     const frames = dir ? it.group.files.filter((f) => f.includes(`_${dir}_`)) : it.group.files;
     let i = frames.indexOf(it.path);
     if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
