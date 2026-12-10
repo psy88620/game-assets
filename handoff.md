@@ -117,6 +117,7 @@
 - `tools/draw_town.py`(AI 없음): `tiles/road` 돌길 오토타일 13 + 돌길, `tiles/town` 14장, `backgrounds/village` 낮·저녁·밤.
 - `check.py` SIZES에 buildings(64), `pack.py` ANIM_GROUPS에 lamp_light, 갤러리 Buildings 탭·묶음 이름.
 - 작업대: `node sync-px.js ../game-assets` 후 `assets.js` PXLAB에 한국어 이름.
+- 릴리스 v1.4 배포(12-10, 1873장, ZIP 9개).
 - 아직 안 한 것: 건물 문 열림·실내 타일 세트(실내 바닥·벽은 `tiles/town`에 있음), 64px 초상화, 작업대 '마을' 장면.
 
 ## 다음에 할 일
