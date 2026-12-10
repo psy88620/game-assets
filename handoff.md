@@ -14,7 +14,7 @@
 
 - 저장소: https://github.com/psy88620/game-assets
 - 갤러리: https://psy88620.github.io/game-assets/ (`index.html`이 `assets.json`을 읽음)
-- 릴리스: v1.2 (최신, 1171장), v1.1, v1.0
+- 릴리스: v1.3 (최신, 1267장, 이펙트 36종), v1.2, v1.1, v1.0
 - itch.io: 소개 문구는 준비됨(`dist/itch-page.md`, git 제외). 업로드는 직접 해야 함.
 
 ## 2026-12-10: gamefx-workbench 연동
