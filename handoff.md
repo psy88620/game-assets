@@ -14,7 +14,7 @@
 
 - 저장소: https://github.com/psy88620/game-assets
 - 갤러리: https://psy88620.github.io/game-assets/ (`index.html`이 `assets.json`을 읽음)
-- 릴리스: v1.0 (전체·아이콘·캐릭터 ZIP)
+- 릴리스: v1.1 (전체 + 팩별 ZIP 7개), v1.0
 - itch.io: 소개 문구는 준비됨(`dist/itch-page.md`, git 제외). 업로드는 직접 해야 함.
 
 ## 2026-12-10: gamefx-workbench 연동
@@ -81,8 +81,8 @@
 - 이펙트: `packs/effects/<효과>/<효과>_1..4`(묶음마다 애니메이션), 처리는 `--anchor center --uniform`. 충격파 4프레임은 거의 비어 있음.
 - `check.py` SIZES에 effects·objects·ui(32px). `pack.py`: `_walk4` 묶음과 effects 팩을 애니메이션으로, 표지에서 애니메이션 프레임 제외.
 - 갤러리: Effects·Objects·UI 탭, 4방향 걷기는 고른 방향만 재생, 작업대 에셋 화면으로 가는 링크, Effects ZIP 버튼.
-- **릴리스 v1.1 아직 못 함**: `gh`가 로그인 안 돼 있음. `gh auth login` 뒤
-  `gh release create v1.1 dist/*.zip -R psy88620/game-assets` (Effects only 버튼은 그때부터 동작).
+- 릴리스 v1.1 배포함(12-10, 1179장, ZIP 8개). 다음 릴리스도 같은 명령:
+  `gh release create v1.x dist/*.zip -R psy88620/game-assets` (갤러리 버튼은 releases/latest를 가리킴).
 
 ## 2026-12-10 (3): 전투 자세·움직이는 사물·UI·오토타일 (에셋 1179장)
 
