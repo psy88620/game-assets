@@ -60,3 +60,15 @@ Pixel art 4-direction walk cycle sprite sheet of the character in the reference 
 ```
 Pixel art combat animation sprite sheet of the character in the reference image (<묘사>): exactly the same character design, colors, proportions and pixel style. Strict 4x4 grid of 16 equal square cells with generous empty space between cells. Every cell shows the character in side view facing RIGHT. Row 1: idle breathing loop, 4 frames (neutral, body rises slightly, neutral, body lowers slightly). Row 2: attack, 4 frames (<공격 4단계>). Row 3: hurt, 4 frames (recoil backward with a pained expression, flinch, start recovering, back to fighting stance). Row 4: death, 4 frames (staggering, falling backward, lying on the ground, lying flat and still). Same body size in every cell, feet on the bottom of the cell, character centered in its cell. Cute chibi proportions with a large head like the reference. 32x32 pixel art style scaled up, crisp hard pixel edges, no anti-aliasing, 1-pixel dark outline, limited 32-color palette, top-left light source, fully transparent background, no text, no labels, no grid lines, no shadows on the ground, no blood.
 ```
+
+## 마을 주민·동물 (2026-12-10, gpt_image_2_6 medium 1:1 transparent, 참조 = heroes.png)
+
+공통 틀은 위 '영웅'과 같고 "for a top-down fantasy RPG village, in exactly the same pixel art style, proportions and palette as the reference sheet"를 붙임.
+- village/npc_a.png → villagers: young woman merchant (headscarf, apron, coin pouch), fortune teller (purple hooded robe, crystal ball), training master (headband, sleeveless tunic, wooden sword), village boy (slingshot), village girl (pigtails, doll), plump innkeeper (mustache, apron, key ring), tavern bartender (vest, beer mug), healer woman (white and green robes, medicine bag), librarian (round glasses, thick book)
+- village/npc_b.png → villagers: village chief (white beard, green robe, cane), town guard (steel helmet, blue tabard, spear), guild receptionist (brown uniform, clipboard), banker (suit, monocle, coin bag), stable keeper (overalls, horse brush), grandmother (grey bun, shawl, knitting), grandfather (flat cap, cardigan, stick), bard (feathered hat, lute), fisherman (rain hat, fishing rod)
+- village/npc_c.png → villagers 2 + animals: flower girl (straw hat, flower basket), wandering peddler (big backpack, lantern), orange tabby cat, small brown dog, white chicken, dairy cow, brown horse, white sheep, pink pig ("animals are smaller")
+- 처리: `--grid 3x3 --size 32 --uniform --anchor bottom --method mode` (사람·동물이 한 시트라 크기 비율 유지)
+- 참조 크롭: `refs/<이름>.png` (시트 칸 내용 영역 그대로)
+
+4방향 걷기 27장(`walk4/<이름>.png`)은 위 '4방향 걷기' 틀 그대로, 노인은 "slow elderly walk (leaning on the cane)", 네 발 짐승은 "four-legged trotting walk cycle, paws at the bottom", 닭은 "bobbing two-legged chicken walk with head pecking forward".
+전투 자세 2장(`combat/town_guard.png` 창 찌르기, `combat/training_master.png` 목검 내려치기)은 위 '전투 자세' 틀.

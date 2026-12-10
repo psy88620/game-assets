@@ -69,7 +69,7 @@ def cover(images: list[Image.Image], path: Path) -> None:
 
 
 ANIM_SUFFIX = ("_walk", "_attack", "_walk4", "_combat")
-ANIM_GROUPS = {"coin_spin", "gem_sparkle", "chest_opening", "potion_bubble", "torch_flame", "campfire", "door_opening", "banner", "water_anim"}
+ANIM_GROUPS = {"coin_spin", "gem_sparkle", "chest_opening", "potion_bubble", "torch_flame", "campfire", "door_opening", "banner", "water_anim", "lamp_light"}
 COMBAT_ORDER = ["idle", "attack", "hurt", "death"]
 # 영웅(기사 먼저) → 주민 순서. 갤러리·작업대가 이 순서로 보여 줌
 HERO_ORDER = ["knight", "archer", "wizard", "rogue", "cleric", "barbarian", "blacksmith", "farmer", "merchant"]

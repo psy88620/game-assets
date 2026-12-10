@@ -11,7 +11,7 @@ from PIL import Image
 from process import read_hex
 
 ROOT = Path(__file__).resolve().parent.parent
-SIZES = {"icons": (32, 32), "characters": (32, 32), "tiles": (16, 16), "backgrounds": None, "effects": (32, 32), "objects": (32, 32), "ui": (32, 32)}
+SIZES = {"icons": (32, 32), "characters": (32, 32), "tiles": (16, 16), "backgrounds": None, "effects": (32, 32), "objects": (32, 32), "ui": (32, 32), "buildings": (64, 64)}
 
 
 def check_file(path: Path, palette: set, size: tuple | None) -> list[str]:
