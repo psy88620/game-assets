@@ -27,3 +27,19 @@ exactly the same character design, colors, proportions and pixel style. 4 frames
 Frame order: 1 left foot forward, 2 feet together passing, 3 right foot forward, 4 feet together passing.
 Same size and same vertical position in every frame, feet at the bottom of the cell.
 ```
+
+## 공격 애니메이션 (knight_attack.png, 2x2) — 아직 생성 전
+
+작업대 훈련장(옆에서 보는 장면)용. heroes 시트(또는 knight_walk 시트)를 참조 이미지로 넣고:
+```
+Pixel art sword attack animation frames of the armored knight with sword from the reference sheet:
+exactly the same character design, colors, armor, hair and pixel style, but seen from the SIDE, facing RIGHT.
+4 frames arranged in a strict 2x2 grid, each frame centered in its own equal square cell with generous empty space.
+Frame order: 1 ready stance, sword held in front; 2 wind-up, sword raised high behind the head;
+3 swing, sword slashing forward and down, body leaning forward; 4 follow-through, sword low in front, weight on front foot.
+Same body size and same vertical position in every frame, feet at the bottom of the cell, sword fully inside the cell.
+32x32 pixel art style scaled up, crisp hard pixel edges, no anti-aliasing, 1-pixel dark outline,
+limited 32-color palette, fully transparent background, no text, no labels, no grid lines, no motion blur, no slash effect.
+```
+후처리: `python tools/process.py sources/characters/knight_attack.png packs/characters/knight_attack --grid 2x2 --size 32 --uniform --anchor bottom --method mode --names knight_attack_1,knight_attack_2,knight_attack_3,knight_attack_4`
+(Seedream이면 배경 키 `--key b23c70 --key-tol 60` 추가)

@@ -1,4 +1,4 @@
-# 작업 인계 (2026-12-09)
+# 작업 인계 (2026-12-10)
 
 다음에 이어서 작업할 때 이 문서부터 읽는다.
 
@@ -9,13 +9,27 @@
 | 0 | 스타일 기준·32색 팔레트(`palette.hex`)·처리 도구 | 완료 |
 | 1 | 아이콘 32px 96개 (`packs/icons/` 6분류 × 16) | 완료, v1.0 배포 |
 | 2 | 캐릭터 32px 27종 + 기사 걷기 4프레임 (`packs/characters/`) | 완료, v1.0 배포 |
-| 3 | 타일 16px | 시험 1장만 함 (아래) |
+| 3 | 타일 16px | 던전 6종 완료(코드로 찍음, `tools/draw.py`). AI 지형 타일은 시험 1장만 함 (아래) |
 | 4 | UI(버튼·창·체력바 등) | 시작 전 |
 
 - 저장소: https://github.com/psy88620/game-assets
 - 갤러리: https://psy88620.github.io/game-assets/ (`index.html`이 `assets.json`을 읽음)
 - 릴리스: v1.0 (전체·아이콘·캐릭터 ZIP)
 - itch.io: 소개 문구는 준비됨(`dist/itch-page.md`, git 제외). 업로드는 직접 해야 함.
+
+## 2026-12-10: gamefx-workbench 연동
+
+- 작업대(https://github.com/psy88620/gamefx-workbench)가 이 저장소의 `packs/`를 통째로 복사해 '도트' 그림체와 에셋 탭에 씀.
+  여기서 그림을 바꾸면 작업대 폴더에서 `node sync-px.js ../game-assets`를 돌리고 작업대도 커밋·공개.
+- `tools/draw.py`(AI 없이 팔레트 번호로 찍음): `tiles/dungeon` 6종, `characters/props` 허수아비 4자세,
+  `icons/extras/chest_open`(treasure_chest 뚜껑을 들어 올림), `backgrounds/castle/castle_night`(440×225).
+- `check.py`: `backgrounds` 팩(크기 자유) 추가, Pillow 버전에 따라 `get_flattened_data`/`getdata` 둘 다 됨.
+- `pack.py`: 64px보다 큰 팩(배경)은 격자 표지를 만들지 않음. README.txt에 코드로 찍은 그림 표시.
+- 갤러리: Tiles·Backgrounds 탭, 정사각형이 아닌 그림은 비율 유지·실제 크기 표시.
+- **남은 것: 기사 공격 4자세(옆모습)**. 프롬프트는 `sources/characters/prompts.md` 맨 아래. 크레딧 0.73이라 못 만듦
+  (gpt_image_2_6 시트 1장 0.75). 충전하거나 Seedream 무제한으로 만들면 → process.py → `packs/characters/knight_attack/`
+  → 작업대 `px.js`의 `PX_SRC`에 kn0~kn3, `PX_SCENES`에 'arena' 추가.
+- 릴리스 v1.0 ZIP에는 새 그림이 없음. 새 릴리스(v1.1)에 `dist/*.zip`(tiles·backgrounds 포함)을 올려야 함.
 
 ## 작업 순서 (에셋 추가할 때)
 

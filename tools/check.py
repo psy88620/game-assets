@@ -11,7 +11,7 @@ from PIL import Image
 from process import read_hex
 
 ROOT = Path(__file__).resolve().parent.parent
-SIZES = {"icons": (32, 32), "characters": (32, 32), "tiles": (16, 16), "ui": None}
+SIZES = {"icons": (32, 32), "characters": (32, 32), "tiles": (16, 16), "backgrounds": None, "ui": None}
 
 
 def check_file(path: Path, palette: set, size: tuple | None) -> list[str]:
@@ -21,7 +21,7 @@ def check_file(path: Path, palette: set, size: tuple | None) -> list[str]:
     errors = []
     if size and img.size != size:
         errors.append(f"크기 {img.size} ≠ {size}")
-    pixels = list(img.get_flattened_data())
+    pixels = list(getattr(img, "get_flattened_data", img.getdata)())   # Pillow 12+ / 이전 버전
     if any(0 < p[3] < 255 for p in pixels):
         errors.append("반투명 픽셀 있음")
     opaque = [p[:3] for p in pixels if p[3] == 255]

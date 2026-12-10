@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pixel Fantasy RPG Pack — free CC0 icons and characters</title>
-<meta name="description" content="96 item icons and 27 heroes and monsters in one 32-color palette. Free to use, CC0.">
+<meta name="description" content="97 item icons, 27 heroes and monsters, training props, dungeon tiles and a castle background in one 32-color palette. Free to use, CC0.">
 <link rel="icon" href="packs/icons/basics/iron_sword.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -121,7 +121,7 @@
     border: 3px solid var(--slate);
     box-shadow: inset 3px 3px 0 rgba(0,0,0,.35);
   }
-  .slot img { width: calc(32px * var(--zoom)); height: calc(32px * var(--zoom)); }
+  .slot img { width: calc(32px * var(--zoom)); height: calc(32px * var(--zoom)); object-fit: contain; }
   .slot:hover { border-color: var(--mist); }
   .slot[aria-pressed="true"] { border-color: var(--gold); }
   .empty { color: var(--mist); }
@@ -131,7 +131,7 @@
     display: grid; place-items: center; height: 256px; margin-bottom: 16px;
     background: repeating-conic-gradient(#2a2230 0 25%, #241d2b 0 50%) 0 0 / 16px 16px;
   }
-  .detail .big img { width: 256px; height: 256px; }
+  .detail .big img { width: 256px; height: 256px; object-fit: contain; }
   .detail h2 { font: 700 24px "Atkinson Hyperlegible", sans-serif; margin: 0 0 4px; }
   .detail .meta { color: var(--mist); margin: 0 0 16px; font-size: 15px; }
   .detail .frames { display: flex; gap: 4px; margin: -4px 0 16px; }
@@ -160,7 +160,7 @@
 <header>
   <div class="wrap">
     <h1>Pixel Fantasy RPG Pack</h1>
-    <p class="lead">96 item icons and 27 heroes and monsters, all 32×32 and drawn from one 32‑color palette so they sit together in the same game. Free for any project, commercial too. No credit needed.</p>
+    <p class="lead">97 item icons, 27 heroes and monsters, training props, 16×16 dungeon tiles and a castle background, all drawn from one 32‑color palette so they sit together in the same game. Free for any project, commercial too. No credit needed.</p>
     <div class="downloads">
       <a class="btn" href="https://github.com/psy88620/game-assets/releases/latest/download/game-assets-all.zip">Download everything (ZIP)</a>
       <a class="btn quiet" href="https://github.com/psy88620/game-assets/releases/latest/download/game-assets-icons.zip">Icons only</a>
@@ -218,8 +218,9 @@ const GROUP_LABELS = {
   basics: "Basics", armor: "Armor & accessories", magic: "Magic", food: "Food",
   materials: "Materials", tools: "Tools", heroes: "Heroes & villagers",
   monsters: "Monsters I", monsters_2: "Monsters II", knight_walk: "Knight walk cycle",
+  props: "Training props", extras: "Extras", dungeon: "Dungeon", castle: "Castle",
 };
-const PACK_LABELS = { icons: "Icons", characters: "Characters" };
+const PACK_LABELS = { icons: "Icons", characters: "Characters", tiles: "Tiles", backgrounds: "Backgrounds" };
 const FRAME_MS = 160;
 
 const state = { pack: null, group: "all", query: "", selected: null };
@@ -307,10 +308,13 @@ function renderDetail() {
   if (!it) { $("detail").replaceChildren(); return; }
   const size = currentPack().size;
   const big = el("img", { src: it.path, alt: pretty(it.path) });
+  const meta = el("p", { className: "meta", textContent: `${groupLabel(it.group.name)}, ${size} × ${size} PNG with transparency` });
+  // 배경처럼 정사각형이 아닌 그림은 실제 크기로 표시
+  big.addEventListener("load", () => { meta.textContent = `${groupLabel(it.group.name)}, ${big.naturalWidth} × ${big.naturalHeight} PNG with transparency`; }, { once: true });
   const parts = [
     el("div", { className: "big" }, [big]),
     el("h2", { textContent: pretty(it.path) }),
-    el("p", { className: "meta", textContent: `${groupLabel(it.group.name)}, ${size} × ${size} PNG with transparency` }),
+    meta,
   ];
   if (it.group.animation) {
     // 고른 프레임부터 차례로 재생하고, 프레임 전체를 아래에 늘어놓는다

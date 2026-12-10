@@ -16,10 +16,12 @@ BG = (36, 30, 44, 255)
 README = """{title} — CC0 pixel art game assets
 
 License: CC0 1.0 (public domain). Use anywhere, including commercial games. No credit required.
-All images were generated with AI (Higgsfield, GPT Image 2.6), then re-gridded to true pixels
-and remapped to one shared 32-color palette (palette.hex) so every pack fits together.
+Icons and characters were generated with AI (Higgsfield, GPT Image 2.6), then re-gridded to true
+pixels and remapped to one shared 32-color palette (palette.hex) so every pack fits together.
+Dungeon tiles, training dummy, open chest and the castle background are hand-placed pixels drawn
+by code (tools/draw.py) with the same palette.
 
-Sizes: icons/characters 32x32, tiles 16x16. Transparent PNG, no semi-transparent pixels.
+Sizes: icons/characters 32x32, tiles 16x16, backgrounds 440x225. Transparent PNG, no semi-transparent pixels.
 Source & tools: https://github.com/psy88620/game-assets
 """
 
@@ -97,7 +99,8 @@ def main() -> int:
     for pack in packs:
         n = write_zip(DIST / f"game-assets-{pack.name}.zip", f"Game Assets: {pack.name}", [pack])
         stills = [p for p in assets(pack) if "_walk_" not in p.name]   # 애니메이션 프레임은 표지에서 뺀다
-        cover([Image.open(p) for p in stills], DIST / f"cover-{pack.name}.png")
+        if Image.open(stills[0]).width <= 64:   # 배경처럼 큰 그림은 격자 표지를 만들지 않음
+            cover([Image.open(p) for p in stills], DIST / f"cover-{pack.name}.png")
         print(f"{pack.name}: {n}개 → game-assets-{pack.name}.zip, cover-{pack.name}.png")
     n = write_zip(DIST / "game-assets-all.zip", "Game Assets (all packs)", packs)
     print(f"전체: {n}개 → game-assets-all.zip")

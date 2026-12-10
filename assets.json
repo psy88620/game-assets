@@ -35,6 +35,19 @@
  ],
  "packs": [
   {
+   "name": "backgrounds",
+   "size": 440,
+   "groups": [
+    {
+     "name": "castle",
+     "animation": false,
+     "files": [
+      "packs/backgrounds/castle/castle_night.png"
+     ]
+    }
+   ]
+  },
+  {
    "name": "characters",
    "size": 32,
    "groups": [
@@ -92,6 +105,16 @@
       "packs/characters/monsters_2/orc.png",
       "packs/characters/monsters_2/treant.png"
      ]
+    },
+    {
+     "name": "props",
+     "animation": false,
+     "files": [
+      "packs/characters/props/training_dummy.png",
+      "packs/characters/props/training_dummy_down.png",
+      "packs/characters/props/training_dummy_hit.png",
+      "packs/characters/props/training_dummy_hit2.png"
+     ]
     }
    ]
   },
@@ -141,6 +164,13 @@
       "packs/icons/basics/scroll.png",
       "packs/icons/basics/treasure_chest.png",
       "packs/icons/basics/wooden_shield.png"
+     ]
+    },
+    {
+     "name": "extras",
+     "animation": false,
+     "files": [
+      "packs/icons/extras/chest_open.png"
      ]
     },
     {
@@ -229,6 +259,24 @@
       "packs/icons/tools/rope.png",
       "packs/icons/tools/shovel.png",
       "packs/icons/tools/torch.png"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "tiles",
+   "size": 16,
+   "groups": [
+    {
+     "name": "dungeon",
+     "animation": false,
+     "files": [
+      "packs/tiles/dungeon/brazier.png",
+      "packs/tiles/dungeon/corridor.png",
+      "packs/tiles/dungeon/floor.png",
+      "packs/tiles/dungeon/spikes.png",
+      "packs/tiles/dungeon/wall.png",
+      "packs/tiles/dungeon/water.png"
      ]
     }
    ]

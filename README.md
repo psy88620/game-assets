@@ -5,8 +5,9 @@
 
 **갤러리에서 둘러보고 하나씩 받기: https://psy88620.github.io/game-assets/**
 
-> **AI 생성 표시**: 모든 이미지는 AI 이미지 생성(Higgsfield, GPT Image 2.6)으로 그린 뒤
-> 아래 도구로 픽셀 격자와 팔레트를 다시 맞춘 것입니다.
+> **AI 생성 표시**: 아이콘·캐릭터는 AI 이미지 생성(Higgsfield, GPT Image 2.6)으로 그린 뒤
+> 아래 도구로 픽셀 격자와 팔레트를 다시 맞춘 것입니다. 던전 타일·훈련용 소품·열린 상자·성 배경은
+> AI 없이 `tools/draw.py`가 팔레트 번호로 한 칸씩 찍은 것입니다.
 
 ![icons](packs/icons/_preview.png)
 
@@ -16,9 +17,10 @@
 
 | 팩 | 크기 | 상태 |
 |---|---|---|
-| `packs/icons` 아이템 아이콘 | 32×32 | **96개** (기본·방어구·마법·음식·재료·도구) |
-| `packs/characters` 캐릭터·몬스터 | 32×32 | **27종** (영웅·주민 9, 몬스터 18) + 기사 걷기 4프레임 |
-| `packs/tiles` 타일·배경 | 16×16 | 예정 |
+| `packs/icons` 아이템 아이콘 | 32×32 | **97개** (기본·방어구·마법·음식·재료·도구 96 + 열린 상자) |
+| `packs/characters` 캐릭터·몬스터 | 32×32 | **27종** (영웅·주민 9, 몬스터 18) + 기사 걷기 4프레임 + 허수아비 4자세 |
+| `packs/tiles` 타일 | 16×16 | **던전 6종** (바닥·벽·통로·물·가시·화로). 지형 타일은 예정 |
+| `packs/backgrounds` 배경 | 440×225 | **성벽 밤** 1장 (2배로 800×450 화면 + 좌우 여유, 땅선 180행) |
 | `packs/ui` UI 세트 | 다양 | 예정 |
 
 - 모든 PNG는 완전 투명 배경(반투명 픽셀 없음)입니다.
@@ -34,6 +36,8 @@ pip install pillow
 python tools/process.py SHEET.png packs/icons/weapons --grid 4x4 --size 32 --names sword,shield,...
 # 규칙 검사(크기·투명도·팔레트)
 python tools/check.py
+# 코드로 찍는 도트(타일·소품·배경) 다시 만들기
+python tools/draw.py
 ```
 
 각 팩 폴더의 `prompts.md`에 생성에 쓴 프롬프트가 있어 같은 그림체로 더 만들 수 있습니다.
