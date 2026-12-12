@@ -31,3 +31,12 @@ Pixel art BOSS combat animation sprite sheet: <보스 묘사>, in exactly the sa
 ## 코드로 찍은 것 (`tools/draw_combat.py`, AI 없음)
 `tiles/cave`(오토타일 13), `tiles/lava_anim`·`tiles/poison_anim`(4프레임), `tiles/dungeon`에 계단 위·아래·함정 발판·구덩이·금 간 바닥·이끼 바닥·뼈,
 `objects/decals`(그림자 3·그을음·금·점액·물웅덩이·서리), `ui/boss_bar`(좌·가운데·우·채움), `ui/cooldown`(8프레임), `backgrounds/forest`·`backgrounds/cave`(far·mid·near 3겹)
+
+## v1.6 (12-12)
+- `bosses/<dragon|lich|slime_king>_walk4.png`: 참조 = 각 보스 전투 시트, 줄 = 아래·왼쪽·오른쪽·위 × 4프레임(드래곤 걷기, 리치 떠다님, 킹 슬라임 깡충). 처리 `--grid 4x4 --size 64 --uniform --anchor bottom --method mode --names <보스>_<방향>_<1-4>`
+- `effects/fx_projectiles3.png`: 화살·마법탄·드래곤 화염구·저주 구슬이 오른쪽으로 나는 반복 4프레임 → `effects/proj_<이름>`
+- `effects/fx_proj_hits.png`: 같은 넷의 명중 4프레임 → `effects/<이름>_hit` (둘 다 `--anchor center --uniform`)
+- `dungeon/dungeon_props.png`: 나무 문 열기·잠긴 문 풀기·출구 포탈(반복)·레버 → `objects/<door_wood|door_locked|exit_portal|lever>`
+- `dungeon/chests_keys.png`: 나무·은·금 상자 열기 + 열쇠 4 → `objects/chest_<wood|silver|gold>`, `icons/keys/key_<bronze|silver|gold|boss>`
+  첫 시도는 배경이 돌 무늬(알파 250)로 칠해져 나옴 → "FULLY TRANSPARENT EMPTY BACKGROUND: no floor, no stone texture…"를 넣어 다시 만듦
+  (둘 다 `--uniform --anchor bottom --method mode`)

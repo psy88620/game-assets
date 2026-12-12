@@ -101,6 +101,28 @@
      ]
     },
     {
+     "name": "dragon_walk4",
+     "animation": true,
+     "files": [
+      "packs/bosses/dragon_walk4/dragon_down_1.png",
+      "packs/bosses/dragon_walk4/dragon_down_2.png",
+      "packs/bosses/dragon_walk4/dragon_down_3.png",
+      "packs/bosses/dragon_walk4/dragon_down_4.png",
+      "packs/bosses/dragon_walk4/dragon_left_1.png",
+      "packs/bosses/dragon_walk4/dragon_left_2.png",
+      "packs/bosses/dragon_walk4/dragon_left_3.png",
+      "packs/bosses/dragon_walk4/dragon_left_4.png",
+      "packs/bosses/dragon_walk4/dragon_right_1.png",
+      "packs/bosses/dragon_walk4/dragon_right_2.png",
+      "packs/bosses/dragon_walk4/dragon_right_3.png",
+      "packs/bosses/dragon_walk4/dragon_right_4.png",
+      "packs/bosses/dragon_walk4/dragon_up_1.png",
+      "packs/bosses/dragon_walk4/dragon_up_2.png",
+      "packs/bosses/dragon_walk4/dragon_up_3.png",
+      "packs/bosses/dragon_walk4/dragon_up_4.png"
+     ]
+    },
+    {
      "name": "lich_combat",
      "animation": true,
      "files": [
@@ -123,6 +145,28 @@
      ]
     },
     {
+     "name": "lich_walk4",
+     "animation": true,
+     "files": [
+      "packs/bosses/lich_walk4/lich_down_1.png",
+      "packs/bosses/lich_walk4/lich_down_2.png",
+      "packs/bosses/lich_walk4/lich_down_3.png",
+      "packs/bosses/lich_walk4/lich_down_4.png",
+      "packs/bosses/lich_walk4/lich_left_1.png",
+      "packs/bosses/lich_walk4/lich_left_2.png",
+      "packs/bosses/lich_walk4/lich_left_3.png",
+      "packs/bosses/lich_walk4/lich_left_4.png",
+      "packs/bosses/lich_walk4/lich_right_1.png",
+      "packs/bosses/lich_walk4/lich_right_2.png",
+      "packs/bosses/lich_walk4/lich_right_3.png",
+      "packs/bosses/lich_walk4/lich_right_4.png",
+      "packs/bosses/lich_walk4/lich_up_1.png",
+      "packs/bosses/lich_walk4/lich_up_2.png",
+      "packs/bosses/lich_walk4/lich_up_3.png",
+      "packs/bosses/lich_walk4/lich_up_4.png"
+     ]
+    },
+    {
      "name": "slime_king_combat",
      "animation": true,
      "files": [
@@ -142,6 +186,28 @@
       "packs/bosses/slime_king_combat/slime_king_death_2.png",
       "packs/bosses/slime_king_combat/slime_king_death_3.png",
       "packs/bosses/slime_king_combat/slime_king_death_4.png"
+     ]
+    },
+    {
+     "name": "slime_king_walk4",
+     "animation": true,
+     "files": [
+      "packs/bosses/slime_king_walk4/slime_king_down_1.png",
+      "packs/bosses/slime_king_walk4/slime_king_down_2.png",
+      "packs/bosses/slime_king_walk4/slime_king_down_3.png",
+      "packs/bosses/slime_king_walk4/slime_king_down_4.png",
+      "packs/bosses/slime_king_walk4/slime_king_left_1.png",
+      "packs/bosses/slime_king_walk4/slime_king_left_2.png",
+      "packs/bosses/slime_king_walk4/slime_king_left_3.png",
+      "packs/bosses/slime_king_walk4/slime_king_left_4.png",
+      "packs/bosses/slime_king_walk4/slime_king_right_1.png",
+      "packs/bosses/slime_king_walk4/slime_king_right_2.png",
+      "packs/bosses/slime_king_walk4/slime_king_right_3.png",
+      "packs/bosses/slime_king_walk4/slime_king_right_4.png",
+      "packs/bosses/slime_king_walk4/slime_king_up_1.png",
+      "packs/bosses/slime_king_walk4/slime_king_up_2.png",
+      "packs/bosses/slime_king_walk4/slime_king_up_3.png",
+      "packs/bosses/slime_king_walk4/slime_king_up_4.png"
      ]
     }
    ]
@@ -2153,6 +2219,16 @@
      ]
     },
     {
+     "name": "arrow_hit",
+     "animation": true,
+     "files": [
+      "packs/effects/arrow_hit/arrow_hit_1.png",
+      "packs/effects/arrow_hit/arrow_hit_2.png",
+      "packs/effects/arrow_hit/arrow_hit_3.png",
+      "packs/effects/arrow_hit/arrow_hit_4.png"
+     ]
+    },
+    {
      "name": "critical_hit",
      "animation": true,
      "files": [
@@ -2187,6 +2263,16 @@
      ]
     },
     {
+     "name": "curse_orb_hit",
+     "animation": true,
+     "files": [
+      "packs/effects/curse_orb_hit/curse_orb_hit_1.png",
+      "packs/effects/curse_orb_hit/curse_orb_hit_2.png",
+      "packs/effects/curse_orb_hit/curse_orb_hit_3.png",
+      "packs/effects/curse_orb_hit/curse_orb_hit_4.png"
+     ]
+    },
+    {
      "name": "dark_vortex",
      "animation": true,
      "files": [
@@ -2214,6 +2300,16 @@
       "packs/effects/death_poof/death_poof_2.png",
       "packs/effects/death_poof/death_poof_3.png",
       "packs/effects/death_poof/death_poof_4.png"
+     ]
+    },
+    {
+     "name": "dragon_fireball_hit",
+     "animation": true,
+     "files": [
+      "packs/effects/dragon_fireball_hit/dragon_fireball_hit_1.png",
+      "packs/effects/dragon_fireball_hit/dragon_fireball_hit_2.png",
+      "packs/effects/dragon_fireball_hit/dragon_fireball_hit_3.png",
+      "packs/effects/dragon_fireball_hit/dragon_fireball_hit_4.png"
      ]
     },
     {
@@ -2453,6 +2549,16 @@
      ]
     },
     {
+     "name": "magic_missile_hit",
+     "animation": true,
+     "files": [
+      "packs/effects/magic_missile_hit/magic_missile_hit_1.png",
+      "packs/effects/magic_missile_hit/magic_missile_hit_2.png",
+      "packs/effects/magic_missile_hit/magic_missile_hit_3.png",
+      "packs/effects/magic_missile_hit/magic_missile_hit_4.png"
+     ]
+    },
+    {
      "name": "magic_orb",
      "animation": true,
      "files": [
@@ -2480,6 +2586,46 @@
       "packs/effects/poison_cloud/poison_cloud_2.png",
       "packs/effects/poison_cloud/poison_cloud_3.png",
       "packs/effects/poison_cloud/poison_cloud_4.png"
+     ]
+    },
+    {
+     "name": "proj_arrow",
+     "animation": true,
+     "files": [
+      "packs/effects/proj_arrow/proj_arrow_1.png",
+      "packs/effects/proj_arrow/proj_arrow_2.png",
+      "packs/effects/proj_arrow/proj_arrow_3.png",
+      "packs/effects/proj_arrow/proj_arrow_4.png"
+     ]
+    },
+    {
+     "name": "proj_curse_orb",
+     "animation": true,
+     "files": [
+      "packs/effects/proj_curse_orb/proj_curse_orb_1.png",
+      "packs/effects/proj_curse_orb/proj_curse_orb_2.png",
+      "packs/effects/proj_curse_orb/proj_curse_orb_3.png",
+      "packs/effects/proj_curse_orb/proj_curse_orb_4.png"
+     ]
+    },
+    {
+     "name": "proj_dragon_fireball",
+     "animation": true,
+     "files": [
+      "packs/effects/proj_dragon_fireball/proj_dragon_fireball_1.png",
+      "packs/effects/proj_dragon_fireball/proj_dragon_fireball_2.png",
+      "packs/effects/proj_dragon_fireball/proj_dragon_fireball_3.png",
+      "packs/effects/proj_dragon_fireball/proj_dragon_fireball_4.png"
+     ]
+    },
+    {
+     "name": "proj_magic_missile",
+     "animation": true,
+     "files": [
+      "packs/effects/proj_magic_missile/proj_magic_missile_1.png",
+      "packs/effects/proj_magic_missile/proj_magic_missile_2.png",
+      "packs/effects/proj_magic_missile/proj_magic_missile_3.png",
+      "packs/effects/proj_magic_missile/proj_magic_missile_4.png"
      ]
     },
     {
@@ -2816,6 +2962,16 @@
      ]
     },
     {
+     "name": "keys",
+     "animation": false,
+     "files": [
+      "packs/icons/keys/key_boss.png",
+      "packs/icons/keys/key_bronze.png",
+      "packs/icons/keys/key_gold.png",
+      "packs/icons/keys/key_silver.png"
+     ]
+    },
+    {
      "name": "magic",
      "animation": false,
      "files": [
@@ -2980,6 +3136,36 @@
      ]
     },
     {
+     "name": "chest_gold",
+     "animation": true,
+     "files": [
+      "packs/objects/chest_gold/chest_gold_1.png",
+      "packs/objects/chest_gold/chest_gold_2.png",
+      "packs/objects/chest_gold/chest_gold_3.png",
+      "packs/objects/chest_gold/chest_gold_4.png"
+     ]
+    },
+    {
+     "name": "chest_silver",
+     "animation": true,
+     "files": [
+      "packs/objects/chest_silver/chest_silver_1.png",
+      "packs/objects/chest_silver/chest_silver_2.png",
+      "packs/objects/chest_silver/chest_silver_3.png",
+      "packs/objects/chest_silver/chest_silver_4.png"
+     ]
+    },
+    {
+     "name": "chest_wood",
+     "animation": true,
+     "files": [
+      "packs/objects/chest_wood/chest_wood_1.png",
+      "packs/objects/chest_wood/chest_wood_2.png",
+      "packs/objects/chest_wood/chest_wood_3.png",
+      "packs/objects/chest_wood/chest_wood_4.png"
+     ]
+    },
+    {
      "name": "crop_carrot",
      "animation": false,
      "files": [
@@ -3036,6 +3222,16 @@
      ]
     },
     {
+     "name": "door_locked",
+     "animation": true,
+     "files": [
+      "packs/objects/door_locked/door_locked_1.png",
+      "packs/objects/door_locked/door_locked_2.png",
+      "packs/objects/door_locked/door_locked_3.png",
+      "packs/objects/door_locked/door_locked_4.png"
+     ]
+    },
+    {
      "name": "door_opening",
      "animation": true,
      "files": [
@@ -3046,6 +3242,26 @@
      ]
     },
     {
+     "name": "door_wood",
+     "animation": true,
+     "files": [
+      "packs/objects/door_wood/door_wood_1.png",
+      "packs/objects/door_wood/door_wood_2.png",
+      "packs/objects/door_wood/door_wood_3.png",
+      "packs/objects/door_wood/door_wood_4.png"
+     ]
+    },
+    {
+     "name": "exit_portal",
+     "animation": true,
+     "files": [
+      "packs/objects/exit_portal/exit_portal_1.png",
+      "packs/objects/exit_portal/exit_portal_2.png",
+      "packs/objects/exit_portal/exit_portal_3.png",
+      "packs/objects/exit_portal/exit_portal_4.png"
+     ]
+    },
+    {
      "name": "lamp_light",
      "animation": true,
      "files": [
@@ -3053,6 +3269,16 @@
       "packs/objects/lamp_light/lamp_light_2.png",
       "packs/objects/lamp_light/lamp_light_3.png",
       "packs/objects/lamp_light/lamp_light_4.png"
+     ]
+    },
+    {
+     "name": "lever",
+     "animation": true,
+     "files": [
+      "packs/objects/lever/lever_1.png",
+      "packs/objects/lever/lever_2.png",
+      "packs/objects/lever/lever_3.png",
+      "packs/objects/lever/lever_4.png"
      ]
     },
     {
@@ -3387,6 +3613,22 @@
       "packs/ui/cooldown/cooldown_6.png",
       "packs/ui/cooldown/cooldown_7.png",
       "packs/ui/cooldown/cooldown_8.png"
+     ]
+    },
+    {
+     "name": "dialog",
+     "animation": false,
+     "files": [
+      "packs/ui/dialog/bubble.png",
+      "packs/ui/dialog/bubble_tail.png",
+      "packs/ui/dialog/bubble_think.png",
+      "packs/ui/dialog/dialog_box.png",
+      "packs/ui/dialog/name_plate.png",
+      "packs/ui/dialog/next_arrow_1.png",
+      "packs/ui/dialog/next_arrow_2.png",
+      "packs/ui/dialog/next_arrow_3.png",
+      "packs/ui/dialog/next_arrow_4.png",
+      "packs/ui/dialog/portrait_frame.png"
      ]
     },
     {

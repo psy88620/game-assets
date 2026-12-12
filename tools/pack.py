@@ -23,6 +23,7 @@ cooldown overlay and the castle, forest and cave backgrounds are hand-placed pix
 (tools/draw.py, tools/draw_ui.py, tools/draw_town.py, tools/draw_combat.py) with the same palette.
 
 Sizes: icons/characters/effects/objects/ui 32x32, bosses/portraits/buildings 64x64, tiles 16x16, backgrounds 440x225. Transparent PNG, no semi-transparent pixels.
+Sounds: sounds/*.wav, retro synth effects made in code (tools/sfx.py), 44.1 kHz mono 16-bit; sounds/kenney/ are 12 real impact recordings by Kenney (CC0).
 Source & tools: https://github.com/psy88620/game-assets
 """
 
@@ -31,9 +32,16 @@ def assets(pack_dir: Path) -> list[Path]:
     return sorted(p for p in pack_dir.rglob("*.png") if not p.name.startswith("_"))
 
 
-def write_zip(path: Path, title: str, pack_dirs: list[Path]) -> int:
+def sounds() -> list[Path]:
+    return sorted((ROOT / "sounds").rglob("*.wav")) + sorted((ROOT / "sounds").rglob("LICENSE.txt"))
+
+
+def write_zip(path: Path, title: str, pack_dirs: list[Path], with_sounds: bool = False) -> int:
     count = 0
     with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
+        for wav in sounds() if with_sounds else []:
+            z.write(wav, wav.relative_to(ROOT).as_posix())
+            count += wav.suffix == ".wav"
         for pack in pack_dirs:
             for png in assets(pack):
                 z.write(png, png.relative_to(ROOT / "packs"))
@@ -71,7 +79,8 @@ def cover(images: list[Image.Image], path: Path) -> None:
 
 ANIM_SUFFIX = ("_walk", "_attack", "_walk4", "_combat")
 ANIM_GROUPS = {"coin_spin", "gem_sparkle", "chest_opening", "potion_bubble", "torch_flame", "campfire", "door_opening", "banner", "water_anim", "lamp_light",
-               "lava_anim", "poison_anim", "cooldown", "break_crate", "break_pot", "break_barrel", "break_crystal"}
+               "lava_anim", "poison_anim", "cooldown", "break_crate", "break_pot", "break_barrel", "break_crystal",
+               "door_wood", "door_locked", "exit_portal", "lever", "chest_wood", "chest_silver", "chest_gold"}
 COMBAT_ORDER = ["idle", "attack", "hurt", "death"]
 # 영웅(기사 먼저) → 주민 순서. 갤러리·작업대가 이 순서로 보여 줌
 HERO_ORDER = ["knight", "archer", "wizard", "rogue", "cleric", "barbarian", "blacksmith", "farmer", "merchant"]
@@ -126,7 +135,9 @@ def main() -> int:
         if Image.open(stills[0]).width <= 64:   # 배경처럼 큰 그림은 격자 표지를 만들지 않음
             cover([Image.open(p) for p in stills], DIST / f"cover-{pack.name}.png")
         print(f"{pack.name}: {n}개 → game-assets-{pack.name}.zip, cover-{pack.name}.png")
-    n = write_zip(DIST / "game-assets-all.zip", "Game Assets (all packs)", packs)
+    n = write_zip(DIST / "game-assets-sounds.zip", "Game Assets: sounds", [], with_sounds=True)
+    print(f"sounds: {n}개 → game-assets-sounds.zip")
+    n = write_zip(DIST / "game-assets-all.zip", "Game Assets (all packs)", packs, with_sounds=True)
     print(f"전체: {n}개 → game-assets-all.zip")
     return 0
 

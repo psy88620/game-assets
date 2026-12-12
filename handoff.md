@@ -133,7 +133,13 @@
 - 작업대: `node sync-px.js ../game-assets`, `assets.js` 이름·LOOP_FX·PROJ_FX. 브라우저에서 2177장(도트 2130 + 일러스트 47) 확인.
 - 릴리스 v1.5 배포(12-12, 2130장, ZIP 11개: 팩 10 + 전체).
 
-## 다음에 할 일
+## 2026-12-12 (2): 보스 이동·투사체·던전 장치·대화창·효과음 (그림 2252장 + 소리 27)
+- AI 시트 8장(약 8크레딧, 상자 시트는 배경이 돌 무늬로 칠해져 나와 배경 없음을 강조해 다시 만듦):
+  `sources/bosses/<보스>_walk4.png`(64px 4방향), `sources/effects/fx_projectiles3.png`·`fx_proj_hits.png`, `sources/dungeon/dungeon_props.png`·`chests_keys.png`. 처리 옵션은 `sources/bosses/prompts.md`
+- 코드: `tools/draw_combat.py`에 대화창 10장(`ui/dialog`), 새 `tools/sfx.py`(효과음 27, numpy·scipy). `pack.py`가 `sounds/`를 `game-assets-sounds.zip`과 전체 ZIP에 넣음
+- `sounds/kenney/`에 작업대(gamefx/sfx)의 Kenney CC0 실제 녹음 12개도 넣음(효과음 ZIP 39개)
+- 삐걱(문·상자·레버)은 처음에 무음이 60%라 마찰 펄스 + 나무 공명으로 다시 만듦. earshot로 들어 보면 '8비트·레트로 효과음'으로 판별됨. 사실적인 녹음은 아님(CC0를 지키려고 녹음 없이 합성)
+
 
 1. 타일 프롬프트 보강: "each tile fills its square edge to edge, no frame or outline",
    경로·아치처럼 경계에 걸리는 무늬는 빼기

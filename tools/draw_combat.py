@@ -1,5 +1,5 @@
 """AI 없이 코드로 찍는 전투·던전 보강: 동굴 오토타일, 용암·독 늪, 던전 소품 타일, 그림자·바닥 흔적,
-보스 체력바·쿨다운 덮개, 숲·동굴 시차 배경(3겹). 다시 만들기: python tools/draw_combat.py
+보스 체력바·쿨다운 덮개, 대화창·말풍선, 숲·동굴 시차 배경(3겹). 다시 만들기: python tools/draw_combat.py
 """
 import math
 import random
@@ -299,6 +299,63 @@ def cave(layer):
     return g
 
 
+# ── 대화창 32px 9분할(테두리 8px) + 말풍선 + 다음 화살표 ──
+def dialog_box(face, rim, light):
+    g = Grid(32, 32)
+    g.rect(0, 0, 32, 32, C["ink"])
+    g.rect(1, 1, 30, 30, face)
+    for k, c in ((2, rim), (3, C["ink"]), (5, light)):   # 겹 테두리: 바깥 띠 · 검은 홈 · 안쪽 가는 선
+        g.rect(k, k, 32 - 2 * k, 1, c); g.rect(k, 31 - k, 32 - 2 * k, 1, c)
+        g.rect(k, k, 1, 32 - 2 * k, c); g.rect(31 - k, k, 1, 32 - 2 * k, c)
+    for cx, cy in ((0, 0), (31, 0), (0, 31), (31, 31)):   # 바깥 모서리 둥글게
+        g.set(cx, cy, None)
+    return g
+
+
+def portrait_frame():
+    """가운데가 빈 초상화 틀(테두리 4px). 늘려서 64px 초상화를 감싼다."""
+    g = Grid(32, 32)
+    for k, c in ((0, C["ink"]), (1, C["gold"]), (2, C["amber"]), (3, C["ink"])):
+        g.rect(k, k, 32 - 2 * k, 1, c); g.rect(k, 31 - k, 32 - 2 * k, 1, c)
+        g.rect(k, k, 1, 32 - 2 * k, c); g.rect(31 - k, k, 1, 32 - 2 * k, c)
+    g.rect(1, 1, 30, 1, C["cream"]); g.rect(1, 1, 1, 30, C["cream"])
+    return g
+
+
+def bubble():
+    g = Grid(32, 32)
+    g.rect(2, 0, 28, 32, C["bone"]); g.rect(0, 2, 32, 28, C["bone"]); g.rect(1, 1, 30, 30, C["bone"])
+    g.rect(1, 29, 30, 1, C["fog"]); g.rect(2, 30, 28, 1, C["fog"])   # 아래 그늘
+    edge = [(x, y) for y in range(32) for x in range(32) if g.get(x, y) is not None and any(
+        g.get(x + dx, y + dy) is None for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)))]
+    for x, y in edge + [(x, y) for x in (0, 31) for y in (0, 31)]:
+        g.set(x, y, C["ink"]) if g.get(x, y) is not None else None
+    return g
+
+
+def bubble_tail(think):
+    """말풍선 아래에 붙이는 꼬리(윗변이 말풍선 밑변에 겹침). think면 작은 동그라미 셋"""
+    g = Grid(32, 32)
+    if think:
+        for cx, cy, r in ((15, 4, 3.2), (12, 11, 2.2), (10, 16, 1.4)):
+            g.disc(cx, cy, r, C["bone"])
+        return g.outline()
+    for y in range(12):
+        w = max(1, 8 - y * 2 // 3)
+        g.rect(12 - y // 3, y, w, 1, C["bone"])
+    g.outline()
+    g.rect(10, 0, 12, 1, C["bone"])   # 윗줄은 말풍선과 이어지게 테두리 없이
+    return g
+
+
+def next_arrow(f):
+    g = Grid(32, 32)
+    oy = 11 + (0, 1, 2, 1)[f]
+    for j in range(5):
+        g.rect(12 + j, oy + j, 9 - 2 * j, 1, C["gold"] if j else C["cream"])
+    return g.outline()
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     for name in TILES:
@@ -320,6 +377,14 @@ def main():
         boss_bar(part).save(f"ui/boss_bar/boss_bar_{part}.png")
     for k in range(8):
         cooldown(k).save(f"ui/cooldown/cooldown_{k + 1}.png")
+    dialog_box(C["navy"], C["sky"], C["deep"]).save("ui/dialog/dialog_box.png")
+    dialog_box(C["wood"], C["straw"], C["oak"]).save("ui/dialog/name_plate.png")
+    portrait_frame().save("ui/dialog/portrait_frame.png")
+    bubble().save("ui/dialog/bubble.png")
+    bubble_tail(False).save("ui/dialog/bubble_tail.png")
+    bubble_tail(True).save("ui/dialog/bubble_think.png")
+    for f in range(4):
+        next_arrow(f).save(f"ui/dialog/next_arrow_{f + 1}.png")
     for layer in ("far", "mid", "near"):
         forest(layer).save(f"backgrounds/forest/forest_{layer}.png")
         cave(layer).save(f"backgrounds/cave/cave_{layer}.png")
