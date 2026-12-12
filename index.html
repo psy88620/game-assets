@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pixel Fantasy RPG Pack — free CC0 icons and characters</title>
-<meta name="description" content="54 heroes, villagers, animals and monsters, 18 village buildings with night versions, 36 effects, item icons, town and dungeon tiles and backgrounds in one 32-color palette. Free to use, CC0.">
+<meta name="description" content="54 heroes, villagers, animals and monsters, 18 village buildings with night versions, 3 bosses, 27 dialogue portraits, 54 effects, item and status icons, town and dungeon tiles and backgrounds in one 32-color palette. Free to use, CC0.">
 <link rel="icon" href="packs/icons/basics/iron_sword.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -162,7 +162,7 @@
 <header>
   <div class="wrap">
     <h1>Pixel Fantasy RPG Pack</h1>
-    <p class="lead">54 heroes, villagers, animals and monsters that walk in four directions, 18 village buildings by day and night, 36 animated effects, 97 item icons, emotes, HUD, town props, 16×16 town and dungeon tiles and village and castle backgrounds, all drawn from one 32‑color palette so they sit together in the same game. Free for any project, commercial too. No credit needed.</p>
+    <p class="lead">54 heroes, villagers, animals and monsters that walk in four directions, 18 village buildings by day and night, 3 big 64px bosses, 27 dialogue portraits, 54 animated effects (status loops and 8-frame versions included), 113 item and status icons, breakable props, shadows and floor decals, emotes, HUD, town props, 16×16 town, dungeon, cave, lava and poison tiles and village, castle, forest and cave backgrounds, all drawn from one 32‑color palette so they sit together in the same game. Free for any project, commercial too. No credit needed.</p>
     <div class="downloads">
       <a class="btn" href="https://github.com/psy88620/game-assets/releases/latest/download/game-assets-all.zip">Download everything (ZIP)</a>
       <a class="btn quiet" href="https://github.com/psy88620/game-assets/releases/latest/download/game-assets-icons.zip">Icons only</a>
@@ -235,8 +235,17 @@ const GROUP_LABELS = {
   villagers: "Town NPCs", animals: "Animals", town: "Town", landmarks: "Landmarks", town_night: "Town (night)", landmarks_night: "Landmarks (night)",
   lamp_light: "Street lamp lighting", crop_wheat: "Wheat growth", crop_carrot: "Carrot growth", tree_seasons: "Tree in 4 seasons", emotes: "Emotes",
   road: "Cobblestone road", village: "Village",
+  cave: "Cave", lava_anim: "Lava", poison_anim: "Poison swamp", forest: "Forest (parallax far, mid, near)", decals: "Shadows & floor decals",
+  boss_bar: "Boss health bar", cooldown: "Cooldown overlay", status: "Status effects",
+  break_crate: "Crate breaking", break_pot: "Pot breaking", break_barrel: "Barrel breaking", break_crystal: "Crystal breaking",
+  status_burn: "Burning (loop)", status_poison: "Poisoned (loop)", status_freeze: "Frozen (loop)", status_stun: "Stunned (loop)",
+  status_buff: "Power buff (loop)", status_curse: "Curse (loop)", status_sleep: "Sleeping (loop)", status_charm: "Charmed (loop)",
+  slash_8f: "Slash, 8 frames", explosion_8f: "Explosion, 8 frames", hit_spark_8f: "Hit spark, 8 frames", critical_hit_8f: "Critical hit, 8 frames",
+  fireball_8f: "Fireball, 8-frame loop", lightning_strike_8f: "Lightning strike, 8 frames",
+  footstep_dust: "Footstep dust", landing_dust: "Landing dust", death_poof: "Death poof", dash_trail: "Dash trail",
+  knight: "Knight", archer: "Archer", wizard: "Wizard", rogue: "Rogue", cleric: "Cleric", barbarian: "Barbarian", blacksmith: "Blacksmith", farmer: "Farmer", merchant: "Merchant",
 };
-const PACK_LABELS = { characters: "Characters", effects: "Effects", icons: "Icons", objects: "Objects", ui: "UI", buildings: "Buildings", tiles: "Tiles", backgrounds: "Backgrounds" };
+const PACK_LABELS = { characters: "Characters", effects: "Effects", icons: "Icons", objects: "Objects", ui: "UI", buildings: "Buildings", bosses: "Bosses", portraits: "Portraits", tiles: "Tiles", backgrounds: "Backgrounds" };
 const FRAME_MS = 160;
 
 const state = { pack: null, group: "all", query: "", selected: null };

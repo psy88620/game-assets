@@ -18,10 +18,11 @@ README = """{title} — CC0 pixel art game assets
 License: CC0 1.0 (public domain). Use anywhere, including commercial games. No credit required.
 Icons and characters were generated with AI (Higgsfield, GPT Image 2.6), then re-gridded to true
 pixels and remapped to one shared 32-color palette (palette.hex) so every pack fits together.
-Dungeon tiles, training dummy, open chest and the castle background are hand-placed pixels drawn
-by code (tools/draw.py) with the same palette.
+Dungeon, cave, lava and poison tiles, training dummy, open chest, shadows and floor decals, boss bar,
+cooldown overlay and the castle, forest and cave backgrounds are hand-placed pixels drawn by code
+(tools/draw.py, tools/draw_ui.py, tools/draw_town.py, tools/draw_combat.py) with the same palette.
 
-Sizes: icons/characters 32x32, tiles 16x16, backgrounds 440x225. Transparent PNG, no semi-transparent pixels.
+Sizes: icons/characters/effects/objects/ui 32x32, bosses/portraits/buildings 64x64, tiles 16x16, backgrounds 440x225. Transparent PNG, no semi-transparent pixels.
 Source & tools: https://github.com/psy88620/game-assets
 """
 
@@ -69,7 +70,8 @@ def cover(images: list[Image.Image], path: Path) -> None:
 
 
 ANIM_SUFFIX = ("_walk", "_attack", "_walk4", "_combat")
-ANIM_GROUPS = {"coin_spin", "gem_sparkle", "chest_opening", "potion_bubble", "torch_flame", "campfire", "door_opening", "banner", "water_anim", "lamp_light"}
+ANIM_GROUPS = {"coin_spin", "gem_sparkle", "chest_opening", "potion_bubble", "torch_flame", "campfire", "door_opening", "banner", "water_anim", "lamp_light",
+               "lava_anim", "poison_anim", "cooldown", "break_crate", "break_pot", "break_barrel", "break_crystal"}
 COMBAT_ORDER = ["idle", "attack", "hurt", "death"]
 # 영웅(기사 먼저) → 주민 순서. 갤러리·작업대가 이 순서로 보여 줌
 HERO_ORDER = ["knight", "archer", "wizard", "rogue", "cleric", "barbarian", "blacksmith", "farmer", "merchant"]
@@ -120,6 +122,7 @@ def main() -> int:
     for pack in packs:
         n = write_zip(DIST / f"game-assets-{pack.name}.zip", f"Game Assets: {pack.name}", [pack])
         stills = [p for p in assets(pack) if not is_anim(pack, p.parent) or (pack.name == "effects" and p.stem.endswith("_2"))]   # 애니메이션 프레임은 표지에서 뺀다
+        stills = stills or [frames(g)[0] for g in sorted(d for d in pack.iterdir() if d.is_dir())]   # 모두 애니메이션인 팩(보스)은 묶음마다 첫 프레임
         if Image.open(stills[0]).width <= 64:   # 배경처럼 큰 그림은 격자 표지를 만들지 않음
             cover([Image.open(p) for p in stills], DIST / f"cover-{pack.name}.png")
         print(f"{pack.name}: {n}개 → game-assets-{pack.name}.zip, cover-{pack.name}.png")

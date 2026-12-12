@@ -120,6 +120,19 @@
 - 릴리스 v1.4 배포(12-10, 1873장, ZIP 9개).
 - 아직 안 한 것: 건물 문 열림·실내 타일 세트(실내 바닥·벽은 `tiles/town`에 있음), 64px 초상화, 작업대 '마을' 장면.
 
+## 2026-12-12: 전투·던전 보강 (에셋 2130장)
+
+- gpt_image_2_6 시트 14장(14크레딧, 남은 약 78). 프롬프트·처리 옵션 전부 `sources/bosses/prompts.md`.
+  새 팩 `bosses`(64px, `<이름>_combat`) 드래곤·리치·킹 슬라임, `portraits`(64px, `<영웅>/<영웅>_{neutral,happy,angry}`) 영웅 9명.
+  이펙트: 상태이상 반복 `status_*` 8, 8프레임판 `*_8f` 6(4프레임판은 그대로 둠), 먼지 `footstep_dust`·`landing_dust`·`death_poof`·`dash_trail`.
+  `objects/break_*` 4(4단계), `icons/status` 16.
+- `tools/draw_combat.py`(AI 없음): `tiles/cave` 오토타일 13, `tiles/lava_anim`·`poison_anim`, `tiles/dungeon` 7장 추가, `objects/decals` 8(그림자는 바둑판 디더),
+  `ui/boss_bar` 4·`ui/cooldown` 8, `backgrounds/forest`·`backgrounds/cave` 각 far·mid·near(겹쳐 쓰는 시차 배경).
+- `check.py` SIZES에 bosses·portraits(64), `pack.py` ANIM_GROUPS 추가, 모두 애니메이션인 팩은 표지에 묶음 첫 프레임.
+  갤러리 `PACK_LABELS`·`GROUP_LABELS`. `tiles/cave`와 `backgrounds/cave`는 묶음 이름이 같아 라벨은 'Cave'.
+- 작업대: `node sync-px.js ../game-assets`, `assets.js` 이름·LOOP_FX·PROJ_FX. 브라우저에서 2177장(도트 2130 + 일러스트 47) 확인.
+- 릴리스 v1.5는 아직(`gh release create v1.5 dist/*.zip -R psy88620/game-assets`).
+
 ## 다음에 할 일
 
 1. 타일 프롬프트 보강: "each tile fills its square edge to edge, no frame or outline",

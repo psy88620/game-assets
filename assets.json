@@ -46,12 +46,102 @@
      ]
     },
     {
+     "name": "cave",
+     "animation": false,
+     "files": [
+      "packs/backgrounds/cave/cave_far.png",
+      "packs/backgrounds/cave/cave_mid.png",
+      "packs/backgrounds/cave/cave_near.png"
+     ]
+    },
+    {
+     "name": "forest",
+     "animation": false,
+     "files": [
+      "packs/backgrounds/forest/forest_far.png",
+      "packs/backgrounds/forest/forest_mid.png",
+      "packs/backgrounds/forest/forest_near.png"
+     ]
+    },
+    {
      "name": "village",
      "animation": false,
      "files": [
       "packs/backgrounds/village/village_day.png",
       "packs/backgrounds/village/village_evening.png",
       "packs/backgrounds/village/village_night.png"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "bosses",
+   "size": 64,
+   "groups": [
+    {
+     "name": "dragon_combat",
+     "animation": true,
+     "files": [
+      "packs/bosses/dragon_combat/dragon_idle_1.png",
+      "packs/bosses/dragon_combat/dragon_idle_2.png",
+      "packs/bosses/dragon_combat/dragon_idle_3.png",
+      "packs/bosses/dragon_combat/dragon_idle_4.png",
+      "packs/bosses/dragon_combat/dragon_attack_1.png",
+      "packs/bosses/dragon_combat/dragon_attack_2.png",
+      "packs/bosses/dragon_combat/dragon_attack_3.png",
+      "packs/bosses/dragon_combat/dragon_attack_4.png",
+      "packs/bosses/dragon_combat/dragon_hurt_1.png",
+      "packs/bosses/dragon_combat/dragon_hurt_2.png",
+      "packs/bosses/dragon_combat/dragon_hurt_3.png",
+      "packs/bosses/dragon_combat/dragon_hurt_4.png",
+      "packs/bosses/dragon_combat/dragon_death_1.png",
+      "packs/bosses/dragon_combat/dragon_death_2.png",
+      "packs/bosses/dragon_combat/dragon_death_3.png",
+      "packs/bosses/dragon_combat/dragon_death_4.png"
+     ]
+    },
+    {
+     "name": "lich_combat",
+     "animation": true,
+     "files": [
+      "packs/bosses/lich_combat/lich_idle_1.png",
+      "packs/bosses/lich_combat/lich_idle_2.png",
+      "packs/bosses/lich_combat/lich_idle_3.png",
+      "packs/bosses/lich_combat/lich_idle_4.png",
+      "packs/bosses/lich_combat/lich_attack_1.png",
+      "packs/bosses/lich_combat/lich_attack_2.png",
+      "packs/bosses/lich_combat/lich_attack_3.png",
+      "packs/bosses/lich_combat/lich_attack_4.png",
+      "packs/bosses/lich_combat/lich_hurt_1.png",
+      "packs/bosses/lich_combat/lich_hurt_2.png",
+      "packs/bosses/lich_combat/lich_hurt_3.png",
+      "packs/bosses/lich_combat/lich_hurt_4.png",
+      "packs/bosses/lich_combat/lich_death_1.png",
+      "packs/bosses/lich_combat/lich_death_2.png",
+      "packs/bosses/lich_combat/lich_death_3.png",
+      "packs/bosses/lich_combat/lich_death_4.png"
+     ]
+    },
+    {
+     "name": "slime_king_combat",
+     "animation": true,
+     "files": [
+      "packs/bosses/slime_king_combat/slime_king_idle_1.png",
+      "packs/bosses/slime_king_combat/slime_king_idle_2.png",
+      "packs/bosses/slime_king_combat/slime_king_idle_3.png",
+      "packs/bosses/slime_king_combat/slime_king_idle_4.png",
+      "packs/bosses/slime_king_combat/slime_king_attack_1.png",
+      "packs/bosses/slime_king_combat/slime_king_attack_2.png",
+      "packs/bosses/slime_king_combat/slime_king_attack_3.png",
+      "packs/bosses/slime_king_combat/slime_king_attack_4.png",
+      "packs/bosses/slime_king_combat/slime_king_hurt_1.png",
+      "packs/bosses/slime_king_combat/slime_king_hurt_2.png",
+      "packs/bosses/slime_king_combat/slime_king_hurt_3.png",
+      "packs/bosses/slime_king_combat/slime_king_hurt_4.png",
+      "packs/bosses/slime_king_combat/slime_king_death_1.png",
+      "packs/bosses/slime_king_combat/slime_king_death_2.png",
+      "packs/bosses/slime_king_combat/slime_king_death_3.png",
+      "packs/bosses/slime_king_combat/slime_king_death_4.png"
      ]
     }
    ]
@@ -2073,6 +2163,20 @@
      ]
     },
     {
+     "name": "critical_hit_8f",
+     "animation": true,
+     "files": [
+      "packs/effects/critical_hit_8f/critical_hit_8f_1.png",
+      "packs/effects/critical_hit_8f/critical_hit_8f_2.png",
+      "packs/effects/critical_hit_8f/critical_hit_8f_3.png",
+      "packs/effects/critical_hit_8f/critical_hit_8f_4.png",
+      "packs/effects/critical_hit_8f/critical_hit_8f_5.png",
+      "packs/effects/critical_hit_8f/critical_hit_8f_6.png",
+      "packs/effects/critical_hit_8f/critical_hit_8f_7.png",
+      "packs/effects/critical_hit_8f/critical_hit_8f_8.png"
+     ]
+    },
+    {
      "name": "cross_slash",
      "animation": true,
      "files": [
@@ -2090,6 +2194,26 @@
       "packs/effects/dark_vortex/dark_vortex_2.png",
       "packs/effects/dark_vortex/dark_vortex_3.png",
       "packs/effects/dark_vortex/dark_vortex_4.png"
+     ]
+    },
+    {
+     "name": "dash_trail",
+     "animation": true,
+     "files": [
+      "packs/effects/dash_trail/dash_trail_1.png",
+      "packs/effects/dash_trail/dash_trail_2.png",
+      "packs/effects/dash_trail/dash_trail_3.png",
+      "packs/effects/dash_trail/dash_trail_4.png"
+     ]
+    },
+    {
+     "name": "death_poof",
+     "animation": true,
+     "files": [
+      "packs/effects/death_poof/death_poof_1.png",
+      "packs/effects/death_poof/death_poof_2.png",
+      "packs/effects/death_poof/death_poof_3.png",
+      "packs/effects/death_poof/death_poof_4.png"
      ]
     },
     {
@@ -2113,6 +2237,20 @@
      ]
     },
     {
+     "name": "explosion_8f",
+     "animation": true,
+     "files": [
+      "packs/effects/explosion_8f/explosion_8f_1.png",
+      "packs/effects/explosion_8f/explosion_8f_2.png",
+      "packs/effects/explosion_8f/explosion_8f_3.png",
+      "packs/effects/explosion_8f/explosion_8f_4.png",
+      "packs/effects/explosion_8f/explosion_8f_5.png",
+      "packs/effects/explosion_8f/explosion_8f_6.png",
+      "packs/effects/explosion_8f/explosion_8f_7.png",
+      "packs/effects/explosion_8f/explosion_8f_8.png"
+     ]
+    },
+    {
      "name": "fireball",
      "animation": true,
      "files": [
@@ -2120,6 +2258,20 @@
       "packs/effects/fireball/fireball_2.png",
       "packs/effects/fireball/fireball_3.png",
       "packs/effects/fireball/fireball_4.png"
+     ]
+    },
+    {
+     "name": "fireball_8f",
+     "animation": true,
+     "files": [
+      "packs/effects/fireball_8f/fireball_8f_1.png",
+      "packs/effects/fireball_8f/fireball_8f_2.png",
+      "packs/effects/fireball_8f/fireball_8f_3.png",
+      "packs/effects/fireball_8f/fireball_8f_4.png",
+      "packs/effects/fireball_8f/fireball_8f_5.png",
+      "packs/effects/fireball_8f/fireball_8f_6.png",
+      "packs/effects/fireball_8f/fireball_8f_7.png",
+      "packs/effects/fireball_8f/fireball_8f_8.png"
      ]
     },
     {
@@ -2140,6 +2292,16 @@
       "packs/effects/flame_pillar/flame_pillar_2.png",
       "packs/effects/flame_pillar/flame_pillar_3.png",
       "packs/effects/flame_pillar/flame_pillar_4.png"
+     ]
+    },
+    {
+     "name": "footstep_dust",
+     "animation": true,
+     "files": [
+      "packs/effects/footstep_dust/footstep_dust_1.png",
+      "packs/effects/footstep_dust/footstep_dust_2.png",
+      "packs/effects/footstep_dust/footstep_dust_3.png",
+      "packs/effects/footstep_dust/footstep_dust_4.png"
      ]
     },
     {
@@ -2183,6 +2345,20 @@
      ]
     },
     {
+     "name": "hit_spark_8f",
+     "animation": true,
+     "files": [
+      "packs/effects/hit_spark_8f/hit_spark_8f_1.png",
+      "packs/effects/hit_spark_8f/hit_spark_8f_2.png",
+      "packs/effects/hit_spark_8f/hit_spark_8f_3.png",
+      "packs/effects/hit_spark_8f/hit_spark_8f_4.png",
+      "packs/effects/hit_spark_8f/hit_spark_8f_5.png",
+      "packs/effects/hit_spark_8f/hit_spark_8f_6.png",
+      "packs/effects/hit_spark_8f/hit_spark_8f_7.png",
+      "packs/effects/hit_spark_8f/hit_spark_8f_8.png"
+     ]
+    },
+    {
      "name": "holy_arrow",
      "animation": true,
      "files": [
@@ -2213,6 +2389,16 @@
      ]
     },
     {
+     "name": "landing_dust",
+     "animation": true,
+     "files": [
+      "packs/effects/landing_dust/landing_dust_1.png",
+      "packs/effects/landing_dust/landing_dust_2.png",
+      "packs/effects/landing_dust/landing_dust_3.png",
+      "packs/effects/landing_dust/landing_dust_4.png"
+     ]
+    },
+    {
      "name": "level_up",
      "animation": true,
      "files": [
@@ -2240,6 +2426,20 @@
       "packs/effects/lightning_strike/lightning_strike_2.png",
       "packs/effects/lightning_strike/lightning_strike_3.png",
       "packs/effects/lightning_strike/lightning_strike_4.png"
+     ]
+    },
+    {
+     "name": "lightning_strike_8f",
+     "animation": true,
+     "files": [
+      "packs/effects/lightning_strike_8f/lightning_strike_8f_1.png",
+      "packs/effects/lightning_strike_8f/lightning_strike_8f_2.png",
+      "packs/effects/lightning_strike_8f/lightning_strike_8f_3.png",
+      "packs/effects/lightning_strike_8f/lightning_strike_8f_4.png",
+      "packs/effects/lightning_strike_8f/lightning_strike_8f_5.png",
+      "packs/effects/lightning_strike_8f/lightning_strike_8f_6.png",
+      "packs/effects/lightning_strike_8f/lightning_strike_8f_7.png",
+      "packs/effects/lightning_strike_8f/lightning_strike_8f_8.png"
      ]
     },
     {
@@ -2333,6 +2533,20 @@
      ]
     },
     {
+     "name": "slash_8f",
+     "animation": true,
+     "files": [
+      "packs/effects/slash_8f/slash_8f_1.png",
+      "packs/effects/slash_8f/slash_8f_2.png",
+      "packs/effects/slash_8f/slash_8f_3.png",
+      "packs/effects/slash_8f/slash_8f_4.png",
+      "packs/effects/slash_8f/slash_8f_5.png",
+      "packs/effects/slash_8f/slash_8f_6.png",
+      "packs/effects/slash_8f/slash_8f_7.png",
+      "packs/effects/slash_8f/slash_8f_8.png"
+     ]
+    },
+    {
      "name": "smoke",
      "animation": true,
      "files": [
@@ -2340,6 +2554,86 @@
       "packs/effects/smoke/smoke_2.png",
       "packs/effects/smoke/smoke_3.png",
       "packs/effects/smoke/smoke_4.png"
+     ]
+    },
+    {
+     "name": "status_buff",
+     "animation": true,
+     "files": [
+      "packs/effects/status_buff/status_buff_1.png",
+      "packs/effects/status_buff/status_buff_2.png",
+      "packs/effects/status_buff/status_buff_3.png",
+      "packs/effects/status_buff/status_buff_4.png"
+     ]
+    },
+    {
+     "name": "status_burn",
+     "animation": true,
+     "files": [
+      "packs/effects/status_burn/status_burn_1.png",
+      "packs/effects/status_burn/status_burn_2.png",
+      "packs/effects/status_burn/status_burn_3.png",
+      "packs/effects/status_burn/status_burn_4.png"
+     ]
+    },
+    {
+     "name": "status_charm",
+     "animation": true,
+     "files": [
+      "packs/effects/status_charm/status_charm_1.png",
+      "packs/effects/status_charm/status_charm_2.png",
+      "packs/effects/status_charm/status_charm_3.png",
+      "packs/effects/status_charm/status_charm_4.png"
+     ]
+    },
+    {
+     "name": "status_curse",
+     "animation": true,
+     "files": [
+      "packs/effects/status_curse/status_curse_1.png",
+      "packs/effects/status_curse/status_curse_2.png",
+      "packs/effects/status_curse/status_curse_3.png",
+      "packs/effects/status_curse/status_curse_4.png"
+     ]
+    },
+    {
+     "name": "status_freeze",
+     "animation": true,
+     "files": [
+      "packs/effects/status_freeze/status_freeze_1.png",
+      "packs/effects/status_freeze/status_freeze_2.png",
+      "packs/effects/status_freeze/status_freeze_3.png",
+      "packs/effects/status_freeze/status_freeze_4.png"
+     ]
+    },
+    {
+     "name": "status_poison",
+     "animation": true,
+     "files": [
+      "packs/effects/status_poison/status_poison_1.png",
+      "packs/effects/status_poison/status_poison_2.png",
+      "packs/effects/status_poison/status_poison_3.png",
+      "packs/effects/status_poison/status_poison_4.png"
+     ]
+    },
+    {
+     "name": "status_sleep",
+     "animation": true,
+     "files": [
+      "packs/effects/status_sleep/status_sleep_1.png",
+      "packs/effects/status_sleep/status_sleep_2.png",
+      "packs/effects/status_sleep/status_sleep_3.png",
+      "packs/effects/status_sleep/status_sleep_4.png"
+     ]
+    },
+    {
+     "name": "status_stun",
+     "animation": true,
+     "files": [
+      "packs/effects/status_stun/status_stun_1.png",
+      "packs/effects/status_stun/status_stun_2.png",
+      "packs/effects/status_stun/status_stun_3.png",
+      "packs/effects/status_stun/status_stun_4.png"
      ]
     },
     {
@@ -2576,6 +2870,28 @@
      ]
     },
     {
+     "name": "status",
+     "animation": false,
+     "files": [
+      "packs/icons/status/attack_up.png",
+      "packs/icons/status/bleed.png",
+      "packs/icons/status/burn.png",
+      "packs/icons/status/charm.png",
+      "packs/icons/status/curse.png",
+      "packs/icons/status/defense_up.png",
+      "packs/icons/status/freeze.png",
+      "packs/icons/status/haste.png",
+      "packs/icons/status/invisible.png",
+      "packs/icons/status/poison.png",
+      "packs/icons/status/regen.png",
+      "packs/icons/status/shield.png",
+      "packs/icons/status/silence.png",
+      "packs/icons/status/sleep.png",
+      "packs/icons/status/slow.png",
+      "packs/icons/status/stun.png"
+     ]
+    },
+    {
      "name": "tools",
      "animation": false,
      "files": [
@@ -2614,6 +2930,46 @@
      ]
     },
     {
+     "name": "break_barrel",
+     "animation": true,
+     "files": [
+      "packs/objects/break_barrel/break_barrel_1.png",
+      "packs/objects/break_barrel/break_barrel_2.png",
+      "packs/objects/break_barrel/break_barrel_3.png",
+      "packs/objects/break_barrel/break_barrel_4.png"
+     ]
+    },
+    {
+     "name": "break_crate",
+     "animation": true,
+     "files": [
+      "packs/objects/break_crate/break_crate_1.png",
+      "packs/objects/break_crate/break_crate_2.png",
+      "packs/objects/break_crate/break_crate_3.png",
+      "packs/objects/break_crate/break_crate_4.png"
+     ]
+    },
+    {
+     "name": "break_crystal",
+     "animation": true,
+     "files": [
+      "packs/objects/break_crystal/break_crystal_1.png",
+      "packs/objects/break_crystal/break_crystal_2.png",
+      "packs/objects/break_crystal/break_crystal_3.png",
+      "packs/objects/break_crystal/break_crystal_4.png"
+     ]
+    },
+    {
+     "name": "break_pot",
+     "animation": true,
+     "files": [
+      "packs/objects/break_pot/break_pot_1.png",
+      "packs/objects/break_pot/break_pot_2.png",
+      "packs/objects/break_pot/break_pot_3.png",
+      "packs/objects/break_pot/break_pot_4.png"
+     ]
+    },
+    {
      "name": "campfire",
      "animation": true,
      "files": [
@@ -2641,6 +2997,20 @@
       "packs/objects/crop_wheat/wheat_2.png",
       "packs/objects/crop_wheat/wheat_3.png",
       "packs/objects/crop_wheat/wheat_4.png"
+     ]
+    },
+    {
+     "name": "decals",
+     "animation": false,
+     "files": [
+      "packs/objects/decals/crack.png",
+      "packs/objects/decals/frost.png",
+      "packs/objects/decals/goo.png",
+      "packs/objects/decals/puddle.png",
+      "packs/objects/decals/scorch.png",
+      "packs/objects/decals/shadow_large.png",
+      "packs/objects/decals/shadow_medium.png",
+      "packs/objects/decals/shadow_small.png"
      ]
     },
     {
@@ -2730,17 +3100,130 @@
    ]
   },
   {
+   "name": "portraits",
+   "size": 64,
+   "groups": [
+    {
+     "name": "archer",
+     "animation": false,
+     "files": [
+      "packs/portraits/archer/archer_angry.png",
+      "packs/portraits/archer/archer_happy.png",
+      "packs/portraits/archer/archer_neutral.png"
+     ]
+    },
+    {
+     "name": "barbarian",
+     "animation": false,
+     "files": [
+      "packs/portraits/barbarian/barbarian_angry.png",
+      "packs/portraits/barbarian/barbarian_happy.png",
+      "packs/portraits/barbarian/barbarian_neutral.png"
+     ]
+    },
+    {
+     "name": "blacksmith",
+     "animation": false,
+     "files": [
+      "packs/portraits/blacksmith/blacksmith_angry.png",
+      "packs/portraits/blacksmith/blacksmith_happy.png",
+      "packs/portraits/blacksmith/blacksmith_neutral.png"
+     ]
+    },
+    {
+     "name": "cleric",
+     "animation": false,
+     "files": [
+      "packs/portraits/cleric/cleric_angry.png",
+      "packs/portraits/cleric/cleric_happy.png",
+      "packs/portraits/cleric/cleric_neutral.png"
+     ]
+    },
+    {
+     "name": "farmer",
+     "animation": false,
+     "files": [
+      "packs/portraits/farmer/farmer_angry.png",
+      "packs/portraits/farmer/farmer_happy.png",
+      "packs/portraits/farmer/farmer_neutral.png"
+     ]
+    },
+    {
+     "name": "knight",
+     "animation": false,
+     "files": [
+      "packs/portraits/knight/knight_angry.png",
+      "packs/portraits/knight/knight_happy.png",
+      "packs/portraits/knight/knight_neutral.png"
+     ]
+    },
+    {
+     "name": "merchant",
+     "animation": false,
+     "files": [
+      "packs/portraits/merchant/merchant_angry.png",
+      "packs/portraits/merchant/merchant_happy.png",
+      "packs/portraits/merchant/merchant_neutral.png"
+     ]
+    },
+    {
+     "name": "rogue",
+     "animation": false,
+     "files": [
+      "packs/portraits/rogue/rogue_angry.png",
+      "packs/portraits/rogue/rogue_happy.png",
+      "packs/portraits/rogue/rogue_neutral.png"
+     ]
+    },
+    {
+     "name": "wizard",
+     "animation": false,
+     "files": [
+      "packs/portraits/wizard/wizard_angry.png",
+      "packs/portraits/wizard/wizard_happy.png",
+      "packs/portraits/wizard/wizard_neutral.png"
+     ]
+    }
+   ]
+  },
+  {
    "name": "tiles",
    "size": 16,
    "groups": [
     {
+     "name": "cave",
+     "animation": false,
+     "files": [
+      "packs/tiles/cave/cave_c.png",
+      "packs/tiles/cave/cave_e.png",
+      "packs/tiles/cave/cave_in_ne.png",
+      "packs/tiles/cave/cave_in_nw.png",
+      "packs/tiles/cave/cave_in_se.png",
+      "packs/tiles/cave/cave_in_sw.png",
+      "packs/tiles/cave/cave_n.png",
+      "packs/tiles/cave/cave_ne.png",
+      "packs/tiles/cave/cave_nw.png",
+      "packs/tiles/cave/cave_s.png",
+      "packs/tiles/cave/cave_se.png",
+      "packs/tiles/cave/cave_sw.png",
+      "packs/tiles/cave/cave_w.png"
+     ]
+    },
+    {
      "name": "dungeon",
      "animation": false,
      "files": [
+      "packs/tiles/dungeon/bones.png",
       "packs/tiles/dungeon/brazier.png",
       "packs/tiles/dungeon/corridor.png",
+      "packs/tiles/dungeon/cracked_floor.png",
       "packs/tiles/dungeon/floor.png",
+      "packs/tiles/dungeon/moss_floor.png",
+      "packs/tiles/dungeon/pit.png",
       "packs/tiles/dungeon/spikes.png",
+      "packs/tiles/dungeon/stairs_down.png",
+      "packs/tiles/dungeon/stairs_up.png",
+      "packs/tiles/dungeon/trap_plate.png",
       "packs/tiles/dungeon/wall.png",
       "packs/tiles/dungeon/water.png"
      ]
@@ -2763,6 +3246,26 @@
       "packs/tiles/grass/grass_se.png",
       "packs/tiles/grass/grass_sw.png",
       "packs/tiles/grass/grass_w.png"
+     ]
+    },
+    {
+     "name": "lava_anim",
+     "animation": true,
+     "files": [
+      "packs/tiles/lava_anim/lava_anim_1.png",
+      "packs/tiles/lava_anim/lava_anim_2.png",
+      "packs/tiles/lava_anim/lava_anim_3.png",
+      "packs/tiles/lava_anim/lava_anim_4.png"
+     ]
+    },
+    {
+     "name": "poison_anim",
+     "animation": true,
+     "files": [
+      "packs/tiles/poison_anim/poison_anim_1.png",
+      "packs/tiles/poison_anim/poison_anim_2.png",
+      "packs/tiles/poison_anim/poison_anim_3.png",
+      "packs/tiles/poison_anim/poison_anim_4.png"
      ]
     },
     {
@@ -2853,6 +3356,16 @@
      ]
     },
     {
+     "name": "boss_bar",
+     "animation": false,
+     "files": [
+      "packs/ui/boss_bar/boss_bar_fill.png",
+      "packs/ui/boss_bar/boss_bar_left.png",
+      "packs/ui/boss_bar/boss_bar_mid.png",
+      "packs/ui/boss_bar/boss_bar_right.png"
+     ]
+    },
+    {
      "name": "buttons",
      "animation": false,
      "files": [
@@ -2860,6 +3373,20 @@
       "packs/ui/buttons/button_hover.png",
       "packs/ui/buttons/button_normal.png",
       "packs/ui/buttons/button_pressed.png"
+     ]
+    },
+    {
+     "name": "cooldown",
+     "animation": true,
+     "files": [
+      "packs/ui/cooldown/cooldown_1.png",
+      "packs/ui/cooldown/cooldown_2.png",
+      "packs/ui/cooldown/cooldown_3.png",
+      "packs/ui/cooldown/cooldown_4.png",
+      "packs/ui/cooldown/cooldown_5.png",
+      "packs/ui/cooldown/cooldown_6.png",
+      "packs/ui/cooldown/cooldown_7.png",
+      "packs/ui/cooldown/cooldown_8.png"
      ]
     },
     {
