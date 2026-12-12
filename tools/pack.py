@@ -122,6 +122,7 @@ def write_manifest(packs: list[Path]) -> None:
             }
             for pack in packs
         ],
+        "sounds": [p.relative_to(ROOT).as_posix() for p in sounds() if p.suffix == ".wav"],   # 갤러리 소리 미리듣기
     }
     (ROOT / "assets.json").write_text(json.dumps(data, indent=1), encoding="utf-8")
 

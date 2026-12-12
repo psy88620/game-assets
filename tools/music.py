@@ -3,7 +3,7 @@
 120BPM, 8분음표 = 0.25초 격자. 4마디(8초)가 끝과 처음이 이어지게(넘친 꼬리는 앞으로 감아 넣음) 만든다.
 - town    마을: A장조, 밝은 펄스 선율 + 삼각파 베이스 + 가벼운 하이햇
 - dungeon 던전: A단조, 느린 아르페지오 + 낮은 베이스 + 띄엄띄엄 북
-- boss    보스: A단조, 빠른 베이스 + 킥·스네어 + 날카로운 선율
+- boss    보스: E 프리지안, 16분음표 저음 질주 + 반음 하강 리프 + 트라이톤 찌르기 + 몰아치는 킥
 """
 import sys
 import wave
@@ -111,14 +111,21 @@ def dungeon():
 
 
 def boss():
+    """위협적으로: E 프리지안. 16분음표 저음 질주(E↔F 반음 부딪힘), 반음씩 내려가는 리프, 트라이톤(E-A#) 찌르기, 탐 북."""
     b = np.zeros(LOOP)
-    bass = ("A2 A2 A3 A2 A2 A3 G2 G3 " "F2 F2 F3 F2 F2 F3 E2 E3 " "A2 A2 A3 A2 A2 A3 C3 C4 " "E2 E2 E3 E2 G#2 G#3 E2 E3").split()
-    seq(b, bass, "pulse", 0.14, duty=0.5, d=0.06, s=0.4)
-    mel = ("A4 = = C5 B4 = A4 G4 " "F4 = = = E4 = = = " "A4 = C5 = E5 = D5 C5 " "B4 = = = G#4 = E4 =").split()
-    seq(b, mel, "pulse", 0.13, duty=0.25, d=0.15, s=0.6)
-    beats(b, "x-x-x-x-" * 4, "kick", 0.32)
-    beats(b, "--x---x-" * 4, "snare", 0.22)
-    beats(b, "xxxxxxxx" * 4, "hat", 0.05)
+    gallop = []
+    for root, up in (("E2", "F2"), ("E2", "F2"), ("D2", "D#2"), ("C2", "B1")):
+        gallop += [root, root, up, root, root, root, up, root] * 2      # 16분음표 한 마디
+    seq(b, gallop, "pulse", 0.13, step=0.25, duty=0.5, d=0.04, s=0.3)
+    seq(b, ["E1", "="] * 8 + ["C1", "="] * 4 + ["B0", "="] * 4, "tri", 0.3, d=0.3, s=0.9)   # 바닥 깔림
+    riff = ("E4 = F4 E4 D#4 = D4 = " "C#4 = C4 = B3 = A#3 = "
+            "E4 = F4 E4 D#4 = D4 = " "A#4 = = = A4 G#4 G4 F#4").split()        # 반음 하강, 끝에 트라이톤
+    seq(b, riff, "pulse", 0.12, duty=0.125, d=0.2, s=0.7)
+    for bar in range(4):                                                     # 마디 첫 박 불협화 찌르기(E+A#)
+        put(b, bar * 4, tone("pulse", "E3", 0.5, 0.08, duty=0.5, d=0.1, s=0.2) + tone("pulse", "A#3", 0.5, 0.08, duty=0.5, d=0.1, s=0.2))
+    beats(b, "x--xx-x-" * 3 + "x-x-xxxx", "kick", 0.34)
+    beats(b, "----x-------x---"[::2] * 4, "snare", 0.24)
+    beats(b, "x-x-x-x-" * 4, "hat", 0.04)
     return b
 
 

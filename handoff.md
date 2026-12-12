@@ -157,6 +157,12 @@
 - `tools/music.py` → `music/{town,dungeon,boss}_loop.wav`(120BPM 8초, 22.05kHz, 넘친 꼬리를 앞으로 감아 이음새 없음). earshot에서 셋 다 칩튠 게임 음악(z 4.3~5.2)으로 들림. 보스곡은 '신나는' 쪽으로도 읽힘(더 어둡게 하려면 단조 화음·반음 하강 리프로)
 - pack.py `sounds()`가 `music/*.wav`도 담음 → sounds ZIP 42개
 
+## 2026-12-12 (4): 보스 음악 다시 만듦·효과음 3개·갤러리 소리 미리듣기 (그림 2352장 + 소리 42 + 음악 3)
+- `tools/music.py` boss: A단조 → E 프리지안. 16분음표 저음 질주(E↔F 반음), 반음 하강 리프, 마디 첫 박 트라이톤(E+A#) 찌르기. 이음새 차이 0.008. earshot A/B에서 'menacing dark tense boss battle music' z 2.9 → 3.3, 밝기 2.5 → 2.0kHz. town·dungeon은 바이트까지 그대로.
+- `tools/sfx.py`: parry(쇳소리, AudioSet Clang 0.40), execute(베기+강타+낮은 쿵+꼬리), fanfare(도미솔 상승+으뜸화음). SOUNDS 끝에 붙여서 앞 27개는 그대로.
+- `tools/pack.py`: assets.json에 "sounds"(wav 45개 경로) 추가. `index.html`: 'Sounds & music' 칸에 브라우저 기본 재생기(<audio controls>, preload none, 음악은 loop). 설명 문구 39 → 42개 + 음악 3곡.
+- 확인: check.py 문제 0건, pack.py(전체 2397개), http로 열어 재생기 45개·음악 8초 loop 확인. 실제 귀로 들어 보지는 않음(earshot 측정만).
+
 ## 알려진 작은 문제
 
 - 농부의 청바지가 회색(팔레트에 탁한 파랑이 없음)

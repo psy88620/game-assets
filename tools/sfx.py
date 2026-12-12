@@ -217,9 +217,31 @@ def freeze():
     return mix(break_crystal() * 0.6, high(noise(0.5), 4000) * env(int(SR * 0.5), 0.05, 0.15) * 0.6)
 
 
+def parry():
+    """막기: 쇠끼리 부딪는 금속성 쨍(밝은 잡음 터짐 + 촘촘한 비조화 배음, 짧게 울림)"""
+    fs = (1730, 2390, 2870, 3620, 4410, 5530, 6970)
+    ring = sum(ping(f, 0.5, 0.06 + 0.12 / (i + 1), 0.22 / (1 + i * 0.4)) for i, f in enumerate(fs))
+    clash = band(noise(0.12), 2500, 9000) * env(int(SR * 0.12), 0.0005, 0.03) * 1.6
+    return mix(clash, ring, thud(240, 120, 0.08, 0.4))
+
+
+def execute():
+    """처형 마무리: 무거운 베기 + 낮게 떨어지는 쿵 + 길게 꺼지는 울림"""
+    tail = low(noise(1.2), 400) * env(int(SR * 1.2), 0.02, 0.35) * 0.5
+    return mix(slash(), at(hit_heavy(), 0.12), at(thud(90, 28, 0.9, 1.4), 0.12), at(tail, 0.12))
+
+
+def fanfare():
+    """승리 팡파르: 도-미-솔-도 펄스 상승 뒤 으뜸화음을 길게"""
+    run = [at(ping(f, 0.16, 0.08, 0.22, True), k * 0.11) for k, f in enumerate((523, 659, 784))]
+    chord = [at(ping(f, 0.9, 0.4, 0.2, True), 0.33) for f in (523, 659, 784, 1047)]
+    return mix(*run, *chord, at(thud(200, 120, 0.2, 0.5), 0.33))
+
+
 SOUNDS = {f.__name__: f for f in (hit, hit_heavy, crit, slash, arrow_shoot, arrow_hit, magic_cast, magic_hit, fireball, explosion, boss_roar,
                                   break_wood, break_pot, break_crystal, door_open, door_locked, unlock, chest_open, coin, key_pickup,
-                                  portal, lever, step, dialog_blip, level_up, poison, freeze)}
+                                  portal, lever, step, dialog_blip, level_up, poison, freeze,
+                                  parry, execute, fanfare)}   # 새 소리는 끝에(같은 씨앗 순서라 앞 소리는 그대로)
 
 
 def save(name, y):
