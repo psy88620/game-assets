@@ -2219,6 +2219,16 @@
      ]
     },
     {
+     "name": "alert_mark",
+     "animation": true,
+     "files": [
+      "packs/effects/alert_mark/alert_mark_1.png",
+      "packs/effects/alert_mark/alert_mark_2.png",
+      "packs/effects/alert_mark/alert_mark_3.png",
+      "packs/effects/alert_mark/alert_mark_4.png"
+     ]
+    },
+    {
      "name": "arrow_hit",
      "animation": true,
      "files": [
@@ -2803,6 +2813,48 @@
      ]
     },
     {
+     "name": "telegraph_circle",
+     "animation": true,
+     "files": [
+      "packs/effects/telegraph_circle/telegraph_circle_1.png",
+      "packs/effects/telegraph_circle/telegraph_circle_2.png",
+      "packs/effects/telegraph_circle/telegraph_circle_3.png",
+      "packs/effects/telegraph_circle/telegraph_circle_4.png",
+      "packs/effects/telegraph_circle/telegraph_circle_5.png",
+      "packs/effects/telegraph_circle/telegraph_circle_6.png",
+      "packs/effects/telegraph_circle/telegraph_circle_7.png",
+      "packs/effects/telegraph_circle/telegraph_circle_8.png"
+     ]
+    },
+    {
+     "name": "telegraph_cone",
+     "animation": true,
+     "files": [
+      "packs/effects/telegraph_cone/telegraph_cone_1.png",
+      "packs/effects/telegraph_cone/telegraph_cone_2.png",
+      "packs/effects/telegraph_cone/telegraph_cone_3.png",
+      "packs/effects/telegraph_cone/telegraph_cone_4.png",
+      "packs/effects/telegraph_cone/telegraph_cone_5.png",
+      "packs/effects/telegraph_cone/telegraph_cone_6.png",
+      "packs/effects/telegraph_cone/telegraph_cone_7.png",
+      "packs/effects/telegraph_cone/telegraph_cone_8.png"
+     ]
+    },
+    {
+     "name": "telegraph_line",
+     "animation": true,
+     "files": [
+      "packs/effects/telegraph_line/telegraph_line_1.png",
+      "packs/effects/telegraph_line/telegraph_line_2.png",
+      "packs/effects/telegraph_line/telegraph_line_3.png",
+      "packs/effects/telegraph_line/telegraph_line_4.png",
+      "packs/effects/telegraph_line/telegraph_line_5.png",
+      "packs/effects/telegraph_line/telegraph_line_6.png",
+      "packs/effects/telegraph_line/telegraph_line_7.png",
+      "packs/effects/telegraph_line/telegraph_line_8.png"
+     ]
+    },
+    {
      "name": "teleport",
      "animation": true,
      "files": [
@@ -2840,6 +2892,76 @@
       "packs/effects/water_splash/water_splash_2.png",
       "packs/effects/water_splash/water_splash_3.png",
       "packs/effects/water_splash/water_splash_4.png"
+     ]
+    },
+    {
+     "name": "weather_firefly",
+     "animation": true,
+     "files": [
+      "packs/effects/weather_firefly/weather_firefly_1.png",
+      "packs/effects/weather_firefly/weather_firefly_2.png",
+      "packs/effects/weather_firefly/weather_firefly_3.png",
+      "packs/effects/weather_firefly/weather_firefly_4.png"
+     ]
+    },
+    {
+     "name": "weather_fog",
+     "animation": true,
+     "files": [
+      "packs/effects/weather_fog/weather_fog_1.png",
+      "packs/effects/weather_fog/weather_fog_2.png",
+      "packs/effects/weather_fog/weather_fog_3.png",
+      "packs/effects/weather_fog/weather_fog_4.png"
+     ]
+    },
+    {
+     "name": "weather_leaf",
+     "animation": true,
+     "files": [
+      "packs/effects/weather_leaf/weather_leaf_1.png",
+      "packs/effects/weather_leaf/weather_leaf_2.png",
+      "packs/effects/weather_leaf/weather_leaf_3.png",
+      "packs/effects/weather_leaf/weather_leaf_4.png"
+     ]
+    },
+    {
+     "name": "weather_petal",
+     "animation": true,
+     "files": [
+      "packs/effects/weather_petal/weather_petal_1.png",
+      "packs/effects/weather_petal/weather_petal_2.png",
+      "packs/effects/weather_petal/weather_petal_3.png",
+      "packs/effects/weather_petal/weather_petal_4.png"
+     ]
+    },
+    {
+     "name": "weather_rain",
+     "animation": true,
+     "files": [
+      "packs/effects/weather_rain/weather_rain_1.png",
+      "packs/effects/weather_rain/weather_rain_2.png",
+      "packs/effects/weather_rain/weather_rain_3.png",
+      "packs/effects/weather_rain/weather_rain_4.png"
+     ]
+    },
+    {
+     "name": "weather_snow",
+     "animation": true,
+     "files": [
+      "packs/effects/weather_snow/weather_snow_1.png",
+      "packs/effects/weather_snow/weather_snow_2.png",
+      "packs/effects/weather_snow/weather_snow_3.png",
+      "packs/effects/weather_snow/weather_snow_4.png"
+     ]
+    },
+    {
+     "name": "weather_splash",
+     "animation": true,
+     "files": [
+      "packs/effects/weather_splash/weather_splash_1.png",
+      "packs/effects/weather_splash/weather_splash_2.png",
+      "packs/effects/weather_splash/weather_splash_3.png",
+      "packs/effects/weather_splash/weather_splash_4.png"
      ]
     },
     {
@@ -3334,8 +3456,10 @@
      "animation": false,
      "files": [
       "packs/portraits/archer/archer_angry.png",
+      "packs/portraits/archer/archer_blink.png",
       "packs/portraits/archer/archer_happy.png",
-      "packs/portraits/archer/archer_neutral.png"
+      "packs/portraits/archer/archer_neutral.png",
+      "packs/portraits/archer/archer_talk.png"
      ]
     },
     {
@@ -3343,8 +3467,10 @@
      "animation": false,
      "files": [
       "packs/portraits/barbarian/barbarian_angry.png",
+      "packs/portraits/barbarian/barbarian_blink.png",
       "packs/portraits/barbarian/barbarian_happy.png",
-      "packs/portraits/barbarian/barbarian_neutral.png"
+      "packs/portraits/barbarian/barbarian_neutral.png",
+      "packs/portraits/barbarian/barbarian_talk.png"
      ]
     },
     {
@@ -3352,8 +3478,10 @@
      "animation": false,
      "files": [
       "packs/portraits/blacksmith/blacksmith_angry.png",
+      "packs/portraits/blacksmith/blacksmith_blink.png",
       "packs/portraits/blacksmith/blacksmith_happy.png",
-      "packs/portraits/blacksmith/blacksmith_neutral.png"
+      "packs/portraits/blacksmith/blacksmith_neutral.png",
+      "packs/portraits/blacksmith/blacksmith_talk.png"
      ]
     },
     {
@@ -3361,8 +3489,10 @@
      "animation": false,
      "files": [
       "packs/portraits/cleric/cleric_angry.png",
+      "packs/portraits/cleric/cleric_blink.png",
       "packs/portraits/cleric/cleric_happy.png",
-      "packs/portraits/cleric/cleric_neutral.png"
+      "packs/portraits/cleric/cleric_neutral.png",
+      "packs/portraits/cleric/cleric_talk.png"
      ]
     },
     {
@@ -3370,8 +3500,10 @@
      "animation": false,
      "files": [
       "packs/portraits/farmer/farmer_angry.png",
+      "packs/portraits/farmer/farmer_blink.png",
       "packs/portraits/farmer/farmer_happy.png",
-      "packs/portraits/farmer/farmer_neutral.png"
+      "packs/portraits/farmer/farmer_neutral.png",
+      "packs/portraits/farmer/farmer_talk.png"
      ]
     },
     {
@@ -3379,8 +3511,10 @@
      "animation": false,
      "files": [
       "packs/portraits/knight/knight_angry.png",
+      "packs/portraits/knight/knight_blink.png",
       "packs/portraits/knight/knight_happy.png",
-      "packs/portraits/knight/knight_neutral.png"
+      "packs/portraits/knight/knight_neutral.png",
+      "packs/portraits/knight/knight_talk.png"
      ]
     },
     {
@@ -3388,8 +3522,10 @@
      "animation": false,
      "files": [
       "packs/portraits/merchant/merchant_angry.png",
+      "packs/portraits/merchant/merchant_blink.png",
       "packs/portraits/merchant/merchant_happy.png",
-      "packs/portraits/merchant/merchant_neutral.png"
+      "packs/portraits/merchant/merchant_neutral.png",
+      "packs/portraits/merchant/merchant_talk.png"
      ]
     },
     {
@@ -3397,8 +3533,10 @@
      "animation": false,
      "files": [
       "packs/portraits/rogue/rogue_angry.png",
+      "packs/portraits/rogue/rogue_blink.png",
       "packs/portraits/rogue/rogue_happy.png",
-      "packs/portraits/rogue/rogue_neutral.png"
+      "packs/portraits/rogue/rogue_neutral.png",
+      "packs/portraits/rogue/rogue_talk.png"
      ]
     },
     {
@@ -3406,8 +3544,10 @@
      "animation": false,
      "files": [
       "packs/portraits/wizard/wizard_angry.png",
+      "packs/portraits/wizard/wizard_blink.png",
       "packs/portraits/wizard/wizard_happy.png",
-      "packs/portraits/wizard/wizard_neutral.png"
+      "packs/portraits/wizard/wizard_neutral.png",
+      "packs/portraits/wizard/wizard_talk.png"
      ]
     }
    ]
@@ -3676,6 +3816,39 @@
      ]
     },
     {
+     "name": "font_crit",
+     "animation": false,
+     "files": [
+      "packs/ui/font_crit/crit_0.png",
+      "packs/ui/font_crit/crit_1.png",
+      "packs/ui/font_crit/crit_2.png",
+      "packs/ui/font_crit/crit_3.png",
+      "packs/ui/font_crit/crit_4.png",
+      "packs/ui/font_crit/crit_5.png",
+      "packs/ui/font_crit/crit_6.png",
+      "packs/ui/font_crit/crit_7.png",
+      "packs/ui/font_crit/crit_8.png",
+      "packs/ui/font_crit/crit_9.png"
+     ]
+    },
+    {
+     "name": "font_heal",
+     "animation": false,
+     "files": [
+      "packs/ui/font_heal/heal_0.png",
+      "packs/ui/font_heal/heal_1.png",
+      "packs/ui/font_heal/heal_2.png",
+      "packs/ui/font_heal/heal_3.png",
+      "packs/ui/font_heal/heal_4.png",
+      "packs/ui/font_heal/heal_5.png",
+      "packs/ui/font_heal/heal_6.png",
+      "packs/ui/font_heal/heal_7.png",
+      "packs/ui/font_heal/heal_8.png",
+      "packs/ui/font_heal/heal_9.png",
+      "packs/ui/font_heal/heal_plus.png"
+     ]
+    },
+    {
      "name": "hud",
      "animation": false,
      "files": [
@@ -3704,6 +3877,17 @@
       "packs/ui/windows/panel_parchment.png",
       "packs/ui/windows/panel_stone.png",
       "packs/ui/windows/panel_wood.png"
+     ]
+    },
+    {
+     "name": "words",
+     "animation": false,
+     "files": [
+      "packs/ui/words/block.png",
+      "packs/ui/words/crit.png",
+      "packs/ui/words/heal.png",
+      "packs/ui/words/level_up.png",
+      "packs/ui/words/miss.png"
      ]
     }
    ]

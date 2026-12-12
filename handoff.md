@@ -149,6 +149,14 @@
 5. 대화창용 64px 초상화(표정 2~3개), 투사체(화살·마법탄) 따로
 6. 새 릴리스(v1.1) 배포, itch.io 갱신
 
+## 2026-12-12 (3): 예고 장판·치명타 숫자·날씨·말하는 초상화·배경음악 (그림 2352장 + 소리 39 + 음악 3)
+
+- `tools/draw_extra.py`(코드 그림 82장): `effects/telegraph_circle|cone`(64×64)·`telegraph_line`(64×16) 8프레임, `alert_mark` 4프레임, `ui/font_crit`(0~9)·`ui/font_heal`(0~9, +)는 기존 `ui/font`와 같은 글자 칸(6~24, 3~27), `ui/words`(MISS·CRIT·BLOCK·HEAL·LEVEL UP, 가로 제각각), `effects/weather_*`(비·눈 32px 이어 붙는 타일, 튐·낙엽·꽃잎·반딧불 16px, 안개 64×32)
+- `tools/check.py`에 `GROUP_SIZES`: 팩 기본 크기와 다른 묶음은 여기에 적음(`words`는 크기 검사 없음)
+- 초상화 `<이름>_talk`·`<이름>_blink` 18장: `sources/portraits/heroes_*_talk.png`(AI 시트, 열 순서 talk·blink·무표정)를 `tools/talk_align.py`로 원래 시트 자리에 맞추고 process.py로 64px, `tools/talk_paste.py`로 입(9×5)·눈(23×7) 부분만 원래 무표정 위에 붙임. 야만전사는 눈을 수염에서 찾아서 `EYE_Y=24-31`로 다시 함
+- `tools/music.py` → `music/{town,dungeon,boss}_loop.wav`(120BPM 8초, 22.05kHz, 넘친 꼬리를 앞으로 감아 이음새 없음). earshot에서 셋 다 칩튠 게임 음악(z 4.3~5.2)으로 들림. 보스곡은 '신나는' 쪽으로도 읽힘(더 어둡게 하려면 단조 화음·반음 하강 리프로)
+- pack.py `sounds()`가 `music/*.wav`도 담음 → sounds ZIP 42개
+
 ## 알려진 작은 문제
 
 - 농부의 청바지가 회색(팔레트에 탁한 파랑이 없음)

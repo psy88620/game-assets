@@ -24,6 +24,7 @@ cooldown overlay and the castle, forest and cave backgrounds are hand-placed pix
 
 Sizes: icons/characters/effects/objects/ui 32x32, bosses/portraits/buildings 64x64, tiles 16x16, backgrounds 440x225. Transparent PNG, no semi-transparent pixels.
 Sounds: sounds/*.wav, retro synth effects made in code (tools/sfx.py), 44.1 kHz mono 16-bit; sounds/kenney/ are 12 real impact recordings by Kenney (CC0).
+Music: music/*_loop.wav, 3 seamless 8-second chiptune loops (town, dungeon, boss) made in code (tools/music.py), 22.05 kHz mono.
 Source & tools: https://github.com/psy88620/game-assets
 """
 
@@ -33,7 +34,9 @@ def assets(pack_dir: Path) -> list[Path]:
 
 
 def sounds() -> list[Path]:
-    return sorted((ROOT / "sounds").rglob("*.wav")) + sorted((ROOT / "sounds").rglob("LICENSE.txt"))
+    """효과음(sounds/)과 배경음악 루프(music/)."""
+    return (sorted((ROOT / "sounds").rglob("*.wav")) + sorted((ROOT / "music").glob("*.wav"))
+            + sorted((ROOT / "sounds").rglob("LICENSE.txt")))
 
 
 def write_zip(path: Path, title: str, pack_dirs: list[Path], with_sounds: bool = False) -> int:
