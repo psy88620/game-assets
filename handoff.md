@@ -131,7 +131,7 @@
 - `check.py` SIZES에 bosses·portraits(64), `pack.py` ANIM_GROUPS 추가, 모두 애니메이션인 팩은 표지에 묶음 첫 프레임.
   갤러리 `PACK_LABELS`·`GROUP_LABELS`. `tiles/cave`와 `backgrounds/cave`는 묶음 이름이 같아 라벨은 'Cave'.
 - 작업대: `node sync-px.js ../game-assets`, `assets.js` 이름·LOOP_FX·PROJ_FX. 브라우저에서 2177장(도트 2130 + 일러스트 47) 확인.
-- 릴리스 v1.5는 아직(`gh release create v1.5 dist/*.zip -R psy88620/game-assets`).
+- 릴리스 v1.5 배포(12-12, 2130장, ZIP 11개: 팩 10 + 전체).
 
 ## 다음에 할 일
 
